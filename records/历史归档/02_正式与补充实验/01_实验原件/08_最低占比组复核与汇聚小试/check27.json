@@ -1,0 +1,42 @@
+{
+  "weights": {
+    "A3": [
+      "重复三\\PTH\\权重与检查点\\重复三-replication\\runs\\A3_parallel_gated\\best.pth",
+      "db6076902984a013ab9a4de757b39a2fe83379b8fc380533f92520c1470e1525"
+    ],
+    "B4": [
+      "重复三\\PTH\\权重与检查点\\重复三-replication\\morph\\morph_dynamic\\classifier.pth",
+      "0fab8da6db822d14d44316d0c6f12668e69e5c05e5aca6ae47090bc3453e11d2"
+    ]
+  },
+  "重复实验": "重复三",
+  "files": {
+    "models\\classifier.py": "89df4f232337fac215f50a420e12db09829ef48a871039e095593db3bc534a1c",
+    "models\\lesion_evidence.py": "a9afc0bcf409034058f6025fcb4c18700aa9ac2ad2a190b6a02a6b6cb6388fa7",
+    "models\\local_morphology.py": "f7a54cd23f0c1b469d4b8b8d5e3c7404c374d1b63fc6972d279410b254773139",
+    "models\\mamba_block.py": "92a32b9b209e05455f26b4f1119a7d940492ed6e87ba69964fc0768049720075",
+    "models\\selective_ssm.py": "9c67d89dc096101f1956c1b447c944e8c3d917455268bb1309b58a41afb07f82",
+    "models\\__init__.py": "4fdd82d7e2013bfdc17b152d8a3540f3d266f101d521c50da460cb5d9b89323b",
+    "datasets.py": "4eedef6ee651b68b0f84b28f25fb183a35d7181b96ad96238327c12edad2d831",
+    "utils\\checkpoint.py": "3469f708d0b1ee16b7c7f5a61919badcbe93d530c8d2d354f6b9610dd4d86f72"
+  },
+  "preprocessing": {
+    "size": 256,
+    "mean": 0.3293594096021418,
+    "std": 0.19728347542724606,
+    "horizontal_flip": 0.5,
+    "brightness": 0.1,
+    "contrast": 0.1
+  },
+  "torch": "2.6.0+cpu",
+  "training": {
+    "重复实验": "重复三",
+    "epochs": 24,
+    "patients": 744,
+    "batch_size": 16,
+    "scope": "stage3.local_evidence",
+    "initial_lr": 0.001,
+    "readout_C": 0.3,
+    "local_logit_weight": 0.5
+  }
+}

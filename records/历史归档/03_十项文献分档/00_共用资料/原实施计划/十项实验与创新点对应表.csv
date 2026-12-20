@@ -1,0 +1,11 @@
+﻿创新点,验证设计,编号,方法,核心比较,新增主要工作,实施计划位置,汇报版页码,论文,源码
+创新点一,双分支编码,实验01,CBAM,顺序注意力与双分支编码,整网训练 3 次,第3.2节,3,https://doi.org/10.1007/978-3-030-01234-2_1,https://github.com/Jongchan/attention-module
+创新点一,双分支编码,实验02,Coordinate Attention,坐标注意力与双分支编码,整网训练 3 次,第3.3节,3,https://arxiv.org/abs/2103.02907,https://github.com/houqb/CoordAttention
+创新点一,双分支编码,实验03,Mamba-SAM 串行适配,串行、并行等权、并行门控,补 A1 重复三,第3.4节,4,https://doi.org/10.1109/BIBM62325.2024.10821723,https://github.com/SIAT-CV-wuyifeng/Mamba-SAM
+创新点一,双分支编码,实验08,AFF 注意力融合,同一双分支下更换融合方法,整网训练 3 次,第3.6节,5,https://openaccess.thecvf.com/content/WACV2021/papers/Dai_Attentional_Feature_Fusion_WACV_2021_paper.pdf,https://github.com/YimianDai/open-aff
+创新点二,十四项征象,实验04,Bianconi 九项形态特征,传统形态与十四项征象,拟合线性分类器,第4.2节,6,https://journals.sagepub.com/doi/10.1177/01617346251362168,https://github.com/bianconif/bus_ensemble_classification
+创新点二,十四项征象,实验05,Guo 瘤内与瘤周组学,瘤内与增加独立瘤周环带,每重复实验 2 个随机森林,第4.3节,6,https://qims.amegroups.org/article/view/111789/html,https://github.com/feliciahz/multiregional
+创新点二,十四项征象,实验09,Magnuska 轮廓与外接框,精细轮廓与矩形区域组学,每重复实验 2 个分类器,第4.4节,7,https://pubs.rsna.org/doi/10.1148/radiol.232554,https://github.com/ExMILab/USBreastLocalizationClassification
+创新点二,区域深度评分,实验06,BAA-LEL 分区编码,自适应分区与病灶外环差异,训练 3 次分区模块,第4.5节,8,https://pubmed.ncbi.nlm.nih.gov/43002549/,https://github.com/JinlinYY/BAA-LEL
+创新点二,区域深度评分,实验07,门控注意力池化,隐式位置加权与定位引导,训练 3 次注意力头,第4.6节,8,https://proceedings.mlr.press/v80/ilse18a.html,https://github.com/AMLab-Amsterdam/AttentionDeepMIL
+创新点二,区域深度评分,实验10,SUA-Net 多统计量池化,丰富全图统计与显式取样,多统计及均值各 3 次,第4.7节,9,https://link.springer.com/article/10.1007/s44163-026-02073-7,https://github.com/zaiedhussein/SUA-Net

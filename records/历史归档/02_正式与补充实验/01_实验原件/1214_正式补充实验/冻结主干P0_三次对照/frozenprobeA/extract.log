@@ -1,0 +1,39 @@
+restored 17 Mon Dec 14 18:57:57 2026
+17 train 20 2.97
+17 train 200 27.1
+17 train 400 52.91
+17 train 600 80.29
+17 train 800 107.26
+17 train 1000 137.29
+17 train 1200 173.75
+DONE 17 train 1303 195.68 Mon Dec 14 19:01:13 2026
+17 val 20 4.03
+DONE 17 val 191 38.92 Mon Dec 14 19:01:52 2026
+17 test 20 4.09
+17 test 200 41.54
+DONE 17 test 381 78.19 Mon Dec 14 19:03:10 2026
+17 external 20 4.15
+17 external 200 42.01
+17 external 400 84.42
+17 external 600 125.65
+DONE 17 external 645 134.84 Mon Dec 14 19:05:26 2026
+restored 7 Mon Dec 14 19:05:27 2026
+7 train 20 4.17
+7 train 200 45.38
+7 train 400 87.63
+7 train 600 128.26
+7 train 800 168.28
+7 train 1000 207.48
+7 train 1200 246.9
+DONE 7 train 1303 267.82 Mon Dec 14 19:09:55 2026
+7 val 20 4.08
+DONE 7 val 191 40.66 Mon Dec 14 19:10:36 2026
+7 test 20 4.19
+7 test 200 33.47
+DONE 7 test 381 56.44 Mon Dec 14 19:11:32 2026
+7 external 20 3.13
+7 external 200 28.38
+7 external 400 56.64
+7 external 600 84.02
+DONE 7 external 645 90.06 Mon Dec 14 19:13:03 2026
+restored 27 Mon Dec 14 19:13:04 2026

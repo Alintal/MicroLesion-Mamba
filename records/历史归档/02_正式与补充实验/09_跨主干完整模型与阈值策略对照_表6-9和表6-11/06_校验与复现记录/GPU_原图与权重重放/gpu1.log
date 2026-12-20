@@ -1,0 +1,10 @@
+输出目录 archive/pack_transfer_1216\gpu1
+原图与标准化缓存匹配 train 1303
+原图与标准化缓存匹配 val 191
+原图与标准化缓存匹配 test 381
+原图与标准化缓存匹配 external 645
+完成 extract.py ('U-Net', '12')
+完成 extract.py ('ConvNeur-M1', '8')
+完成 score.py ()
+完成 audit.py ()
+OK images_primary csv 21 max diff 0.0

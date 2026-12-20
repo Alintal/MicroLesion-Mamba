@@ -1,0 +1,15 @@
+{
+  "protocol": "09928359a2c8a377bd51bbdd5f03775f2b110c15c9c9227170f2eac272b25810",
+  "date": "Mon Dec 14 23:43:58 2026",
+  "heads": {
+    "17_A3\\head.json": "f5db7de7d7aa5c8e6a26111329a709053cdd014eaf4272845f7fd7aada539024",
+    "17_O\\head.json": "580ee42fa47ba924894fc384543981dbc3f5cd920b5c139cd62120f0693cae65",
+    "17_R\\head.json": "6296f1550730f81ebc2028e984c15cd1531ec0c3ac5b0d468758a8b5c3bfb9b2",
+    "27_A3\\head.json": "d354d89d838234fff5947bc970bc22edcf2cf77e7f28e936fc361d99a1745028",
+    "27_O\\head.json": "5a02c263dc812c5b7dc7f46d48a7f004c1ae5ac7c92d65dfab3c5fd70108269b",
+    "27_R\\head.json": "6003bf0d01ab213f51efcebd7de02408a9ec20ea12902ae8d6626d5c245e80b4",
+    "7_A3\\head.json": "bcc077a56982f8a7fad13f93c55eaf901df5b5bb1d7c957b556184d1cc62a896",
+    "7_O\\head.json": "4cdb962dcbf0e1b9fcfec92b3e90c3027a8f19e4f7e96fe1a7aac0c086351960",
+    "7_R\\head.json": "037b95f13e5abd4e6c1329f60d4e7778802281373f56e4a64956adac460eb011"
+  }
+}

@@ -1,0 +1,5 @@
+本轮按 protocol19.txt 追加探索。先执行 zoom19.py，再执行 head19.py，最后用 scores19.py 输出完整评价。冻结检查点及旧特征通过与第17轮、第18轮现有输出对齐核验。只复核头无需显卡，直接使用 features。
+依赖目录约定：与第 17、18、15、P0-P5 各归档同级，或用 ROOT17、ROOT18、T16PREV、T15ARC 指定。完整重建影像特征时还需 T16DATA 指向原工作区 work/ch5-verifiable，即 BUS-BRA 与 BUSI 的数据清单目录；第三队列取第18轮 BrEaST。建议复制后在副本中运行。Windows 现有 ch4-pilot/venv 配合本地 cuda_runtime16/lib 的 PyTorch 2.6.0 CUDA 12.4；训练与评价脚本可用 CPU 环境运行。无外部数据上传。
+features 为各重复的冻结向量、裁剪坐标、区域汇聚和原特征一致性信息。heads 是按训练集计算的真实读出参数和验证集阈值。predictions 为逐图恶性概率，其中 R、A3 为原始主干；O_ 为原定位器路径；R_ 和 A3_ 为匹配解码器的各自独立路径。orig 为原整图加对应十四项，ring 为原分数再加未放大区域读出的一半，zoom 改成放大后的区域读出。zoomL、zoomG 分别是放大视图内单独预测区域和全网格。mix 为双尺度读出各取一半，disp、zoomDisp、bothDisp 分别为原尺度、放大尺度、双尺度的深度特征均值与标准差。深度特征不作为新的临床征象解释。
+evaluation/01_三次平均指标.csv 为中文摘要。test、external、new 为 BUS-BRA、BUSI 和 BrEaST；.low 表示按 BUS-BRA 训练患者等权 P25 得到的最低组，.patient 为患者级，.image 为图像级。metrics.csv 为逐次五项指标与混淆计数，val 为原验证集患者 Youden，fixed 为 0.5。paired.csv 为逐次和三次平均配对差，lo95、hi95 是配对 AUROC 差的 2,000 次百分位区间。switches.csv 为同一批样本的判定变化，zoom.csv 核查有效放大倍率。excluded.csv 是最低组每次剔除一名恶性患者的分析。复核指标全部采用另一套秩和法和混淆计数校验。
+所有区域和局部融合对比均保留原始 zA 与 0.5 zL。原阈值按每个头单独在验证患者上确定并固定。未以测试图像调节倍率、阈值或正则。属于查阅旧试验结果后的追加探索。

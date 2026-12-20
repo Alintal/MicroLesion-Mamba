@@ -1,0 +1,12 @@
+nvidia-cuda-cupti-cu11 13093657
+nvidia-cuda-runtime-cu11 875585
+nvidia-cuda-nvrtc-cu11 23173264
+nvidia-cufft-cu11 168405414
+nvidia-curand-cu11 58124493
+nvidia-cusolver-cu11 128240842
+nvidia-nvtx-cu11 99125
+nvidia-cusparse-cu11 204126221
+nvidia-nccl-cu11 147811630
+nvidia-cublas-cu11 417870452
+triton 253090354
+nvidia-cudnn-cu11 663919573

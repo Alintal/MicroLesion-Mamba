@@ -1,0 +1,5 @@
+Collecting pyvers<0.2,>=0.1.0
+  Downloading pyvers-0.1.0-py3-none-any.whl.metadata (5.4 kB)
+Downloading pyvers-0.1.0-py3-none-any.whl (10 kB)
+Installing collected packages: pyvers
+Successfully installed pyvers-0.1.0

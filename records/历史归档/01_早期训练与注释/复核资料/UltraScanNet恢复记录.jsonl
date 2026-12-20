@@ -1,0 +1,2 @@
+{"check": "UltraScanNet restored validation logits", "重复实验": "重复二", "cases": 2, "max_abs_logit_error": 0.0}
+{"check": "UltraScanNet restored validation logits", "重复实验": "重复一", "cases": 2, "max_abs_logit_error": 0.0}

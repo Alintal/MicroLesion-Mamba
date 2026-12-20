@@ -1,0 +1,50 @@
+train 1303 744 428 326 29
+val 191 107 60 39 2
+test 381 213 119 104 11
+external 645 - 209 220 14
+train val overlap patients/files/pixels 0 0 0
+train test overlap patients/files/pixels 0 0 0
+train external overlap patients/files/pixels NA 0 0
+val test overlap patients/files/pixels 0 0 0
+val external overlap patients/files/pixels NA 0 0
+test external overlap patients/files/pixels NA 0 0
+train image hash mismatches 0
+val image hash mismatches 0
+test image hash mismatches 0
+external image hash mismatches 0
+cbam hash OK True
+coord hash OK True
+aff hash OK True
+zonal hash OK True
+gated hash OK True
+sua hash OK True
+morph hash OK True
+radio hash OK True
+重复一 train delta z14CPU, z14GPU, A3GPU, L, S 7.033348083496094e-06 0.0 2.384185791015625e-06 4.291534423828125e-06 2.86102294921875e-06
+重复一 val delta z14CPU, z14GPU, A3GPU, L, S 3.337860107421875e-06 0.0 2.5033950805664062e-06 2.1457672119140625e-06 1.430511474609375e-06
+重复一 test delta z14CPU, z14GPU, A3GPU, L, S 4.76837158203125e-06 0.0 2.384185791015625e-06 2.384185791015625e-06 1.9073486328125e-06
+重复一 external delta z14CPU, z14GPU, A3GPU, L, S 8.106231689453125e-06 0.0 2.1457672119140625e-06 3.0994415283203125e-06 3.337860107421875e-06
+A3 17 150 26 26 True True True True 11830321 ['torch'] -0.0004029
+A1 17 150 14 14 True True True True 11789167 ['torch'] 0.0
+AFF 17 150 31 31 True True True True 11873967 ['torch'] 0.0
+CBAM 17 150 23 23 True True True True 11187873 [] -0.0004029
+CA 17 150 14 14 True True True True 11187057 [] 0.0008058
+重复二 train delta z14CPU, z14GPU, A3GPU, L, S 4.649162292480469e-06 0.0 3.0994415283203125e-06 2.2649765014648438e-06 2.0265579223632812e-06
+重复二 val delta z14CPU, z14GPU, A3GPU, L, S 3.7550926208496094e-06 0.0 2.9802322387695312e-06 2.5033950805664062e-06 2.6226043701171875e-06
+重复二 test delta z14CPU, z14GPU, A3GPU, L, S 7.62939453125e-06 0.0 2.86102294921875e-06 2.384185791015625e-06 1.9073486328125e-06
+重复二 external delta z14CPU, z14GPU, A3GPU, L, S 5.9604644775390625e-06 0.0 2.86102294921875e-06 3.5762786865234375e-06 2.7418136596679688e-06
+A3 7 150 44 44 True True True True 11830321 ['torch'] 0.0
+A1 7 150 24 24 True True True True 11789167 ['torch'] -0.0004029
+AFF 7 150 11 11 True True True True 11873967 ['torch'] 0.0004029
+CBAM 7 150 7 7 True True True True 11187873 [] 0.0
+CA 7 150 14 14 True True True True 11187057 [] -0.0004029
+重复三 train delta z14CPU, z14GPU, A3GPU, L, S 3.337860107421875e-06 0.0 3.337860107421875e-06 2.384185791015625e-06 2.1457672119140625e-06
+重复三 val delta z14CPU, z14GPU, A3GPU, L, S 1.6689300537109375e-06 0.0 3.0994415283203125e-06 1.5497207641601562e-06 1.5497207641601562e-06
+重复三 test delta z14CPU, z14GPU, A3GPU, L, S 2.86102294921875e-06 0.0 3.933906555175781e-06 2.9802322387695312e-06 2.7418136596679688e-06
+重复三 external delta z14CPU, z14GPU, A3GPU, L, S 0.01854848861694336 0.0 2.9802322387695312e-06 5.7220458984375e-06 3.6954879760742188e-06
+A3 27 150 36 36 True True True True 11830321 ['torch'] 0.0
+A1 27 150 94 94 True True True True 11789167 ['torch'] 0.0
+AFF 27 150 79 79 True True True True 11873967 ['torch'] 0.0
+CBAM 27 150 41 41 True True True True 11187873 [] 0.0004029
+CA 27 150 44 44 True True True True 11187057 [] 0.0
+heads 12 0.0

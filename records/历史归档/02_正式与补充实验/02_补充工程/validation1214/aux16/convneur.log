@@ -1,0 +1,28 @@
+archive/validation1214\transfer_deps16\timm\models\layers\__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Traceback (most recent call last):
+  File "archive/validation1214\aux16\interfaces16.py", line 12, in <module>
+    from network import EncoderClassifier
+  File "archive/Desktop\Mamba论文_两组跨主干迁移实验归档\ConvNeur-M1\重复一\工程源码\encoder_source\network.py", line 3, in <module>
+    from model import build_model
+  File "archive/Desktop\Mamba论文_两组跨主干迁移实验归档\ConvNeur-M1\重复一\工程源码\model\__init__.py", line 1, in <module>
+    from model.convneur import ConvNeur
+  File "archive/Desktop\Mamba论文_两组跨主干迁移实验归档\ConvNeur-M1\重复一\工程源码\model\convneur.py", line 3, in <module>
+    from model.titans_pytorch.neural_memory import *
+  File "archive/Desktop\Mamba论文_两组跨主干迁移实验归档\ConvNeur-M1\重复一\工程源码\model\titans_pytorch\neural_memory.py", line 15, in <module>
+    from tensordict import TensorDict
+  File "archive/validation1214\transfer_deps16\tensordict\__init__.py", line 6, in <module>
+    import tensordict._reductions
+  File "archive/validation1214\transfer_deps16\tensordict\_reductions.py", line 11, in <module>
+    from tensordict._lazy import LazyStackedTensorDict
+  File "archive/validation1214\transfer_deps16\tensordict\_lazy.py", line 38, in <module>
+    from tensordict._td import _SubTensorDict, _TensorDictKeysView, TensorDict
+  File "archive/validation1214\transfer_deps16\tensordict\_td.py", line 37, in <module>
+    from tensordict.base import (
+  File "archive/validation1214\transfer_deps16\tensordict\base.py", line 59, in <module>
+    from tensordict._datasets import to_mds
+  File "archive/validation1214\transfer_deps16\tensordict\_datasets.py", line 12, in <module>
+    from tensordict.utils import is_non_tensor
+  File "archive/validation1214\transfer_deps16\tensordict\utils.py", line 42, in <module>
+    from pyvers import get_backend, implement_for, register_backend, set_backend
+ModuleNotFoundError: No module named 'pyvers'

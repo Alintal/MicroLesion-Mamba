@@ -1,0 +1,40 @@
+{
+  "model": {
+    "input_size": 256,
+    "stages": [
+      2,
+      3
+    ],
+    "fusion": "shared",
+    "sequence_op": "mamba",
+    "local_mode": "none",
+    "d_state": 16,
+    "expand": 2,
+    "d_conv": 4,
+    "kernels": 4,
+    "backend": "torch",
+    "chunk_size": 64,
+    "control_source": "context"
+  },
+  "training": {
+    "epochs": 150,
+    "batch_size": 2,
+    "accumulation_steps": 16,
+    "learning_rate": 0.0001,
+    "min_learning_rate": 1e-06,
+    "weight_decay": 0.0001,
+    "warmup_epochs": 5,
+    "grad_clip": 1.0,
+    "重复实验": "重复一",
+    "workers": 0,
+    "device": "auto",
+    "amp": true,
+    "deterministic": true
+  },
+  "data": {
+    "train_manifest": "archive/medmambaMAE/data/busbra/train.csv",
+    "val_manifest": "archive/medmambaMAE/data/busbra/val.csv",
+    "preprocessing": "archive/medmambaMAE/data/busbra/preprocessing.json"
+  },
+  "output_dir": "archive/validation1214/formal/Gshare_重复一"
+}

@@ -1,0 +1,75 @@
+{
+  "mode": "paired",
+  "checkpoint_sha256": "21bb6b12708526249a82441c60775b66e3c74a8d208c201f97efbf9167988467",
+  "source_local_mode": "none",
+  "重复实验": "重复一",
+  "device": "cuda",
+  "torch": "2.6.0+cu118",
+  "data": {
+    "train": {
+      "images": 1303,
+      "patients": 744,
+      "manifest_sha256": "508c84179697f39d1ae4f8326aff539cae23d5ce48d2e105f6ff8c470c299064",
+      "image_content_sha256": "8d560bfc7929c1e96fef7b5bf00f03baf19bda43f4011405ea5f7f4b40f74fab"
+    },
+    "val": {
+      "images": 191,
+      "patients": 107,
+      "manifest_sha256": "35f2f4b1282a724c62f3a42211f2dad557d4e4d482c89bb26ed18004726139d2",
+      "image_content_sha256": "f4ead46c8637e3c1451f7bd1357393f9cf69d8cd48da3d33b8503c9d0f42ddb5"
+    }
+  },
+  "scores": {
+    "shared_start": {
+      "n": 107,
+      "positives": 34,
+      "auroc": 0.8517324738114423,
+      "ap": 0.7615374613343268,
+      "cross_entropy": 0.5353434988220647
+    },
+    "continued_control": {
+      "n": 107,
+      "positives": 34,
+      "auroc": 0.8501208702659147,
+      "ap": 0.7579406298973663,
+      "cross_entropy": 0.4912769967526834
+    },
+    "scaled_local": {
+      "n": 107,
+      "positives": 34,
+      "auroc": 0.8509266720386786,
+      "ap": 0.7605070950799306,
+      "cross_entropy": 0.4898712924582157
+    }
+  },
+  "initial_max_logit_difference": 0.0,
+  "training_patients": 64,
+  "updates_per_arm": 32,
+  "paired_auroc": {
+    "difference": 0.0008058017727639033,
+    "ci95": [
+      -1.1102230246251565e-16,
+      0.003626107977437565
+    ],
+    "repeats": 2000,
+    "重复实验": 2027
+  },
+  "router_statistic": "mean_std",
+  "router_intervention": {
+    "scores": {
+      "n": 107,
+      "positives": 34,
+      "auroc": 0.8509266720386786,
+      "ap": 0.7605070950799306,
+      "cross_entropy": 0.48987363452302113
+    },
+    "donor_重复实验": 17,
+    "mean_absolute_patient_probability_change": 0.00010873774204538617,
+    "max_absolute_patient_probability_change": 0.0008653402328491211
+  },
+  "final_gamma": {
+    "2": -0.053123440593481064,
+    "3": 0.06275428831577301
+  },
+  "elapsed_seconds": 36.44
+}

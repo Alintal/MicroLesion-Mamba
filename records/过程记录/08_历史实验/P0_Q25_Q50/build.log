@@ -1,0 +1,11 @@
+{"kind":"table","sheet":"结果对照","address":"B10:J10","rows":1,"cols":9,"values":[["BUS-BRA",11,38,-0.055392636037797316,0.037480063795853336,0.08939877171434735,0.10753799859336599,3,3]]}
+{"kind":"notice","message":"Cell search matched 0 entries."}
+MONO_WASM: WebAssembly resource does not have the expected content type "application/wasm", so falling back to slower ArrayBuffer instantiation.
+Inspect result written to file: outputs/p0_1219_523/P0_病灶占比分组复算.xlsx.inspect.ndjson
+0 [ [ 'BUS-BRA' ] ] [ [ 0.08939877171434735 ] ]
+1 [ [ 'BUS-BRA' ] ] [ [ 0.719778429455849 ] ]
+2 [ [ 'BUS-BRA' ] ] [ [ 0.46895148293519995 ] ]
+3 [ [ 'BUS-UCLM' ] ] [ [ 0.3018209066241433 ] ]
+4 [ [ 'BUS-BRA' ] ] [ [ 0.8401425480463279 ] ]
+5 [ [ 'BUS-BRA' ] ] [ [ 11 ] ]
+shock 0.037480063795853336 [ [ 0.027480063795853216 ] ]

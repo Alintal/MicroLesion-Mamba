@@ -1,0 +1,37 @@
+2.6.0+cu124 NVIDIA GeForce GTX 1660 Ti U-Net
+U-Net 重复一 train 0 1303 1.6
+U-Net 重复一 train 480 1303 5.0
+U-Net 重复一 train 960 1303 8.4
+comparison {'gated_global': 0.0, 'lesion': 0.029304981231689453}
+U-Net 重复一 val 0 191 11.7
+comparison {'gated_global': 0.0, 'lesion': 0.03386116027832031}
+U-Net 重复一 test 0 381 13.5
+comparison {'gated_global': 0.0, 'lesion': 0.12628209590911865}
+U-Net 重复一 external 0 645 16.9
+U-Net 重复一 external 480 645 20.3
+comparison {'gated_global': 0.0, 'lesion': 0.04022446274757385}
+DONE U-Net 重复一
+U-Net 重复二 train 0 1303 1.3
+U-Net 重复二 train 480 1303 4.7
+U-Net 重复二 train 960 1303 8.0
+comparison {'gated_global': 0.0, 'lesion': 0.038943320512771606}
+U-Net 重复二 val 0 191 11.2
+comparison {'gated_global': 0.0, 'lesion': 0.029747121036052704}
+U-Net 重复二 test 0 381 13.1
+comparison {'gated_global': 0.0, 'lesion': 0.044190144166350365}
+U-Net 重复二 external 0 645 16.5
+U-Net 重复二 external 480 645 19.9
+comparison {'gated_global': 0.0, 'lesion': 0.062026768922805786}
+DONE U-Net 重复二
+U-Net 重复三 train 0 1303 1.2
+U-Net 重复三 train 480 1303 4.7
+U-Net 重复三 train 960 1303 8.1
+comparison {'gated_global': 0.0, 'lesion': 0.0265347957611084}
+U-Net 重复三 val 0 191 11.6
+comparison {'gated_global': 0.0, 'lesion': 0.019989490509033203}
+U-Net 重复三 test 0 381 13.6
+comparison {'gated_global': 0.0, 'lesion': 0.019275199621915817}
+U-Net 重复三 external 0 645 18.0
+U-Net 重复三 external 480 645 21.4
+comparison {'gated_global': 0.0, 'lesion': 0.04313993453979492}
+DONE U-Net 重复三

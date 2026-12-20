@@ -1,8 +1,21 @@
 # 微小稀疏病灶分类与 Mamba 优化
 
-《面向微小稀疏病灶分类的 Mamba 架构优化研究》第五章实验源码、配置、训练日志与论文表格。
+本仓库提供第五章实验源码、四个数据集的实验划分与影像、逐图预测、训练记录、表格计算明细和病例绘图文件。未附训练权重。各数据集保留原许可，见[数据来源及引用](data/README.md#sources)。
 
-**先选实验，点第一列。** 表格实验的第一步用仓库里的逐次指标核对论文结果，不需要显卡和权重。想自己训练或用已有模型推理，接着看同一页的第二步。第一次建议直接看 [02 主实验](docs/experiments.md#exp02)。
+## 下载完整工程
+
+安装 Git 和 [Git LFS](https://git-lfs.com/) 后，依次运行以下命令。已有旧版克隆的用户可在工程内执行 `git pull --ff-only` 和 `git lfs pull`。
+
+```bash
+git lfs install
+git clone https://github.com/Alintal/MicroLesion-Mamba.git
+cd MicroLesion-Mamba
+git lfs pull
+```
+
+大文件 `data/oasbud/source/OASBUD.mat` 由 Git LFS 保存。若下载后仅有几行文字，请在工程内运行 `git lfs pull`。用 Python 3.11 或 3.12 运行 `python run.py check` 可直接核对归档汇总值。下面的 `replay` 则从逐图记录重新计算。
+
+**先选实验，点第一列。** 每页的第一步用随附记录复算论文结果，不需要显卡和权重。想自己训练或用已有模型推理，接着看同一页的第二步。第一次建议直接看 [02 主实验](docs/experiments.md#exp02)。
 
 ## 先打开终端
 
@@ -12,7 +25,7 @@
 先执行 `python --version`，建议 Python 3.11 或 3.12。复制下面的一行，看到 `Total: 248` 表示全章 248 个核对项都与论文一致。
 
 ```bash
-python run.py check
+python run.py replay
 ```
 
 ## 选择要复现的实验
@@ -26,9 +39,9 @@ python run.py check
 | [05　征象对照与提取耗时](docs/experiments.md#exp05) | 表 5-6a、5-6b | 十四项、九项、Guo、Magnuska |
 | [06　软外环与汇聚对照](docs/experiments.md#exp06) | 表 5-7 | B4、SUA-Net、ABMIL、BAA-LEL、Oring |
 | [07　跨主干迁移](docs/experiments.md#exp07) | 表 5-8 | U-Net 与 ConvNeur-M1 |
-| [08　病例可视化](docs/experiments.md#exp08) | 图 5-1、5-2 | 自备病例数组后重画两张图 |
+| [08　病例可视化](docs/experiments.md#exp08) | 图 5-1、5-2 | 用现有数组重新生成两张图 |
 
-**自己训练前**　先按 [安装说明](docs/setup.md) 检查显卡和依赖。按 [数据说明](data/README.md) 准备好影像和划分后，可从头训练整图分类模型。局部评分和部分对照还需要原工程缓存，各页已列出所需文件。
+**自己训练前**　先按 [安装说明](docs/setup.md) 检查显卡和依赖。随附四个数据集和历史预测，未包含模型权重。整图分类可以从头启动。局部评分和部分对照还需要原工程缓存，各页已列出所需文件。
 
 [查看论文结果和日志](records/README.md) · [查目录用途](docs/directories.md) · [完整复现手册](docs/experiments.md)
 
@@ -60,4 +73,4 @@ python run.py check
 
 [返回实验目录](docs/experiments.md#contents)
 
-仓库不含原始影像、病例标注、逐图预测、模型权重和中间缓存。若需从历史逐图分数重算表格，请取得配套的 `private/inputs/` 后运行 `python run.py replay`。
+请按[各数据集的许可](data/README.md#sources)使用和引用数据。病例编号仅用于匹配实验记录，请勿尝试识别个人。

@@ -1,0 +1,12 @@
+restored 17 {'重复实验': 17, 'epochs': 24, 'patients': 744, 'batch_size': 16, 'scope': 'stage3.local_evidence', 'initial_lr': 0.001, 'readout_C': 0.3, 'local_logit_weight': 0.5}
+terminal 17 80 19.6
+terminal 17 160 40.8
+terminal 17 done 48.7
+restored 7 {'重复实验': 7, 'epochs': 24, 'patients': 744, 'batch_size': 16, 'scope': 'stage3.local_evidence', 'initial_lr': 0.001, 'readout_C': 0.3, 'local_logit_weight': 0.5}
+terminal 7 80 23.9
+terminal 7 160 46.8
+terminal 7 done 54.6
+restored 27 {'重复实验': 27, 'epochs': 24, 'patients': 744, 'batch_size': 16, 'scope': 'stage3.local_evidence', 'initial_lr': 0.001, 'readout_C': 0.3, 'local_logit_weight': 0.5}
+terminal 27 80 15.5
+terminal 27 160 30.9
+terminal 27 done 36.2

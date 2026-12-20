@@ -1,0 +1,15 @@
+Processing ./gpu-wheels/nvidia_cublas_cu11-11.11.3.6-py3-none-manylinux1_x86_64.whl
+Processing ./gpu-wheels/nvidia_cuda_cupti_cu11-11.8.87-py3-none-manylinux1_x86_64.whl
+Processing ./gpu-wheels/nvidia_cuda_nvrtc_cu11-11.8.89-py3-none-manylinux1_x86_64.whl
+Processing ./gpu-wheels/nvidia_cuda_runtime_cu11-11.8.89-py3-none-manylinux1_x86_64.whl
+Processing ./gpu-wheels/nvidia_cudnn_cu11-9.1.0.70-py3-none-manylinux2014_x86_64.whl
+Processing ./gpu-wheels/nvidia_cufft_cu11-10.9.0.58-py3-none-manylinux1_x86_64.whl
+Processing ./gpu-wheels/nvidia_curand_cu11-10.3.0.86-py3-none-manylinux1_x86_64.whl
+Processing ./gpu-wheels/nvidia_cusolver_cu11-11.4.1.48-py3-none-manylinux1_x86_64.whl
+Processing ./gpu-wheels/nvidia_cusparse_cu11-11.7.5.86-py3-none-manylinux1_x86_64.whl
+Processing ./gpu-wheels/nvidia_nccl_cu11-2.21.5-py3-none-manylinux2014_x86_64.whl
+Processing ./gpu-wheels/nvidia_nvtx_cu11-11.8.86-py3-none-manylinux1_x86_64.whl
+Processing ./gpu-wheels/triton-3.2.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Installing collected packages: triton, nvidia-nvtx-cu11, nvidia-nccl-cu11, nvidia-cusparse-cu11, nvidia-curand-cu11, nvidia-cufft-cu11, nvidia-cuda-runtime-cu11, nvidia-cuda-nvrtc-cu11, nvidia-cuda-cupti-cu11, nvidia-cublas-cu11, nvidia-cusolver-cu11, nvidia-cudnn-cu11
+
+Successfully installed nvidia-cublas-cu11-host nvidia-cuda-cupti-cu11-11.8.87 nvidia-cuda-nvrtc-cu11-11.8.89 nvidia-cuda-runtime-cu11-11.8.89 nvidia-cudnn-cu11-host nvidia-cufft-cu11-host nvidia-curand-cu11-host nvidia-cusolver-cu11-host nvidia-cusparse-cu11-host nvidia-nccl-cu11-2.21.5 nvidia-nvtx-cu11-11.8.86 triton-3.2.0

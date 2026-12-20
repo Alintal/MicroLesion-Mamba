@@ -1,0 +1,24 @@
+RESTORE 17 Mon Dec 14 19:58:33 2026
+17 train 4 0.86
+17 train 20 4.21
+17 train 200 66.94
+17 train 400 142.91
+17 train 600 218.53
+17 train 800 294.63
+17 train 1000 370.77
+17 train 1200 446.87
+DONE 17 train 1303 485.52 Mon Dec 14 20:06:39 2026
+17 val 4 1.49
+17 val 20 7.53
+DONE 17 val 191 72.58 Mon Dec 14 20:07:51 2026
+17 test 4 1.54
+17 test 20 7.47
+17 test 200 60.4
+DONE 17 test 381 100.72 Mon Dec 14 20:09:32 2026
+17 external 4 0.9
+17 external 20 4.56
+17 external 200 45.46
+17 external 400 93.12
+17 external 600 139.52
+DONE 17 external 645 150.22 Mon Dec 14 20:12:03 2026
+FROZEN COMPLETE 17 Mon Dec 14 20:12:03 2026

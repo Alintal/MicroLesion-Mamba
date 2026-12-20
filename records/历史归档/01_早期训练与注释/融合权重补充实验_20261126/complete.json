@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "重复实验": [
+    7,
+    17,
+    27
+  ],
+  "n_test_patients": 213,
+  "n_validation_patients": 107,
+  "completed_utc": "2026-11-26T11:51:07Z"
+}

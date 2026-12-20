@@ -1,0 +1,33 @@
+{
+  "python": "3.10.12",
+  "torch": "2.6.0+cu118",
+  "cuda": "11.8",
+  "device": "cuda",
+  "gpu": "Tesla V100-PCIE-32GB",
+  "scan_backends": [],
+  "trainable_parameters": 11177025,
+  "augmentation_重复实验": 100017,
+  "code_identity": {
+    "base_commit": "unavailable",
+    "source_sha256": {
+      "analyze.py": "b9c4b57d023924388cbbd29e34832753acf4dc243bd5f43349946f6c2671fe4b",
+      "datasets.py": "7d112733267f36199da05b6d9bb400bda4eb8e6581de565abef66a7d4f5e7cea",
+      "engine.py": "660384b98343c66dc0d843a572449c6d587f906ca6f12192b28d2ebd4989a53b",
+      "evaluate.py": "82dd46df3c577c38d932b41f1ba0e7e25b151663352ab57816235f927457ac74",
+      "models/__init__.py": "4fdd82d7e2013bfdc17b152d8a3540f3d266f101d521c50da460cb5d9b89323b",
+      "models/classifier.py": "08f621c1094387f719bcc18b4e6ec4537de9c35b85f632069458343afa007574",
+      "models/mamba_block.py": "243a5affe3ec1b70e57bbd1b31e1b0675e60230720b0cb6575b353cae6686c14",
+      "models/selective_ssm.py": "1fe9fad6cef5008d7a5812321833bf3b13ea43c091827cc71f72030fa346e10f",
+      "predict.py": "3602343d5a20a7908fd05b4a65972438634174c7831ba7c64804f70be622e37e",
+      "prepare_data.py": "32ca3de01842ba5e2a48587bf8789fe21b532d25ba24cb1a95891fd899f165d3",
+      "run_experiments.py": "910afd03b6ea3ad391ddf59df7d72820522f7c9eb920fed143ebd540570d0488",
+      "train.py": "a848dc9f49ee14194d5b6fa7ebb574ae631ec5c1648e7b0d4ffb7fc3a24bcbea",
+      "utils/__init__.py": "4d0b31077f534187afaf3f69a94ef5f80a85a96903013b2e3ceb18288c3068ae",
+      "utils/checkpoint.py": "10146923ca4b3f0eee1a21c76d13dc35f9dd0a44b7005cec4b866aac1462402d",
+      "utils/config.py": "fa75507976ed0ed7eb91b0671f9fa1d3ac736abbaf1fd112c60a78a4ef30db08",
+      "utils/io.py": "4a061eb1023d30f6a1b64aa641df7f4f8cf61652ef344441c85b979df5582474",
+      "utils/metrics.py": "0e75d9f428013da5a6a96c0bd9e8141b8a570c6a15e60eb92b732381fb3d7f23",
+      "utils/plots.py": "ca6e544457aba154ba91449ce1bd721098f33f851c8a43324ba940856be3a4b0"
+    }
+  }
+}

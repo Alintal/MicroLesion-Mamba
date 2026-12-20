@@ -1,0 +1,7 @@
+2026-11-26T08:01:23+0800 ecs-76bc-92fb systemd[1]: Started archive/.venv/bin/python archive/重复三-replication/supplement-readout/readout27.py 27.
+2026-11-26T08:01:42+0800 ecs-76bc-92fb python[1754]: 27 1 0.8174858984689767
+2026-11-26T08:01:47+0800 ecs-76bc-92fb python[1754]: 27 12 0.8436744560838033
+2026-11-26T08:01:51+0800 ecs-76bc-92fb python[1754]: 27 24 0.8436744560838033
+2026-11-26T08:02:00+0800 ecs-76bc-92fb python[1754]: DONE 27 0.8232251521298174 {'difference': -0.014807302231237274, 'ci95': [-0.02961460446247466, -0.0004056795131845953], 'repeats': 2000, '重复实验': 2027} {'all': {'n': 381, 'dynamic': 0.7258823920962337, 'equal': 0.7254383221568544}, 'low': {'n': 104, 'dynamic': 0.6808147924360816, 'equal': 0.678027427163982}, 'middle': {'n': 99, 'dynamic': 0.7405429835354428, 'equal': 0.742853813308583}, 'high': {'n': 178, 'dynamic': 0.7440600989062008, 'equal': 0.7434529258379645}}
+2026-11-26T08:02:01+0800 ecs-76bc-92fb systemd[1]: 重复三-matched-cnn.service: Deactivated successfully.
+2026-11-26T08:02:01+0800 ecs-76bc-92fb systemd[1]: 重复三-matched-cnn.service: Consumed 29.503s CPU time.

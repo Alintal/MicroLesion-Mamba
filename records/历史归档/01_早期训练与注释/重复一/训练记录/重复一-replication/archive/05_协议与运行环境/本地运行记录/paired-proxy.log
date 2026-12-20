@@ -1,0 +1,3 @@
+continued_control AUROC=0.82393 AP=0.80217
+scaled_local AUROC=0.82353 AP=0.80168
+Saved outputs\第四章快速验证\B1共享权重配对小试\result.json

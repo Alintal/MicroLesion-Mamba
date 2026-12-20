@@ -1,0 +1,12 @@
+{
+  "preprocessing": {
+    "size": 256,
+    "mean": 0.3293594096021418,
+    "std": 0.19728347542724606,
+    "horizontal_flip": 0.5,
+    "brightness": 0.1,
+    "contrast": 0.1
+  },
+  "training_manifest_sha256": "508c84179697f39d1ae4f8326aff539cae23d5ce48d2e105f6ff8c470c299064",
+  "statistics": "patient_equal_original_valid_pixels"
+}

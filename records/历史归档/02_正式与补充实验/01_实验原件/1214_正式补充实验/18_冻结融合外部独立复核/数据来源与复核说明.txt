@@ -1,0 +1,14 @@
+第18轮｜新来源 BrEaST 独立于原训练、验证及此前两队列。此阶段没有再训练或选择权重。
+数据集：Pawłowska, A., Ćwierz-Pieńkowska, A., Domalik, A., Jaguś, D., Kasprzak, P., Matkowski, R., Fura, Ł., Nowicki, A., & Zolek, N. (2024). A Curated Benchmark Dataset for Ultrasound Based Breast Lesion Analysis (Breast-Lesions-USG) (Version 1) [dataset]. The Cancer Imaging Archive. https://doi.org/10.7937/9WKK-Q141
+文章：Pawłowska, A. et al. Curated benchmark dataset for ultrasound based breast lesion analysis. Scientific Data 11, 148 (2024). https://doi.org/10.1038/s41597-024-02984-z
+来源页面：https://www.cancerimagingarchive.net/collection/breast-lesions-usg/
+许可 CC BY 4.0，https://creativecommons.org/licenses/by/4.0/ 。数据原件未改，归档中另含本次筛选的图像、面积分组、模型输出及分析。引用时请同时列出数据和论文，遵循 TCIA 使用政策。无模型作者或数据提供者背书。
+原始影像和掩膜 https://www.cancerimagingarchive.net/wp-content/uploads/BrEaST-Lesions_USG-images_and_masks-Dec-15-2023.zip
+原始表 https://www.cancerimagingarchive.net/wp-content/uploads/BrEaST-Lesions-USG-clinical-data-Dec-15-2023.xlsx
+在 incoming 下分别保存为 tcia.zip 和 tcia.xlsx，散列值见 frozen/lock.json。依据官方 Classification 保留良性、恶性，排除正常。Mask_tumor_filename 用于计算原图目标病灶面积，Mask_other_filename 不合并。没有用人工标记、医师分级或表格变量作为模型输入。旧网络在原训练集上学习过病灶定位。
+
+审计顺序
+protocol18.txt 锁定主要与对照方案。source18.py 生成图像清单和独立评价用标签。run18.py 复用第17轮已拟合头、权重与阈值，按文件与灰度哈希比对，检查旧队列的24张图像，每次通过接口核验后才运行新推理。frozen 下的 pred_数字.csv 是未接触评价标签的输出，sealed.json 封存文件指纹。原始特征、Q、二值掩膜与分数在 raw_数字.npz 中。O 是原定位器；A3 和 R 前缀带下划线表示匹配接口的独立定位器。O_ring 是主候选。B4 是原完整模型，R 是原始未加区域的 ResNet-18。inside、globalref、ring 表示分别用内部、整图参照和邻域参照。
+evaluate18.py 离线评价，evaluation 下 01_三次平均指标.csv 为中文摘要。metrics.csv 对应每次重复与两种阈值。val 指原 BUS-BRA 验证患者的 Youden 阈值，fixed 指 0.5。paired.csv 的指标为前者减后者，区间为 AUROC 差的 2,000 次配对百分位区间；均值行共用每次抽样的患者。switches.csv 逐例比较检出和误报的双向变动；remove_one.csv 为最低组每次剔除一名恶性患者的分析。verify18.py 独立复核数值。
+supplement18.py 是另外标记的事后比较，按来源计算低组相对中、高组的增量差，使用全来源患者分层重抽样后在各占比子组内计算，故其子组区间与主分析固定子组人数的重抽样略有不同。它不改变模型和任何阈值。
+复算依赖相邻的第 17 轮与 P0-P5 和 15 文件夹。原始影像无需重复下载，先在独立副本中执行 source18.py（openpyxl），再用旧环境执行 run18.py（F17IMAGES 指向 work/validation1214/aux16/cache 用于旧接口核验）、evaluate18.py、verify18.py、supplement18.py。不需要重复训练。

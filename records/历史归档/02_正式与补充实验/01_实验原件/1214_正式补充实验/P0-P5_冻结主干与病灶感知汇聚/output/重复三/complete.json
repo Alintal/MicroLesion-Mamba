@@ -1,0 +1,19 @@
+{
+  "seconds": 5.67125940322876,
+  "files": {
+    "external_scores.csv": "6d97661aa742d861cceb6a4918d11db5e8aa5f67d4008dfe68b1801b40587e09",
+    "metrics.csv": "9bb167d3a0840124d17cdeae933f2e8cb64f2fdfc1e87621a286230b9c9073c9",
+    "parity.csv": "3759613a0c54fd8667a6c6eb18309b0a57c66adbcec73cc602b5d8de6be2b2c2",
+    "external_weight_by_image.csv": "1335e43718e8051e29f111f2f6b574e9a08774804890cec6aaa2ca14da566e7e",
+    "val_extra.npz": "de5813e2d8bbca564cdfb9bd85ccc4e759a6d80a3ea2f5aaaf1a8aacba7a28b9",
+    "paired.csv": "b2269158bd665ef8b0fb3af67c715f804084998217a12f971b2f95f78fd4fcad",
+    "weights.csv": "fcd4d4fbead4aba88ca86da7cb4a36bcee7cb440cd505b3c97e74c0f84c7642c",
+    "test_scores.csv": "900e98f0829723a2c88392031875570d279c9d0d7249dad1ce0ec83e1ff23b20",
+    "test_extra.npz": "79a746fac7e29b06ae97878d56a1cce087f94d120b9fd34b4ce302544eeda618",
+    "test_weight_by_image.csv": "7823c77f0a2dde5495c68228b4d1cd9ce29336d6467c7c7d257145e0a532e6ff",
+    "heads.json": "74aa75c7b3d0d2a980ee7c17f5ab056cc74b0633ad3e1525338de241a40f1406",
+    "val_scores.csv": "79f8f8a87794cb426f4a431bfac8b6d6623ef2138f9d43b088c277ec9db8e049",
+    "external_extra.npz": "dfecf5372f8286ec34c24c6a8380bd219119478daddb03818338b560b8bb5cc7",
+    "lock.json": "0d4d86176e7ee1ce062f46e4460ab00ffcd76505f8c77e6f1a30ffb81aba9883"
+  }
+}

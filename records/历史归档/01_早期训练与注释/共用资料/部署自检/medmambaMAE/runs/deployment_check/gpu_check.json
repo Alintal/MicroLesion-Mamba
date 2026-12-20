@@ -1,0 +1,23 @@
+{
+  "gpu": "Tesla V100-PCIE-32GB",
+  "torch": "2.6.0+cu118",
+  "cuda": "11.8",
+  "backend": [
+    "torch"
+  ],
+  "training_images": 2,
+  "input": [
+    2,
+    3,
+    256,
+    256
+  ],
+  "updates": 1,
+  "loss": 0.7291226387023926,
+  "seconds": 1.5220986439999251,
+  "peak_memory_mib": 528.8662109375,
+  "checkpoint": "runs/deployment_check/B4_one_batch.pth",
+  "checkpoint_sha256": "2eaffbdd2329a0ff0194948e7225be6ace1c5bd12a37914a2f33cc29a779a20f",
+  "reload_max_abs_error": 0.0,
+  "purpose": "deployment_check"
+}

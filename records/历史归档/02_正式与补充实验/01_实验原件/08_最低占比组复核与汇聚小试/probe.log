@@ -1,0 +1,43 @@
+archive {'重复实验': 17, 'sklearn': '1.7.2', 'patients': 107, 'max_abs_B4_prob_diff': np.float64(9.365800085481268e-07), 'auc_rebuilt': 0.8614020950846092, 'auc_archive': 0.8614020950846092, 'hash_B4': '8d911ee509d26709b1e0b4d948e66b428a3aa3da9ed401f3b2a9ef7adce3c762'}
+17 A3 base 0.473 0.127 [np.int64(33), np.int64(2)] 0.8517
+17 A3 original14 0.4595 0.1263 [np.int64(33), np.int64(1)] 0.8614
+17 A3 diag14 0.4865 0.152 [np.int64(34), np.int64(2)] 0.8606
+17 A3 global 0.4865 0.1278 [np.int64(33), np.int64(3)] 0.8606
+17 A3 inside 0.4865 0.1119 [np.int64(32), np.int64(4)] 0.8614
+17 A3 diag_inside 0.5135 0.1536 [np.int64(34), np.int64(4)] 0.8654
+17 A3 contrast 0.4865 0.1278 [np.int64(33), np.int64(3)] 0.8586
+17 A3 diag_contrast 0.4865 0.1278 [np.int64(33), np.int64(3)] 0.8618
+17 R base 0.5 0.2763 [np.int64(36), np.int64(1)] 0.8235
+17 R cross14 0.5 0.2763 [np.int64(36), np.int64(1)] 0.8405
+17 R diag14 0.5541 0.5286 [np.int64(37), np.int64(4)] 0.8521
+17 R global 0.5 0.2763 [np.int64(36), np.int64(1)] 0.8517
+17 R inside 0.6892 0.54 [np.int64(37), np.int64(14)] 0.8537
+17 R diag_inside 0.7297 0.5455 [np.int64(37), np.int64(17)] 0.865
+17 R contrast 0.5946 0.2 [np.int64(35), np.int64(9)] 0.8457
+17 R diag_contrast 0.6351 0.5345 [np.int64(37), np.int64(10)] 0.8654
+archive {'重复实验': 7, 'sklearn': '1.7.2', 'patients': 107, 'max_abs_B4_prob_diff': np.float64(1.6771720635633258e-06), 'auc_rebuilt': 0.8211120064464141, 'auc_archive': 0.8211120064464141, 'hash_B4': '9b81838a9d7260b0eec5fda8943c043671fe462e091283f8302606b2f54b63d5'}
+7 A3 base 0.5405 0.2786 [np.int64(36), np.int64(4)] 0.7998
+7 A3 original14 0.5676 0.2803 [np.int64(36), np.int64(6)] 0.8211
+7 A3 diag14 0.5541 0.2794 [np.int64(36), np.int64(5)] 0.8356
+7 A3 global 0.5541 0.2794 [np.int64(36), np.int64(5)] 0.8106
+7 A3 inside 0.6757 0.29 [np.int64(36), np.int64(14)] 0.836
+7 A3 diag_inside 0.6622 0.2885 [np.int64(36), np.int64(13)] 0.8433
+7 A3 contrast 0.7162 0.2955 [np.int64(36), np.int64(17)] 0.8348
+7 A3 diag_contrast 0.6757 0.29 [np.int64(36), np.int64(14)] 0.8465
+7 R base 0.5405 0.5278 [np.int64(37), np.int64(3)] 0.803
+7 R cross14 0.6081 0.5323 [np.int64(37), np.int64(8)] 0.8308
+7 R diag14 0.5811 0.5303 [np.int64(37), np.int64(6)] 0.857
+7 R global 0.5676 0.5294 [np.int64(37), np.int64(5)] 0.8296
+7 R inside 0.6757 0.5385 [np.int64(37), np.int64(13)] 0.8562
+7 R diag_inside 0.6757 0.5385 [np.int64(37), np.int64(13)] 0.8594
+7 R contrast 0.7432 0.5476 [np.int64(37), np.int64(18)] 0.855
+7 R diag_contrast 0.6757 0.5385 [np.int64(37), np.int64(13)] 0.8574
+archive {'重复实验': 27, 'sklearn': '1.7.2', 'patients': 107, 'max_abs_B4_prob_diff': np.float64(1.549460538097236e-06), 'auc_rebuilt': 0.8207091055600322, 'auc_archive': 0.8207091055600322, 'hash_B4': '0fab8da6db822d14d44316d0c6f12668e69e5c05e5aca6ae47090bc3453e11d2'}
+27 A3 base 0.6351 0.5345 [np.int64(37), np.int64(10)] 0.8191
+27 A3 original14 0.6351 0.5345 [np.int64(37), np.int64(10)] 0.8207
+27 A3 diag14 0.6351 0.5345 [np.int64(37), np.int64(10)] 0.8469
+27 A3 global 0.5946 0.5312 [np.int64(37), np.int64(7)] 0.8187
+27 A3 inside 0.7432 0.5476 [np.int64(37), np.int64(18)] 0.8433
+27 A3 diag_inside 0.7162 0.5435 [np.int64(37), np.int64(16)] 0.8493
+27 A3 contrast 0.7432 0.5476 [np.int64(37), np.int64(18)] 0.8489
+27 A3 diag_contrast 0.7297 0.5455 [np.int64(37), np.int64(17)] 0.8562

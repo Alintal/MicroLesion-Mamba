@@ -1,0 +1,30 @@
+{
+  "synthetic": true,
+  "method": "Table S3 fixed features; no ICC or refitting selection",
+  "manifest_sha256": "7b26c024f0be26ee5057900798d5a86d9c7bf0bee15f7a133e68e92e8d8cef76",
+  "package_versions": {
+    "python": "3.9.13",
+    "radiomics": "v3.1.0",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "sklearn": "1.5.2"
+  },
+  "重复实验": "重复一",
+  "rows": 24,
+  "width": 8.0,
+  "unit": "px",
+  "binWidth": 5,
+  "wavelet": "coif1",
+  "model": {
+    "In": {
+      "n_features": 10,
+      "trees": 500,
+      "val_threshold": 0.298
+    },
+    "InPeri": {
+      "n_features": 19,
+      "trees": 500,
+      "val_threshold": 0.712
+    }
+  }
+}

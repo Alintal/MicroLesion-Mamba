@@ -1,0 +1,22 @@
+{
+  "format_version": 1,
+  "checkpoint": "archive/medmambaMAE/runs/A3_parallel_gated_重复一/best.pth",
+  "checkpoint_sha256": "21bb6b12708526249a82441c60775b66e3c74a8d208c201f97efbf9167988467",
+  "threshold": 0.18735605478286743,
+  "preprocessing": {
+    "size": 256,
+    "mean": 0.3293594096021418,
+    "std": 0.19728347542724606,
+    "horizontal_flip": 0.5,
+    "brightness": 0.1,
+    "contrast": 0.1
+  },
+  "label_map": {
+    "benign": 0,
+    "malignant": 1
+  },
+  "重复实验": "重复一",
+  "amp": false,
+  "aggregation": "patient_arithmetic_mean_probability",
+  "threshold_rule": "validation_patient_Youden_smallest_tie_p_ge_t"
+}

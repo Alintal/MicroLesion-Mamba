@@ -1,0 +1,19 @@
+archive/Mamba论文_会后补充实验归档_1215\09_跨主干完整模型与阈值策略对照_表6-9和表6-11\04_划分与前向依赖\transfer_deps16\timm\models\layers\__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+2.6.0+cu124 NVIDIA GeForce GTX 1660 Ti ConvNeur-M1
+ConvNeur-M1 17 train 0 1303 2.5
+ConvNeur-M1 17 train 320 1303 6.2
+ConvNeur-M1 17 train 640 1303 9.9
+ConvNeur-M1 17 train 960 1303 13.9
+ConvNeur-M1 17 train 1280 1303 18.1
+comparison {'gated_global': 0.0, 'lesion': 0.0}
+ConvNeur-M1 17 val 0 191 19.1
+comparison {'gated_global': 0.0, 'lesion': 0.0}
+ConvNeur-M1 17 test 0 381 21.6
+ConvNeur-M1 17 test 320 381 25.2
+comparison {'gated_global': 0.0, 'lesion': 0.0}
+ConvNeur-M1 17 external 0 645 26.8
+ConvNeur-M1 17 external 320 645 30.8
+ConvNeur-M1 17 external 640 645 34.4
+comparison {'gated_global': 0.0, 'lesion': 0.0}
+DONE ConvNeur-M1 17

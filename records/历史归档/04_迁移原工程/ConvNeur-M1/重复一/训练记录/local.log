@@ -1,0 +1,10 @@
+archive/convneur-m1-重复一/env/lib/python3.10/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+decoder 17 6 0.6943
+decoder 17 12 0.5357
+decoder 17 18 0.4502
+decoder 17 24 0.4068
+17 1 0.7276390008058018
+17 12 0.7896857373086221
+17 24 0.7941176470588235
+Four groups completed

@@ -1,0 +1,17 @@
+Error importing huggingface_hub.hf_api: No module named 'urllib3'
+archive/supplement-readout-1124/speed/deps/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+archive/supplement-readout-1124/speed/deps/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Layer scale conv None
+First layer convblock_posenc
+0 1.552737449999995
+1 0.20708090300001913
+2 0.20669339100004436
+3 0.2058827209999663
+4 0.20666620400004376
+5 0.20704851300001792
+6 0.20731403800004955
+7 0.20747893800000838
+8 0.20724327300001733
+9 0.20980065199989895

@@ -1,0 +1,16 @@
+[project]
+name = "lesion-mamba-classification"
+version = "0.1.0"
+description = "End-to-end lesion classification with spatial-channel Mamba and context-guided dynamic local enhancement"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.6,<2.7", "torchvision>=0.21,<0.22", "numpy>=1.26,<3", "Pillow>=10", "scikit-learn>=1.4,<2", "matplotlib>=3.8,<4"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+exclude = [".venv", "Dataset_BUSI_with_GT"]

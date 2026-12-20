@@ -1,0 +1,2 @@
+﻿network,重复实验,stage,width,grid,n,head_width,gradient_error,gate_gradient_norm,model_hash,decoder_hash,src_hash
+ConvNeur-M1,重复一,S2,80,32,2,80,0.0,0.058386235032230616,026682375b9f5a53d4872b077eb8aee1cdba8602e513e22e759fde0a48285c8e,51a5fef2fda1cf9808b62e8603d2d07001b0f78bbe1fc3dd5ed1179a8a182033,a6927cd7009127bbe49f22473b33ee4585e00baad7595805c4e08b88025f3b91

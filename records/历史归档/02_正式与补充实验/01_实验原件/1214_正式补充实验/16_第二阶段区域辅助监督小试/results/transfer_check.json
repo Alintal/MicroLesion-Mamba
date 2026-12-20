@@ -1,0 +1,11 @@
+{
+  "runs": [
+    "U-Net_17",
+    "U-Net_7",
+    "U-Net_27",
+    "ConvNeur-M1_17"
+  ],
+  "comparisons": 80,
+  "max_logit_error": 1.1444091796875e-05,
+  "source_reference_count": 24
+}

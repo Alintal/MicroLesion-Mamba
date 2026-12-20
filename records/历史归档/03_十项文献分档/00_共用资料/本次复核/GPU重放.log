@@ -1,0 +1,106 @@
+Torch 2.6.0+cu124 0.21.0+cu124 NVIDIA GeForce GTX 1660 Ti 2.3.5
+BEGIN 17 train 1303 Fri Dec 18 15:37:08 2026
+17 train 0 2.1
+17 train 300 7.0
+17 train 600 11.6
+17 train 900 16.5
+17 train 1200 20.6
+DONE 17 train 24.709462642669678
+BEGIN 17 val 191 Fri Dec 18 15:37:33 2026
+17 val 0 0.1
+DONE 17 val 3.5416338443756104
+BEGIN 17 test 381 Fri Dec 18 15:37:37 2026
+17 test 0 0.1
+17 test 300 4.5
+DONE 17 test 6.1854658126831055
+BEGIN 17 external 645 Fri Dec 18 15:37:43 2026
+17 external 0 0.1
+17 external 300 6.3
+17 external 600 12.2
+DONE 17 external 14.465855836868286
+QC {'重复实验': 17, 'split': 'train', 'n': 1303, 'mask_different_images': 0, 'A3_max_error': 2.86102294921875e-06, 'O_z14_max_error': 0.0, 'O2_PostL_max_error': 4.291534423828125e-06, 'O2_PostS_max_error': 1.9073486328125e-06, 'H_max_error': 0.0}
+QC {'重复实验': 17, 'split': 'val', 'n': 191, 'mask_different_images': 0, 'A3_max_error': 2.3096799850463867e-06, 'O_z14_max_error': 0.0, 'O2_PostL_max_error': 2.1457672119140625e-06, 'O2_PostS_max_error': 1.1920928955078125e-06, 'H_max_error': 0.0}
+QC {'重复实验': 17, 'split': 'test', 'n': 381, 'mask_different_images': 0, 'A3_max_error': 1.9073486328125e-06, 'O_z14_max_error': 0.0, 'O2_PostL_max_error': 2.1457672119140625e-06, 'O2_PostS_max_error': 1.430511474609375e-06, 'H_max_error': 0.0}
+QC {'重复实验': 17, 'split': 'external', 'n': 645, 'mask_different_images': 0, 'A3_max_error': 1.9073486328125e-06, 'O_z14_max_error': 0.0, 'O2_PostL_max_error': 2.384185791015625e-06, 'O2_PostS_max_error': 2.7418136596679688e-06, 'H_max_error': 0.0}
+BEGIN 7 train 1303 Fri Dec 18 15:37:58 2026
+7 train 0 0.1
+7 train 300 4.0
+7 train 600 8.6
+7 train 900 13.5
+7 train 1200 18.2
+DONE 7 train 22.429935216903687
+BEGIN 7 val 191 Fri Dec 18 15:38:21 2026
+7 val 0 0.2
+DONE 7 val 3.6428945064544678
+BEGIN 7 test 381 Fri Dec 18 15:38:24 2026
+7 test 0 0.1
+7 test 300 4.7
+DONE 7 test 6.730568170547485
+BEGIN 7 external 645 Fri Dec 18 15:38:31 2026
+7 external 0 0.1
+7 external 300 7.7
+7 external 600 14.8
+DONE 7 external 17.0901939868927
+QC {'重复实验': 7, 'split': 'train', 'n': 1303, 'mask_different_images': 0, 'A3_max_error': 2.86102294921875e-06, 'O_z14_max_error': 0.0, 'O2_PostL_max_error': 1.430511474609375e-06, 'O2_PostS_max_error': 1.6689300537109375e-06, 'H_max_error': 0.0}
+QC {'重复实验': 7, 'split': 'val', 'n': 191, 'mask_different_images': 0, 'A3_max_error': 2.86102294921875e-06, 'O_z14_max_error': 0.0, 'O2_PostL_max_error': 1.9073486328125e-06, 'O2_PostS_max_error': 1.7881393432617188e-06, 'H_max_error': 0.0}
+QC {'重复实验': 7, 'split': 'test', 'n': 381, 'mask_different_images': 1, 'A3_max_error': 2.384185791015625e-06, 'O_z14_max_error': 0.021593689918518066, 'O2_PostL_max_error': 2.6226043701171875e-06, 'O2_PostS_max_error': 1.7881393432617188e-06, 'H_max_error': 0.011874198913574219}
+QC {'重复实验': 7, 'split': 'external', 'n': 645, 'mask_different_images': 0, 'A3_max_error': 2.384185791015625e-06, 'O_z14_max_error': 0.0, 'O2_PostL_max_error': 3.5762786865234375e-06, 'O2_PostS_max_error': 1.9073486328125e-06, 'H_max_error': 0.0}
+BEGIN 27 train 1303 Fri Dec 18 15:38:49 2026
+27 train 0 0.1
+27 train 300 4.8
+27 train 600 9.6
+27 train 900 14.6
+27 train 1200 19.5
+DONE 27 train 23.793797254562378
+BEGIN 27 val 191 Fri Dec 18 15:39:13 2026
+27 val 0 0.2
+DONE 27 val 3.8442022800445557
+BEGIN 27 test 381 Fri Dec 18 15:39:17 2026
+27 test 0 0.1
+27 test 300 5.2
+DONE 27 test 7.44452428817749
+BEGIN 27 external 645 Fri Dec 18 15:39:24 2026
+27 external 0 0.1
+27 external 300 6.4
+27 external 600 12.7
+DONE 27 external 14.980459451675415
+QC {'重复实验': 27, 'split': 'train', 'n': 1303, 'mask_different_images': 0, 'A3_max_error': 3.337860107421875e-06, 'O_z14_max_error': 0.0, 'O2_PostL_max_error': 1.9073486328125e-06, 'O2_PostS_max_error': 2.1457672119140625e-06, 'H_max_error': 0.0}
+QC {'重复实验': 27, 'split': 'val', 'n': 191, 'mask_different_images': 0, 'A3_max_error': 2.2649765014648438e-06, 'O_z14_max_error': 0.0, 'O2_PostL_max_error': 1.1920928955078125e-06, 'O2_PostS_max_error': 1.1920928955078125e-06, 'H_max_error': 0.0}
+QC {'重复实验': 27, 'split': 'test', 'n': 381, 'mask_different_images': 0, 'A3_max_error': 2.86102294921875e-06, 'O_z14_max_error': 0.0, 'O2_PostL_max_error': 1.6689300537109375e-06, 'O2_PostS_max_error': 1.430511474609375e-06, 'H_max_error': 0.0}
+QC {'重复实验': 27, 'split': 'external', 'n': 645, 'mask_different_images': 0, 'A3_max_error': 2.86102294921875e-06, 'O_z14_max_error': 0.0, 'O2_PostL_max_error': 4.410743713378906e-06, 'O2_PostS_max_error': 2.86102294921875e-06, 'H_max_error': 0.0}
+Traceback (most recent call last):
+  File "archive/Mamba_十项文献对照实验_1218\00_共用资料\本次复核\replay.py", line 108, in <module>
+    for step in steps:{'cache':restore_cache,'enc':enc_run,'head':head_run}[step]()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "archive/Mamba_十项文献对照实验_1218\00_共用资料\本次复核\replay.py", line 87, in head_run
+    hh=importlib.import_module('heads')
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "archive/.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\importlib\__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "archive/Mamba_十项文献对照实验_1218\00_共用资料\1218原件\heads.py", line 8, in <module>
+    from sklearn.metrics import roc_auc_score,log_loss
+  File "archive/AppData\Local\Temp\mamba1218auditlibs\sklearn\__init__.py", line 73, in <module>
+    from .base import clone  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "archive/AppData\Local\Temp\mamba1218auditlibs\sklearn\base.py", line 19, in <module>
+    from .utils._estimator_html_repr import _HTMLDocumentationLinkMixin, estimator_html_repr
+  File "archive/AppData\Local\Temp\mamba1218auditlibs\sklearn\utils\__init__.py", line 13, in <module>
+    from . import _joblib, metadata_routing
+  File "archive/AppData\Local\Temp\mamba1218auditlibs\sklearn\utils\_joblib.py", line 12, in <module>
+    import joblib
+  File "archive/AppData\Local\Temp\mamba1218auditlibs\joblib\__init__.py", line 114, in <module>
+    from ._cloudpickle_wrapper import wrap_non_picklable_objects
+  File "archive/AppData\Local\Temp\mamba1218auditlibs\joblib\_cloudpickle_wrapper.py", line 14, in <module>
+    from .externals.loky import wrap_non_picklable_objects
+  File "archive/AppData\Local\Temp\mamba1218auditlibs\joblib\externals\loky\__init__.py", line 22, in <module>
+    from .cloudpickle_wrapper import wrap_non_picklable_objects
+  File "archive/AppData\Local\Temp\mamba1218auditlibs\joblib\externals\loky\cloudpickle_wrapper.py", line 3, in <module>
+    from cloudpickle import dumps, loads
+ModuleNotFoundError: No module named 'cloudpickle'

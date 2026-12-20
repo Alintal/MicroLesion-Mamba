@@ -1,0 +1,9 @@
+REPLAY_OK 17 4.172325134277344e-07
+Traceback (most recent call last):
+  File "archive/validation1214/regional/robustness.py", line 96, in <module>
+    for k in (17,7,27):run(k,sys.argv[1])
+  File "archive/.venv/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "archive/validation1214/regional/robustness.py", line 86, in run
+    summary.append(dict(重复实验=重复实验,mode=mode,threshold=threshold,replay_max_abs_error=replay,empty_fallback=int(empty.sum()),
+TypeError: dict() got multiple values for keyword argument 'threshold'

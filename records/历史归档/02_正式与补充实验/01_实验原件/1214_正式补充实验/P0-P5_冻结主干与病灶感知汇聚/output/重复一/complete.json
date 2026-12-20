@@ -1,0 +1,19 @@
+{
+  "seconds": 8.518730640411377,
+  "files": {
+    "external_scores.csv": "da80b233821fc75f2cd3ef5d0b4ea241bded5d60c35ba0ec436c9e369fa00aa2",
+    "metrics.csv": "582c3ca4983891c5d463278b2a36637d512c2834d6c96d9f53f457a49f2c8d19",
+    "parity.csv": "a9654a1d1adeddb258598404cc13a6a7d0b2d6e8c288968ca7da5be53d092b2a",
+    "external_weight_by_image.csv": "354dbf91527d3e4a20f8fd29068add9611401acb13325444c7b53b8d1ced7518",
+    "val_extra.npz": "c540d77cfe2b9ad47e9dc256e5bf64366a43166c599b4249118a3b4d8460dbac",
+    "paired.csv": "192464751f52799ddf6195e0e491479979ede82772933e516644212f3446a987",
+    "weights.csv": "1c431e9242440374c4ac439d3df7adba5a98192e947759401ec114ffa4af8426",
+    "test_scores.csv": "abbb41a59fb4e50e37bf9e4be8a88f93ffc0dcb3ebc55c84afc4012340c5dd0f",
+    "test_extra.npz": "070c131e682c8a649768568c9f6097d816ccff12f1254f28332e6607c0cd6e1b",
+    "test_weight_by_image.csv": "f7e037c8010d483fe2efb136cd30ccc606604e376ae2b893fff2371fb5d4b945",
+    "heads.json": "8a5c9c21a1b0815510ba1f8d911eac8d08f43546cd44eec3b6f8c488e73b04f2",
+    "val_scores.csv": "acb212db5c71d99037c12d86789dcee153bb943df7c3cbfbceb46b71cd27cfa4",
+    "external_extra.npz": "3c1728db84299cdebf4985c0fb8b24c163265496901bada5460f14b2b8cdfe8b",
+    "lock.json": "717d8391f37ce5c44f2c5ff8645f37e42f522f0c9a8831ad8273873f6219ca02"
+  }
+}

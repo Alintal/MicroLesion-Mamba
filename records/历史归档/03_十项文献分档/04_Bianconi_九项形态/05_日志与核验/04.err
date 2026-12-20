@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "archive/Desktop\定稿\创新对照实验1218\traditional.py", line 85, in <module>
+    for k in ['train','val','test','external']:work(s,k)
+  File "archive/Desktop\定稿\创新对照实验1218\traditional.py", line 49, in work
+    if not (p/'verified.json').exists():raise RuntimeError('pending '+str(p))
+RuntimeError: pending archive/Desktop\定稿\创新对照实验1218\qc\27_external

@@ -1,0 +1,38 @@
+curl: c(35) sucrhanl: (35) schannel: failed to receive handshakneel, SS:L/TLS c ofainlneed toc treion ceive handshake, SSL/TLS connectionfail edfail
+ed
+2415919104 Command '['curl.exe', '-sfSL', '--connect-timeout', '8', '--max-time', '110', '--retry', '2', '-r', '2415919104-2432696319', 'https://download.pytorch.org/whl/cu124/torch-2.6.0%2Bcu124-cp312-cp312-win_amd64.whl', '-o', 'archive/validation1214\\cuda_runtime16\\part002415919104.cdn']' returned non-zero exit status 35.
+2449473536 Command '['curl.exe', '-sfSL', '--connect-timeout', '8', '--max-time', '110', '--retry', '2', '-r', '2449473536-2466250751', 'https://download.pytorch.org/whl/cu124/torch-2.6.0%2Bcu124-cp312-cp312-win_amd64.whl', '-o', 'archive/validation1214\\cuda_runtime16\\part002449473536.cdn']' returned non-zero exit status 35.
+prefetch 0 Mon Dec 14 21:15:57 2026
+prefetch 12 Mon Dec 14 21:16:54 2026
+prefetch 24 Mon Dec 14 21:18:34 2026
+prefetch 36 Mon Dec 14 21:20:01 2026
+prefetch 48 Mon Dec 14 21:21:09 2026
+curl: (28) Operation timed out after 110014 milliseconds with 16448962 out of 16777216 bytes received
+curl: (28) Operation timed out after 110008 milliseconds with 16546773 out of 16777216 bytes received
+prefetch 60 Mon Dec 14 21:23:57 2026
+curl: (28) Operation timed out after 110009 milliseconds with 11163182 out of 16777216 bytes received
+curl: (28) Operation timed out after 110004 milliseconds with 12075579 out of 16777216 bytes received
+curl: (28) Operation timed out after 110016 milliseconds with 11318825 out of 16777216 bytes received
+curl: (28) Operation timed out after 110015 milliseconds with 8566313 out of 16777216 bytes received
+curl: (28) Operation timed out after 110015 milliseconds with 6345446 out of 16777216 bytes received
+curl: (28) Operation timed out after 110013 milliseconds with 16513862 out of 16777216 bytes received
+curl: (28) Operation timed out after 110008 milliseconds with 10226170 out of 16777216 bytes received
+curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed
+1157627904 Command '['curl.exe', '-sfSL', '--connect-timeout', '8', '--max-time', '110', '--retry', '2', '-r', '1157627904-1174405119', 'https://download.pytorch.org/whl/cu124/torch-2.6.0%2Bcu124-cp312-cp312-win_amd64.whl', '-o', 'archive/validation1214\\cuda_runtime16\\part001157627904.cdn']' returned non-zero exit status 35.
+curl: (28) Operation timed out after 110017 milliseconds with 15010092 out of 16777216 bytes received
+curl: (28) Operation timed out after 110002 milliseconds with 14312381 out of 16777216 bytes received
+curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed
+1124073472 Command '['curl.exe', '-sfSL', '--connect-timeout', '8', '--max-time', '110', '--retry', '2', '-r', '1124073472-1140850687', 'https://download.pytorch.org/whl/cu124/torch-2.6.0%2Bcu124-cp312-cp312-win_amd64.whl', '-o', 'archive/validation1214\\cuda_runtime16\\part001124073472.cdn']' returned non-zero exit status 35.
+curl: (28) Operation timed out after 110000 milliseconds with 12259158 out of 16777216 bytes received
+prefetch 72 Mon Dec 14 21:29:09 2026
+curl: (28) Operation timed out after 110008 milliseconds with 13313266 out of 16777216 bytes received
+curl: (28) Operation timed out after 110014 milliseconds with 8305683 out of 16777216 bytes received
+prefetch 84 Mon Dec 14 21:30:34 2026
+curl: (28) Operation timed out after 110012 milliseconds with 10516009 out of 16777216 bytes received
+curl: (28) Operation timed out after 110015 milliseconds with 13577934 out of 16777216 bytes received
+curl: (28) Operation timed out after 110009 milliseconds with 14797057 out of 16777216 bytes received
+prefetch 96 Mon Dec 14 21:32:53 2026
+prefetch 108 Mon Dec 14 21:32:53 2026
+prefetch 120 Mon Dec 14 21:32:53 2026
+prefetch 132 Mon Dec 14 21:32:53 2026
+prefetch 144 Mon Dec 14 21:32:53 2026

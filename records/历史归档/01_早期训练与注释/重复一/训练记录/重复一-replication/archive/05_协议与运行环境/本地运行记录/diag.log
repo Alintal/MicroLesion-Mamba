@@ -1,0 +1,5 @@
+intact AUROC=0.88889 AP=0.92638
+off_stage2 AUROC=0.90278 AP=0.93975
+off_stage3 AUROC=0.90972 AP=0.94562
+off_both AUROC=0.90972 AP=0.94562
+Saved outputs\第四章快速验证\B1阶段诊断\result.json

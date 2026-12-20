@@ -1,0 +1,8 @@
+locked before inference 459 1 1150ea6b166a3f0fd18a362c28adb99638a3d726039929cf6196f940cfeabbbb Tue Dec 15 08:48:28 2026
+environment cuda 2.6.0+cu124 Tue Dec 15 08:48:30 2026
+prior parity 17 24 1.2228222731058835e-06 A3 Tue Dec 15 08:48:40 2026
+frozen predictions 17 459 Tue Dec 15 08:48:45 2026
+prior parity 7 24 1.617202686321484e-06 A3_ring Tue Dec 15 08:48:47 2026
+frozen predictions 7 459 Tue Dec 15 08:48:52 2026
+prior parity 27 24 1.8077071004540812e-06 R_globalref Tue Dec 15 08:48:53 2026
+frozen predictions 27 459 Tue Dec 15 08:48:58 2026

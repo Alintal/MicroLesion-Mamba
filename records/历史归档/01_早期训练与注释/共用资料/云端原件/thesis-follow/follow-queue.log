@@ -1,0 +1,34 @@
+2026-11-19T23:40:55+08:00 Waiting for the active 重复一 table 5-7 queue
+Written verified patient-level rows: ['ResNet-18 载体', '单空间 Mamba（A0）', '空间通道协同（A3）', '完整模型（B4）', 'B4 − A0', 'B4 − A3']
+2026-11-20T07:03:33+08:00 A0_spatial: predict.py
+2026-11-20T07:03:58+08:00 A3_parallel_gated: predict.py
+2026-11-20T07:04:27+08:00 B4_full: predict.py
+2026-11-20T07:04:56+08:00 MedMamba_T: train.py
+2026-11-20T08:06:14+08:00 MedMamba-T canceled by user. Continue with three external evaluations and table 5-11.
+Traceback (most recent call last):
+  File "archive/thesis-follow/follow_tables.py", line 189, in <module>
+    if __name__=="__main__":
+  File "archive/thesis-follow/follow_tables.py", line 146, in external_evaluation
+    for name,label in EXTERNAL_MODELS:
+  File "archive/thesis-follow/follow_tables.py", line 63, in ensure_trained
+    args.extend(["--resume", target / "last.pth"])
+  File "archive/thesis-follow/follow_tables.py", line 43, in invoke
+    with (OUTPUT / f"{name}_重复实验{重复实验}.log").open("a") as stream:
+  File "environment/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['archive/.venv/bin/python', 'train.py', '--config', 'archive/medmambaMAE/runs/tables5-8_5-11/MedMamba_T_重复一.json']' died with <Signals.SIGTERM: 15>.
+2026-11-20T08:06:14+08:00 Waiting for the active 重复一 table 5-7 queue
+Written verified patient-level rows: ['ResNet-18 载体', '单空间 Mamba（A0）', '空间通道协同（A3）', '完整模型（B4）', 'B4 − A0', 'B4 − A3']
+2026-11-20T08:06:16+08:00 表5-8 单重复实验完成
+2026-11-20T08:06:17+08:00 B4_full: archive/thesis-follow/alpha_follow.py
+2026-11-20T08:07:08+08:00 A1_serial: train.py
+2026-11-20T10:53:45+08:00 A1_serial: predict.py
+2026-11-20T10:53:59+08:00 A2_parallel_fixed: train.py
+2026-11-20T13:42:00+08:00 A2_parallel_fixed: predict.py
+2026-11-20T13:42:14+08:00 B1_static: train.py
+2026-11-20T16:28:07+08:00 重复一 core ablations staged; waiting for previous controller lock.
+Terminated
+2026-11-20T16:28:07+08:00 Own queue lock; keeping the in-flight B1 worker, PID 188917; then B2 and B3.
+2026-11-20T16:36:24+08:00 Continuing 重复一 core queue
+2026-11-20T16:36:25+08:00 B1_static: predict.py
+2026-11-20T16:36:40+08:00 B2_mean_kernels: train.py

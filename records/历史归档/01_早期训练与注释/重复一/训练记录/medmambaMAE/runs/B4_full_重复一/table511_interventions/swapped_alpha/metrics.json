@@ -1,0 +1,27 @@
+{
+  "metrics": {
+    "n": 213,
+    "positives": 68,
+    "negatives": 145,
+    "threshold": 0.2625036183744669,
+    "auroc": 0.7167342799188641,
+    "ap": 0.6233213670930453,
+    "accuracy": 0.6807511737089202,
+    "sensitivity": 0.6323529411764706,
+    "specificity": 0.7034482758620689,
+    "ppv": 0.5,
+    "f1": 0.5584415584415584,
+    "balanced_accuracy": 0.6679006085192698,
+    "cross_entropy": 0.828563826622203,
+    "tp": 43,
+    "tn": 102,
+    "fp": 43,
+    "fn": 25
+  },
+  "threshold": 0.2625036183744669,
+  "checkpoint_sha256": "bd26d369c9bf435bef70e2ca5090cf21bfc1f09180126261c0b4b01489a724f0",
+  "unit": "patient",
+  "n": 213,
+  "manifest_sha256": "a8a86f251e597610d745223bfe19211b6a4040f53e05b48769e3380ed5f44f69",
+  "image_content_sha256": "5177675a51416c374340fc4c7a60435581a5c6f880e945d986a72f9b91ae058f"
+}

@@ -1,0 +1,4 @@
+........................s................                                [100%]
+=========================== short test summary info ===========================
+SKIPPED [1] tests\test_model.py:141: CUDA unavailable
+40 passed, 1 skipped in 24.40s

@@ -1,0 +1,3 @@
+﻿image_id,image_path,label,patient_id,reason
+benign/benign (433).png,archive/ch5-verifiable\busi-source\benign\benign (433).png,0,,unresolved_cross_label_pixel_duplicate
+malignant/malignant (145).png,archive/ch5-verifiable\busi-source\malignant\malignant (145).png,1,,unresolved_cross_label_pixel_duplicate

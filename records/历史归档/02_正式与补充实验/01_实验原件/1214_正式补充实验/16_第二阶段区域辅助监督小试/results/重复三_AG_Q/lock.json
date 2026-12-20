@@ -1,0 +1,14 @@
+{
+  "重复实验": "重复三",
+  "variant": "AG",
+  "arm": "Q",
+  "thresholds": {
+    "global_head": 0.295153972890423,
+    "region_head": 0.30213824390215327,
+    "half": 0.3562098551474038
+  },
+  "base": "db6076902984a013ab9a4de757b39a2fe83379b8fc380533f92520c1470e1525",
+  "weights": "fc0fd5fb08e10c0a48ecc498846af37100a064f6a60eadd4d2d291924d9c2fa3",
+  "val": "5a6c6f79d70f13a4dfddc501ec108c5b8d797a17d0dfdb702aedf8d610b12207",
+  "time": 1797255518.4135327
+}

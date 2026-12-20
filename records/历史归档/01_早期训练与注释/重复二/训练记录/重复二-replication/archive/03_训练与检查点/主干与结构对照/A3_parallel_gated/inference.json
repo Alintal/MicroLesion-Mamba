@@ -1,0 +1,63 @@
+{
+  "format_version": 1,
+  "checkpoint": "archive/重复二-replication/runs/A3_parallel_gated/best.pth",
+  "checkpoint_sha256": "97e82d3405de0d777f6c879ee94a2567740f5cb68c6e898bd371a09e08ab13c7",
+  "threshold": 0.5102532804012299,
+  "threshold_rule": "validation_patient_Youden_smallest_tie_p_ge_t",
+  "label_map": {
+    "benign": 0,
+    "malignant": 1
+  },
+  "preprocessing": {
+    "size": 256,
+    "mean": 0.3293594096021418,
+    "std": 0.19728347542724606,
+    "horizontal_flip": 0.5,
+    "brightness": 0.1,
+    "contrast": 0.1
+  },
+  "aggregation": "patient_arithmetic_mean_probability",
+  "amp": true,
+  "重复实验": "重复二",
+  "best_epoch": 44,
+  "validation_manifest_sha256": "35f2f4b1282a724c62f3a42211f2dad557d4e4d482c89bb26ed18004726139d2",
+  "validation_metrics": {
+    "n": 107,
+    "positives": 34,
+    "negatives": 73,
+    "threshold": 0.5102532804012299,
+    "auroc": 0.7997582594681708,
+    "ap": 0.776634937379616,
+    "accuracy": 0.8785046728971962,
+    "sensitivity": 0.7058823529411765,
+    "specificity": 0.958904109589041,
+    "ppv": 0.8888888888888888,
+    "f1": 0.7868852459016393,
+    "balanced_accuracy": 0.8323932312651088,
+    "cross_entropy": 0.5473717834406636,
+    "tp": 24,
+    "tn": 70,
+    "fp": 3,
+    "fn": 10
+  },
+  "validation_metrics_at_05": {
+    "n": 107,
+    "positives": 34,
+    "negatives": 73,
+    "threshold": 0.5,
+    "auroc": 0.7997582594681708,
+    "ap": 0.776634937379616,
+    "accuracy": 0.8785046728971962,
+    "sensitivity": 0.7058823529411765,
+    "specificity": 0.958904109589041,
+    "ppv": 0.8888888888888888,
+    "f1": 0.7868852459016393,
+    "balanced_accuracy": 0.8323932312651088,
+    "cross_entropy": 0.5473717834406636,
+    "tp": 24,
+    "tn": 70,
+    "fp": 3,
+    "fn": 10
+  },
+  "reload_max_logit_error": 0.0
+}

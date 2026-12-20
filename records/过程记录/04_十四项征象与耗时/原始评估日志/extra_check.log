@@ -1,0 +1,18 @@
+{'split': 'train', 'images': 1303, 'masks': 1303, 'shapes_mismatch': 0, 'files_mismatch': 0, 'occupancy_abs_max': 0.0, 'gt1e_9': 0, 'low_changed': 0}
+{'split': 'val', 'images': 191, 'masks': 191, 'shapes_mismatch': 0, 'files_mismatch': 0, 'occupancy_abs_max': 0.0, 'gt1e_9': 0, 'low_changed': 0}
+{'split': 'test', 'images': 381, 'masks': 381, 'shapes_mismatch': 0, 'files_mismatch': 0, 'occupancy_abs_max': 0.0, 'gt1e_9': 0, 'low_changed': 0}
+{'split': 'external', 'images': 645, 'masks': 663, 'shapes_mismatch': 0, 'files_mismatch': 0, 'occupancy_abs_max': 0.0, 'gt1e_9': 0, 'low_changed': 0}
+extern24 Counter({('UCLM', True): 263, ('OASBUD', True): 196}) 460 offline excluded 1
+validate18 Counter({('BrEaST', True): 252}) 252 offline excluded 0
+Counter({'OK': 118, 'invalid syntax (make1218.py, line 33)': 1, 'invalid syntax (morph.py, line 303)': 1})
+references
+cbam 6a2115f71541
+coord c40cc881d0a2
+aff 8e7a548202cd
+zonal 7b71cdbb7057
+gated 21775302071d
+sua 49287f012a64
+morph 124f09fe4d78
+radio da6b2f531a39
+整图训练核对.csv 15 matched
+评分头训练核对.csv 12 matched

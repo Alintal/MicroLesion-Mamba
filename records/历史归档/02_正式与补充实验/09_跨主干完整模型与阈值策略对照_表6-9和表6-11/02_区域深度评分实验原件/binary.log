@@ -1,0 +1,13 @@
+U-Net 17 val max z error vs archived logits 2.6226043701171875e-06
+U-Net 7 val max z error vs archived logits 4.291534423828125e-06
+U-Net 27 val max z error vs archived logits 2.4139881134033203e-06
+ConvNeur-M1 17 val max z error vs archived logits 4.76837158203125e-07
+U-Net 17 test max z error vs archived logits 2.384185791015625e-06
+U-Net 17 external max z error vs archived logits 2.384185791015625e-06
+U-Net 7 test max z error vs archived logits 4.708766937255859e-06
+U-Net 7 external max z error vs archived logits 5.319714546203613e-06
+U-Net 27 test max z error vs archived logits 2.384185791015625e-06
+U-Net 27 external max z error vs archived logits 4.589557647705078e-06
+ConvNeur-M1 17 test max z error vs archived logits 7.152557373046875e-07
+ConvNeur-M1 17 external max z error vs archived logits 9.5367431640625e-07
+reproduced 32 control rows

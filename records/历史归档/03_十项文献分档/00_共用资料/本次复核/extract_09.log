@@ -1,0 +1,14 @@
+PyRadiomics v3.1.0 {'Original': {}, 'Exponential': {}, 'Gradient': {}, 'LBP2D': {}, 'LBP3D': {}, 'LoG': {}, 'Logarithm': {}, 'Square': {}, 'SquareRoot': {}, 'Wavelet': {}}
+pyradiomics v3.1.0 2.3.1
+09 17 train 3 mismatches 0 maxabs 0.0
+09 17 val 3 mismatches 0 maxabs 0.0
+09 17 test 3 mismatches 0 maxabs 0.0
+09 17 external 3 mismatches 0 maxabs 0.0
+09 7 train 3 mismatches 0 maxabs 0.0
+09 7 val 3 mismatches 0 maxabs 0.0
+09 7 test 3 mismatches 0 maxabs 0.0
+09 7 external 3 mismatches 0 maxabs 0.0
+09 27 train 3 mismatches 0 maxabs 0.0
+09 27 val 3 mismatches 0 maxabs 0.0
+09 27 test 3 mismatches 0 maxabs 0.0
+09 27 external 3 mismatches 0 maxabs 0.0

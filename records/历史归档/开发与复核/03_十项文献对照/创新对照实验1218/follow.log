@@ -1,0 +1,55 @@
+completed 05 重复一
+
+
+
+
+completed 05 重复二
+
+
+
+verified CA_重复一 2026-12-18T01:15:08
+
+
+completed 09 重复一
+2026-12-18T01:29:22 1 Command '['ssh', '-i', 'archive/Downloads\\KeyPair-bc6e.pem', '-o', 'ConnectTimeout=10', '-o', 'BatchMode=yes', '-o', 'IdentitiesOnly=yes', '-o', 'StrictHostKeyChecking=yes', '-o', 'ServerAliveInterval=10', '-o', 'ServerAliveCountMax=3', 'root@mamba-v100', 'set -e; umask 077; cd archive/compare1218; mv -n incoming/CBAM_重复三/DONE.json.tmp incoming/CBAM_重复三/DONE.json']' timed out after 600 seconds
+verified CBAM_重复二 2026-12-18T01:29:46
+completed 05 重复三
+05 add_H14 add_In10 AUROC 0.6569 0.6549 -0.044 0.045 0.0049 0.002 -0.0663 0.0855
+05 add_H14 add_In10 AP 0.3866 0.3513 0.0407 0.0289 0.0365 0.0354 -0.0631 0.1505
+05 add_H14 add_InPeri19 AUROC 0.6569 0.6758 -0.0411 -0.002 -0.0137 -0.0189 -0.0858 0.0514
+05 add_H14 add_InPeri19 AP 0.3866 0.3634 0.0215 0.0187 0.0296 0.0233 -0.0787 0.1241
+05 add_InPeri19 add_In10 AUROC 0.6758 0.6549 -0.0029 0.0469 0.0186 0.0209 -0.0038 0.0438
+05 add_InPeri19 add_In10 AP 0.3634 0.3513 0.0192 0.0102 0.0069 0.0121 -0.0209 0.0603
+05 RF_InPeri19 RF_In10 AUROC 0.6601 0.6652 0.0621 -0.0362 -0.0411 -0.0051 -0.0579 0.0495
+05 RF_InPeri19 RF_In10 AP 0.1942 0.2354 0.0203 -0.0825 -0.0615 -0.0412 -0.1362 0.0408
+
+
+2026-12-18T01:43:11 1 Command '['ssh', '-i', 'archive/Downloads\\KeyPair-bc6e.pem', '-o', 'ConnectTimeout=10', '-o', 'BatchMode=yes', '-o', 'IdentitiesOnly=yes', '-o', 'StrictHostKeyChecking=yes', '-o', 'ServerAliveInterval=10', '-o', 'ServerAliveCountMax=3', 'root@119.3.164.73', 'set -e; umask 077; cd archive/compare1218; for t in A1_重复三 CBAM_重复三 CA_重复三; do n=0; if test -f $t/history.jsonl; then n=$(wc -l < $t/history.jsonl); fi; state=waiting; if test -e $t/config.json; then state=started; fi; if test -s $t/DONE.json; then state=verified; fi; echo $t $n $state; done; systemctl list-units --state=failed --no-legend "cmp18-*" |cut -c1-48']' timed out after 600 seconds
+completed 09 重复二
+verified CA_重复三 2026-12-18T01:45:39
+
+verified CA_重复二 2026-12-18T01:47:50
+
+verified CBAM_重复一 2026-12-18T01:49:37
+
+
+
+
+
+
+completed 09 重复三
+09 add_H14 add_Contour AUROC 0.6569 0.6859 -0.0371 -0.001 -0.0489 -0.029 -0.1149 0.0807
+09 add_H14 add_Contour AP 0.3866 0.3282 0.0835 0.0215 0.0703 0.0584 -0.0648 0.1769
+09 add_H14 add_Box AUROC 0.6569 0.6601 -0.0137 0.0332 -0.0293 -0.0033 -0.0786 0.0852
+09 add_H14 add_Box AP 0.3866 0.3111 0.0597 0.1574 0.0095 0.0755 -0.0243 0.1853
+09 add_Contour add_Box AUROC 0.6859 0.6601 0.0235 0.0342 0.0196 0.0257 -0.0041 0.0578
+09 add_Contour add_Box AP 0.3282 0.3111 -0.0237 0.1359 -0.0608 0.0171 -0.0552 0.098
+09 add_H14 add_CV_Contour AUROC 0.6569 0.6647 -0.0254 0.0205 -0.0186 -0.0078 -0.075 0.0818
+09 add_H14 add_CV_Contour AP 0.3866 0.3499 0.1043 -0.0011 0.0068 0.0367 -0.0651 0.1397
+09 add_H14 add_CV_Box AUROC 0.6569 0.6751 -0.0059 -0.0499 0.001 -0.0182 -0.052 0.0192
+09 add_H14 add_CV_Box AP 0.3866 0.3686 0.0771 -0.0511 0.028 0.018 -0.0267 0.0757
+verified A1_重复三 2026-12-18T03:33:49
+2026-12-18T03:53:19 2 Command '['ssh', '-i', 'archive/Downloads\\KeyPair-bc6e.pem', '-o', 'ConnectTimeout=10', '-o', 'BatchMode=yes', '-o', 'IdentitiesOnly=yes', '-o', 'StrictHostKeyChecking=yes', '-o', 'ServerAliveInterval=10', '-o', 'ServerAliveCountMax=3', 'root@mamba-v100', 'set -e; umask 077; cd archive/compare1218; mkdir -p incoming/AFF_7']' timed out after 600 seconds
+verified AFF_重复一 2026-12-18T03:55:02
+verified AFF_重复二 2026-12-18T03:55:22
+verified AFF_重复三 2026-12-18T07:06:48

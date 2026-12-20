@@ -1,0 +1,10 @@
+{"kind":"table","sheet":"三方案对照","address":"B10:J10","rows":1,"cols":9,"values":[["BUS-BRA",104,11,0.7318344737699577,0.43088613009894133,0.725643532095145,0.4408196950602443,0.714890843923102,0.421750344093002]]}
+{"kind":"notice","message":"Cell search matched 0 entries."}
+MONO_WASM: WebAssembly resource does not have the expected content type "application/wasm", so falling back to slower ArrayBuffer instantiation.
+Inspect result written to file: outputs/p1_1219_56/P1_软外环与显式征象三方案对照.xlsx.inspect.ndjson
+三方案对照 [ [ 0.714890843923102 ] ]
+配对增量 [ [ -0.006190941674812711 ] ]
+逐次结果 [ [ 0.665395284327323 ] ]
+原模型核对 [ [ 0.5554714811763454 ] ]
+[ [ -0.010752688172043001 ] ]
+[ [ -0.0007526881720429923 ] ]

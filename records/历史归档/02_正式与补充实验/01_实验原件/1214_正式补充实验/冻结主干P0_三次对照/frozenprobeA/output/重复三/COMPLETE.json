@@ -1,0 +1,16 @@
+{
+  "sha256": {
+    "checks.csv": "ed52974313eb2bcea701bd4a56d1cd139e68a1054fdb6d80229dc5671eb92ec4",
+    "external_contrib.csv": "82e62824c1906e8c90afc21aa6c6fd512303bf46c3ce9fe84f20c1a86283062c",
+    "external_scores.csv": "fd687a41109c1615019e3fc0d02b59c96afef4c2785f751e60a59683fd82a7ce",
+    "groups.csv": "6605166beaf294910cb58b073291f6eb910d06668a7502fb381f56d8bfa8efd4",
+    "interaction.csv": "75876d8453693280d822cc2269a893798396ac4f732ec607f95bc9a12cbf3f87",
+    "metrics.csv": "a26ee020a33d4188edc42001cfb241cfecb9876d455c90e10ba99c9db196a97c",
+    "paired.csv": "b0b7919a7ccf83ddb1f8fe52aea6a4591e75815033300cfc5211a6cbaa436868",
+    "test_contrib.csv": "8bfa784142ad8c768678d6de277d92c93536c28a629102456cbbca4c380a8875",
+    "test_scores.csv": "8b239810ec42c639ad9a7dd32a6251bae2e31b2c5684232187e7d45fd9732bdb",
+    "val_contrib.csv": "ab1f6726382d4d6f7c9e4ee8d88274ef9ed6657fb8e27161c51749c42fc01bef",
+    "val_scores.csv": "033cbcb0e5a538e826245a6d4cf1b2a19aeb8d1231d1598e3a2cf29e364e2f9c"
+  },
+  "elapsed_s": 3.114333152770996
+}

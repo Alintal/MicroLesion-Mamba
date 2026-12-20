@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "archive/validation1214/frozenprobeA/assess.py", line 188, in <module>
+    measure(s,folder)
+  File "archive/validation1214/frozenprobeA/assess.py", line 88, in measure
+    heads=fit(tr,s);orig=frozen_coeff(s)
+  File "archive/validation1214/frozenprobeA/assess.py", line 65, in frozen_coeff
+    return dict(mu=get('feature_mean').tolist(),sigma=get('feature_scale').tolist(),v=get('coefficient').tolist(),b=float(get('intercept')[0]))
+IndexError: too many indices for array: array is 0-dimensional, but 1 were indexed

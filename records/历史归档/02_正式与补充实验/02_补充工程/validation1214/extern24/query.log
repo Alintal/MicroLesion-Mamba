@@ -1,0 +1,7 @@
+mfolder b'404 177' b'' b'<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<title>Error</title>\n</head>\n<body>\n<'
+mfiles b'200 13' b'' b'{"error":400}'
+mdepend b'200 4182' b'' b'{"id":"7fvgj4jsp7","doi":{"id":"10.17632/7fvgj4jsp7.3","status":"allocated","prefix":"10.17632"},"na'
+zenodo b'200 4716' b'' b'{"created": "2017-09-01T09:34:47.847065+00:00", "modified": "2020-01-24T19:26:24.026085+00:00", "id"'
+uclmrepo b'200 5758' b'' b'[\n  {\n    "name": "LICENSE.md",\n    "path": "LICENSE.md",\n    "sha": "32105c4a344c7ec24e790963c65527'
+uclm.zip b'200 336713241' b'' b'PK\x03\x04\x14\x00\x08\x08\x08\x00\x96M;Z\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00H\x00\x00\x00BUS-UCLM Breast ultrasound lesion segmentation dataset/BUS-UCLM/INFO.c'
+hf b'000 0' b'curl: (28) Failed to connect to huggingface.co port 443 after 21290 ms: Could not connect to server\r' 

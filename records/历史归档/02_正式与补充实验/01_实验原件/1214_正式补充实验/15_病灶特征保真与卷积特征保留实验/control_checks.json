@@ -1,0 +1,56 @@
+[
+  {
+    "method": "R2D",
+    "重复实验": "重复一",
+    "images": 1217,
+    "rows": 28,
+    "probability_error": 1.4432899320127035e-15,
+    "metric_error": 2.220446049250313e-16,
+    "verified": true
+  },
+  {
+    "method": "R2D",
+    "重复实验": "重复二",
+    "images": 1217,
+    "rows": 28,
+    "probability_error": 8.881784197001252e-16,
+    "metric_error": 1.1102230246251565e-16,
+    "verified": true
+  },
+  {
+    "method": "R2D",
+    "重复实验": "重复三",
+    "images": 1217,
+    "rows": 28,
+    "probability_error": 1.1102230246251565e-15,
+    "metric_error": 3.3306690738754696e-16,
+    "verified": true
+  },
+  {
+    "method": "Y2D",
+    "重复实验": "重复一",
+    "images": 1217,
+    "rows": 28,
+    "probability_error": 1.2212453270876722e-15,
+    "metric_error": 2.220446049250313e-16,
+    "verified": true
+  },
+  {
+    "method": "Y2D",
+    "重复实验": "重复二",
+    "images": 1217,
+    "rows": 28,
+    "probability_error": 1.1657341758564144e-15,
+    "metric_error": 2.220446049250313e-16,
+    "verified": true
+  },
+  {
+    "method": "Y2D",
+    "重复实验": "重复三",
+    "images": 1217,
+    "rows": 28,
+    "probability_error": 8.326672684688674e-16,
+    "metric_error": 1.1102230246251565e-16,
+    "verified": true
+  }
+]

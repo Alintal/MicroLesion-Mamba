@@ -1,0 +1,10 @@
+{
+ "ring_fallback": 0,
+ "archived_logit_error": 2.384185791015625e-06,
+ "sha256": {
+  "test_plain_images.csv": "3d14ff171b43b6a1b9f4feb613b2e6e6e2125520a8674b3858a31883bcc91085",
+  "test_U-A_images.csv": "5a9539d0954e597b3a608bf2d24d87f0fceae3ece13717b605c669e4997d7651",
+  "test_U-B_images.csv": "ecea36edc36e3774e7b9eb1076dc53a6ef0650e0ae12f530b4df8e25de1e3f13",
+  "test_U-C_images.csv": "0d1217d04b535130bc213b13281618ea4b53716c163c3f6fe7efe0670a507aa7"
+ }
+}

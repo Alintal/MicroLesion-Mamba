@@ -1,0 +1,5 @@
+﻿split,images,masks,shapes_mismatch,files_mismatch,occupancy_abs_max,gt1e_9,low_changed
+train,1303,1303,0,0,0.0,0,0
+val,191,191,0,0,0.0,0,0
+test,381,381,0,0,0.0,0,0
+external,645,663,0,0,0.0,0,0

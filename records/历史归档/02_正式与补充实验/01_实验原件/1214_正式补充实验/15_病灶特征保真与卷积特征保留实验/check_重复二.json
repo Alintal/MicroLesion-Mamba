@@ -1,0 +1,11 @@
+{
+  "重复实验": "重复二",
+  "heads": 24,
+  "n_predictions": 65718,
+  "n_metrics": 1512,
+  "thresholds": 54,
+  "max_gradient": 9.934389072515517e-08,
+  "probability_drift": 6.439293542825908e-15,
+  "metrics_drift": 4.440892098500626e-16,
+  "result": "PASS"
+}

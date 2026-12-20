@@ -1,0 +1,11 @@
+﻿model,group,AUROC,AP
+B4,all,0.0,0.0
+B4,low,0.0,0.0
+Oring,all,0.0,0.0
+Oring,low,0.0,0.0
+06,all,0.0,0.0
+06,low,0.0,0.0
+07,all,0.0,0.0
+07,low,0.0,0.0
+10,all,0.0,0.0
+10,low,0.0,0.0

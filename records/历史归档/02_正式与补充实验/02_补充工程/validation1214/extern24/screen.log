@@ -1,0 +1,14 @@
+masks 3 [(('Normal', ((0, 0, 0),)), 419), (('Benign', ((0, 0, 0), (0, 255, 0))), 174), (('Malignant', ((0, 0, 0), (255, 0, 0))), 90)]
+[('data', (1, 100), 'struct')]
+data (100,) object
+['id', 'rf1', 'rf2', 'roi1', 'roi2', 'birads', 'class']
+id 1mm
+rf1 ((1824, 510), dtype('<i2'), np.int16(-32512), np.int16(32511), np.float64(-247.86053384072926))
+rf2 ((1824, 510), dtype('<i2'), np.int16(-32512), np.int16(32511), np.float64(-249.27546547127622))
+roi1 ((1824, 510), dtype('uint8'), np.uint8(0), np.uint8(1), np.float64(0.0891780615755074))
+roi2 ((1824, 510), dtype('uint8'), np.uint8(0), np.uint8(1), np.float64(0.06874570003439973))
+birads 3
+class 0
+id 99 [('30nh', 2), ('1mm', 1), ('2mm', 1), ('3als', 1), ('4lw', 1)]
+birads 5 [('3', 31), ('5', 25), ('4c', 17), ('4b', 16), ('4a', 11)]
+class 2 [(1, 52), (0, 48)]

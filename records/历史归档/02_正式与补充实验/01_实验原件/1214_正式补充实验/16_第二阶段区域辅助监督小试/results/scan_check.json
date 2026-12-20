@@ -1,0 +1,142 @@
+[
+  {
+    "length": 1024,
+    "width": 84,
+    "term": "out",
+    "maxabs": 2.86102294921875e-06,
+    "relative_L2": 7.18319697057268e-08
+  },
+  {
+    "length": 1024,
+    "width": 84,
+    "term": "du",
+    "maxabs": 2.86102294921875e-06,
+    "relative_L2": 7.362936571553291e-08
+  },
+  {
+    "length": 1024,
+    "width": 84,
+    "term": "ddelta",
+    "maxabs": 4.291534423828125e-06,
+    "relative_L2": 1.5956935328631516e-07
+  },
+  {
+    "length": 1024,
+    "width": 84,
+    "term": "db",
+    "maxabs": 2.1457672119140625e-06,
+    "relative_L2": 1.3078987137760123e-07
+  },
+  {
+    "length": 1024,
+    "width": 84,
+    "term": "dc",
+    "maxabs": 1.9073486328125e-06,
+    "relative_L2": 1.2804079574380012e-07
+  },
+  {
+    "length": 128,
+    "width": 256,
+    "term": "out",
+    "maxabs": 2.384185791015625e-06,
+    "relative_L2": 6.526772011739013e-08
+  },
+  {
+    "length": 128,
+    "width": 256,
+    "term": "du",
+    "maxabs": 3.814697265625e-06,
+    "relative_L2": 6.816750186544596e-08
+  },
+  {
+    "length": 128,
+    "width": 256,
+    "term": "ddelta",
+    "maxabs": 2.86102294921875e-06,
+    "relative_L2": 1.5729757762983354e-07
+  },
+  {
+    "length": 128,
+    "width": 256,
+    "term": "db",
+    "maxabs": 2.384185791015625e-06,
+    "relative_L2": 1.3951094501862826e-07
+  },
+  {
+    "length": 128,
+    "width": 256,
+    "term": "dc",
+    "maxabs": 2.86102294921875e-06,
+    "relative_L2": 1.3125128361934912e-07
+  },
+  {
+    "length": 256,
+    "width": 170,
+    "term": "out",
+    "maxabs": 1.9073486328125e-06,
+    "relative_L2": 6.782776296176962e-08
+  },
+  {
+    "length": 256,
+    "width": 170,
+    "term": "du",
+    "maxabs": 3.814697265625e-06,
+    "relative_L2": 7.032272009155349e-08
+  },
+  {
+    "length": 256,
+    "width": 170,
+    "term": "ddelta",
+    "maxabs": 2.9802322387695312e-06,
+    "relative_L2": 1.5834828559491143e-07
+  },
+  {
+    "length": 256,
+    "width": 170,
+    "term": "db",
+    "maxabs": 2.384185791015625e-06,
+    "relative_L2": 1.4769372569389816e-07
+  },
+  {
+    "length": 256,
+    "width": 170,
+    "term": "dc",
+    "maxabs": 1.9073486328125e-06,
+    "relative_L2": 1.370899269659276e-07
+  },
+  {
+    "length": 256,
+    "width": 64,
+    "term": "out",
+    "maxabs": 3.814697265625e-06,
+    "relative_L2": 6.859571044515178e-08
+  },
+  {
+    "length": 256,
+    "width": 64,
+    "term": "du",
+    "maxabs": 1.9073486328125e-06,
+    "relative_L2": 6.855370315861364e-08
+  },
+  {
+    "length": 256,
+    "width": 64,
+    "term": "ddelta",
+    "maxabs": 7.62939453125e-06,
+    "relative_L2": 1.6099689048587607e-07
+  },
+  {
+    "length": 256,
+    "width": 64,
+    "term": "db",
+    "maxabs": 1.9073486328125e-06,
+    "relative_L2": 1.2849240249579452e-07
+  },
+  {
+    "length": 256,
+    "width": 64,
+    "term": "dc",
+    "maxabs": 1.430511474609375e-06,
+    "relative_L2": 1.3168572365884756e-07
+  }
+]

@@ -1,0 +1,45 @@
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following packages were automatically installed and are no longer required:
+  eatmydata libeatmydata1 libflashrom1 libftdi1-2 python-babel-localedata
+  python3-babel python3-certifi python3-jinja2 python3-json-pointer
+  python3-jsonpatch python3-jsonschema python3-markupsafe python3-pyrsistent
+  python3-requests python3-tz python3-urllib3
+Use 'apt autoremove' to remove them.
+The following additional packages will be installed:
+  libaria2-0 libc-ares2 libssh2-1
+The following NEW packages will be installed:
+  aria2 libaria2-0 libc-ares2 libssh2-1
+0 upgraded, 4 newly installed, 0 to remove and 349 not upgraded.
+Need to get 1,623 kB of archives.
+After this operation, 5,817 kB of additional disk space will be used.
+Get:1 http://repo.huaweicloud.com/ubuntu jammy-updates/main amd64 libc-ares2 amd64 1.18.1-1ubuntuhost [45.2 kB]
+Get:2 http://repo.huaweicloud.com/ubuntu jammy-updates/universe amd64 libssh2-1 amd64 1.10.0-3ubuntu0.1 [110 kB]
+Get:3 http://repo.huaweicloud.com/ubuntu jammy/universe amd64 libaria2-0 amd64 1.36.0-1 [1,086 kB]
+Get:4 http://repo.huaweicloud.com/ubuntu jammy/universe amd64 aria2 amd64 1.36.0-1 [381 kB]
+Fetched 1,623 kB in 2s (796 kB/s)
+Selecting previously unselected package libc-ares2:amd64.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 80991 files and directories currently installed.)
+Preparing to unpack .../libc-ares2_1.18.1-1ubuntu0.22.04.4_amd64.deb ...
+Unpacking libc-ares2:amd64 (1.18.1-1ubuntu0.22.04.4) ...
+Selecting previously unselected package libssh2-1:amd64.
+Preparing to unpack .../libssh2-1_1.10.0-3ubuntu0.1_amd64.deb ...
+Unpacking libssh2-1:amd64 (1.10.0-3ubuntu0.1) ...
+Selecting previously unselected package libaria2-0:amd64.
+Preparing to unpack .../libaria2-0_1.36.0-1_amd64.deb ...
+Unpacking libaria2-0:amd64 (1.36.0-1) ...
+Selecting previously unselected package aria2.
+Preparing to unpack .../aria2_1.36.0-1_amd64.deb ...
+Unpacking aria2 (1.36.0-1) ...
+Setting up libc-ares2:amd64 (1.18.1-1ubuntu0.22.04.4) ...
+Setting up libssh2-1:amd64 (1.10.0-3ubuntu0.1) ...
+Setting up libaria2-0:amd64 (1.36.0-1) ...
+Setting up aria2 (1.36.0-1) ...
+Processing triggers for man-db (2.10.2-1) ...
+Processing triggers for libc-bin (2.35-0ubuntu3.1) ...
+NEEDRESTART-VER: 3.5
+NEEDRESTART-KCUR: 5.15.0-76-generic
+NEEDRESTART-KEXP: 5.15.0-76-generic
+NEEDRESTART-KSTA: 1
+NEEDRESTART-SVC: unattended-upgrades.service

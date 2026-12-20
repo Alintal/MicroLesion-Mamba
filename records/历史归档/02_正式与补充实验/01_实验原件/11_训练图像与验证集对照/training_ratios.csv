@@ -1,0 +1,7 @@
+﻿split,group,n,positive,prevalence
+training,low,326,29,0.08895705521472393
+training,mid,334,94,0.281437125748503
+training,high,643,305,0.47433903576982894
+validation,low,39,2,0.05128205128205128
+validation,mid,40,11,0.275
+validation,high,112,47,0.41964285714285715

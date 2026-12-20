@@ -1,0 +1,28 @@
+重复二 与 重复一 训练日志索引
+华为云 V100 快照时间（北京时间）　2026-11-21T09:47:40+08:00
+
+主干 history.jsonl 每行对应一轮，含训练损失、学习率、验证指标及是否选为最佳。编号从 0 开始，已逐项核对连续性。
+第四章 result.json 的 losses 数组按训练先后保存 24 个定位损失。分类验证指标在训练阶段结束后计算。
+各目录附带配置、环境或推理元数据。manifest.json 记录服务器原路径、文件指纹及本次快照的训练进度。此包收录训练记录，模型权重另存。
+两个正式 B4 的源主干及局部检查点均已核验 SHA-256。两组已完成的第四章记录均与最近本地归档一致。
+重复一 的主干记录已与先前独立归档逐字节核对。重复二 的 A3 已与上一份本地副本逐字节核对。
+supplement 下的早期复验使用 重复一 主干、重复二 局部分支。附带的早期控制台文本包含多次训练，正式实验以 重复二、重复一 两个目录为准。
+
+正式 重复一
+A0_spatial　150/150 轮　完整　重复一/backbones/A0_spatial/history.jsonl
+A1_serial　150/150 轮　完整　重复一/backbones/A1_serial/history.jsonl
+A2_parallel_fixed　150/150 轮　完整　重复一/backbones/A2_parallel_fixed/history.jsonl
+A3_parallel_gated　150/150 轮　完整　重复一/backbones/A3_parallel_gated/history.jsonl
+B1_static　150/150 轮　完整　重复一/backbones/B1_static/history.jsonl
+旧版 B2 四核等权写回对照　1/150 轮　历史未跑满　重复一/backbones/B2_mean_kernels/history.jsonl
+旧版 B4 写回对照　150/150 轮　完整　重复一/backbones/B4_full/history.jsonl
+MedMamba_T　1/150 轮　历史未跑满　重复一/backbones/MedMamba_T/history.jsonl
+carrier　150/150 轮　完整　重复一/backbones/carrier/history.jsonl
+新版 B4 动态核定位　24/24 轮　完整　重复一/local/morph_dynamic/result.json
+新版等权核定位　24/24 轮　完整　重复一/local/morph_static/result.json
+
+正式 重复二
+A0_spatial　148/150 轮　进行中　重复二/backbones/A0_spatial/history.jsonl
+A3_parallel_gated　150/150 轮　完整　重复二/backbones/A3_parallel_gated/history.jsonl
+新版 B4 动态核定位　24/24 轮　完整　重复二/local/morph_dynamic/result.json
+新版等权核定位　24/24 轮　完整　重复二/local/morph_static/result.json

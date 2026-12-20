@@ -16,16 +16,16 @@
 
 | 点击跳转 | 复算命令 | 成功标志 |
 |---|---|---|
-| [01　数据检查与分组](#exp01) | `python run.py check --table 5-1` | 16 / 16 |
-| [02　主实验](#exp02) | `python run.py check --table 5-3` | 80 / 80 |
-| [03　编码方法对照](#exp03) | `python run.py check --table 5-4` | 10 / 10 |
-| [04　接入阶段与结构消融](#exp04) | `python run.py check --table 5-5` | 22 / 22 |
-| [05　征象对照与提取耗时](#exp05) | `python run.py check --table 5-6` | 10 / 10 和 20 / 20 |
-| [06　软外环与汇聚对照](#exp06) | `python run.py check --table 5-7` | 10 / 10 |
-| [07　跨主干迁移](#exp07) | `python run.py check --table 5-8` | 80 / 80 |
-| [08　病例可视化](#exp08) | 用自备的病例数组绘图 | 两张 PNG |
+| [01　数据检查与分组](#exp01) | `python run.py replay --table 5-1` | 16 / 16 |
+| [02　主实验](#exp02) | `python run.py replay --table 5-3` | 80 / 80 |
+| [03　编码方法对照](#exp03) | `python run.py replay --table 5-4` | 10 / 10 |
+| [04　接入阶段与结构消融](#exp04) | `python run.py replay --table 5-5` | 22 / 22 |
+| [05　征象对照与提取耗时](#exp05) | `python run.py replay --table 5-6` | 10 / 10 和 20 / 20 |
+| [06　软外环与汇聚对照](#exp06) | `python run.py replay --table 5-7` | 10 / 10 |
+| [07　跨主干迁移](#exp07) | `python run.py replay --table 5-8` | 80 / 80 |
+| [08　病例可视化](#exp08) | 用随附数组绘图 | 两张 PNG |
 
-**核对全部表格**用 `python run.py check`，应显示 `Total: 248`。命令读取 `records/` 下的逐次指标。若已另行取得历史逐图分数 `private/inputs/`，可用 `python run.py replay` 独立重算，结果写入 `runs/replay_时间戳/`。
+**全部复算**用 `python run.py replay`，应显示 `Total: 248`。每次生成新的 `runs/replay_时间戳/`。程序会计算全章的逐图结果，`--table` 选择显示哪些核对项。一次只看一张表时，不用先跑其他表。
 
 想看**每一个数如何计算**，用 `python tools/trace_tables.py` 从归档指标导出全部计算明细，或直接打开 [原计算明细](../records/计算明细/)。要复核自己刚刚复算的那一批记录，见 [结果统计](#new-results)。
 
@@ -35,21 +35,21 @@
 
 ## 01　数据检查与分组｜表 5-1、5-2
 
-[返回实验目录](#contents) · [结果与计算明细](../records/README.md)
+[返回实验目录](#contents) · [本实验原始记录](../records/过程记录/01_实验设置与分组/)
 
 在 `run.py` 所在文件夹打开终端。下面的命令逐行执行，上一行成功再继续。
 
 ### 第一步　直接复算表 5-1（无需权重）
 
 ```bash
-python run.py check --table 5-1
+python run.py replay --table 5-1
 ```
 
-**成功标志**　终端显示 `5-1 16 / 16`。详见 [结果与计算明细](../records/README.md)。只核对论文结果，完成这一步即可。
+**成功标志**　终端显示 `5-1 16 / 16`。打开终端“逐图重算输出”后面的文件夹，看 `samples.csv`。只核对论文结果，完成这一步即可。
 
 [表 5-1 原表](../records/tables/5-1.csv) · [逐项计算过程](../records/计算明细/表5-1_计算明细.csv)
 
-### 第二步　检查自行准备的数据
+### 第二步　检查随附数据
 
 在根目录依次输入。这里只读数据，不训练，不需要权重。
 
@@ -62,14 +62,14 @@ python tools/cutoff.py data/busbra/train_auxiliary_masks.csv
 
 | 清单 | 全部图像 | 低占比图像 | 其中恶性 |
 |---|---:|---:|---:|
-| BUS-BRA 测试集 (`data/busbra/test.csv`) | 381 | 203 | 38 |
-| BUSI (`data/busi/external.csv`) | 645 | 342 | 58 |
-| BrEaST (`data/breast/external.csv`) | 252 | 152 | 43 |
-| OASBUD (`data/oasbud/external.csv`) | 196 | 142 | 70 |
+| [BUS-BRA 测试集](../data/busbra/test.csv) | 381 | 203 | 38 |
+| [BUSI](../data/busi/external.csv) | 645 | 342 | 58 |
+| [BrEaST](../data/breast/external.csv) | 252 | 152 | 43 |
+| [OASBUD](../data/oasbud/external.csv) | 196 | 142 | 70 |
 
 **表 5-2** 记录训练设置，直接对照 [表 5-2](../records/tables/5-2.csv)、[整图训练配置](../src/validation1214/src/protocol.json) 和 [实际环境](../records/environments.csv)。没有单独的 `--table 5-2` 命令。
 
-如果校验失败，先看报错指向哪个清单或文件，对照 [数据说明](../data/README.md) 补齐。复用原实验划分时，请保持清单不变。
+如果校验失败，先看报错指向哪个清单或文件，对照 [数据说明](../data/README.md) 补齐。随附数据已经划分，直接使用，不要重新随机划分。
 
 
 ---
@@ -78,17 +78,17 @@ python tools/cutoff.py data/busbra/train_auxiliary_masks.csv
 
 ## 02　主实验｜表 5-3
 
-[返回实验目录](#contents) · [结果与计算明细](../records/README.md)
+[返回实验目录](#contents) · [本实验原始记录](../records/过程记录/02_主结果/)
 
 在 `run.py` 所在文件夹打开终端。下面的命令逐行执行，上一行成功再继续。
 
 ### 第一步　直接复算表 5-3（无需权重）
 
 ```bash
-python run.py check --table 5-3
+python run.py replay --table 5-3
 ```
 
-**成功标志**　终端显示 `5-3 80 / 80`。详见 [结果与计算明细](../records/README.md)。只核对论文结果，完成这一步即可。
+**成功标志**　终端显示 `5-3 80 / 80`。打开终端“逐图重算输出”后面的文件夹，看 `table-5-3.csv`。只核对论文结果，完成这一步即可。
 
 [表 5-3 原表](../records/tables/5-3.csv) · [逐项计算过程](../records/计算明细/表5-3_计算明细.csv)
 
@@ -139,7 +139,7 @@ python run.py --model both --repeat all --device cuda --all-tests
 | B4 | 同次 A3 的特征缓存，或已训练的定位及征象评分模型与测试缓存 | [定位、拟合和留出集推理](#b4) |
 | Oring | 同次 A3、B4、冻结参数、区域特征与配套清单 | [病灶与软外环评分](#oring) |
 
-**准备好训练数据后即可启动 R、A3 整图训练。** 原冻结工程和特征缓存需另行准备。当前没有把新 A3 逐图 CSV 自动转换成这些中间文件的命令。只持有 A3 的 `best.pth` 时，可以完成 A3 推理，不能据此得到 B4、Oring。
+**当前无权重目录能直接启动到 R、A3 整图训练。** 随附四个影像数据集，未附上表中的原冻结工程和特征缓存。当前没有把新 A3 逐图 CSV 自动转换成这些中间文件的命令。只持有 A3 的 `best.pth` 时，可以完成 A3 推理，不能据此得到 B4、Oring。
 
 #### 已有完整原外测工程时
 
@@ -168,17 +168,17 @@ python src/validation1214/extern24/evaluate24.py
 
 ## 03　编码方法对照｜表 5-4
 
-[返回实验目录](#contents) · [结果与计算明细](../records/README.md)
+[返回实验目录](#contents) · [本实验原始记录](../records/过程记录/03_编码对照与消融/)
 
 在 `run.py` 所在文件夹打开终端。下面的命令逐行执行，上一行成功再继续。
 
 ### 第一步　直接复算表 5-4（无需权重）
 
 ```bash
-python run.py check --table 5-4
+python run.py replay --table 5-4
 ```
 
-**成功标志**　终端显示 `5-4 10 / 10`。详见 [结果与计算明细](../records/README.md)。只核对论文结果，完成这一步即可。
+**成功标志**　终端显示 `5-4 10 / 10`。打开终端“逐图重算输出”后面的文件夹，看 `data.csv` 的逐次结果。只核对论文结果，完成这一步即可。
 
 [表 5-4 原表](../records/tables/5-4.csv) · [逐项计算过程](../records/计算明细/表5-4_计算明细.csv)
 
@@ -215,17 +215,17 @@ python src/compare1218/encoder.py
 
 ## 04　接入阶段与结构消融｜表 5-5
 
-[返回实验目录](#contents) · [结果与计算明细](../records/README.md)
+[返回实验目录](#contents) · [本实验原始记录](../records/过程记录/03_编码对照与消融/)
 
 在 `run.py` 所在文件夹打开终端。下面的命令逐行执行，上一行成功再继续。
 
 ### 第一步　直接复算表 5-5（无需权重）
 
 ```bash
-python run.py check --table 5-5
+python run.py replay --table 5-5
 ```
 
-**成功标志**　终端显示 `5-5 22 / 22`。详见 [结果与计算明细](../records/README.md)。只核对论文结果，完成这一步即可。
+**成功标志**　终端显示 `5-5 22 / 22`。打开终端“逐图重算输出”后面的文件夹，看 `data.csv` 的逐次结果。只核对论文结果，完成这一步即可。
 
 [表 5-5 原表](../records/tables/5-5.csv) · [逐项计算过程](../records/计算明细/表5-5_计算明细.csv)
 
@@ -282,25 +282,25 @@ python run.py --model all --repeat all --all-tests --device cuda
 
 ## 05　征象对照与提取耗时｜表 5-6a、5-6b
 
-[返回实验目录](#contents) · [结果与计算明细](../records/README.md)
+[返回实验目录](#contents) · [本实验原始记录](../records/过程记录/04_十四项征象与耗时/)
 
 在 `run.py` 所在文件夹打开终端。下面的命令逐行执行，上一行成功再继续。
 
 ### 第一步　直接复算表 5-6a、5-6b（无需权重）
 
 ```bash
-python run.py check --table 5-6
+python run.py replay --table 5-6
 ```
 
-**成功标志**　两张表共 30 项通过。详见 [结果与计算明细](../records/README.md)。
+**成功标志**　两张表共 30 项通过。打开终端“逐图重算输出”后面的文件夹，看 `data.csv` 的逐次结果。
 
 [表 5-6a 原表](../records/tables/5-6a.csv) · [逐项计算过程](../records/计算明细/表5-6a_计算明细.csv) · [表 5-6b 原表](../records/tables/5-6b.csv) · [逐项计算过程](../records/计算明细/表5-6b_计算明细.csv)
 
 终端应分别显示 `5-6a 10 / 10`、`5-6b 20 / 20`。两张表的“本文十四项”均应为平均 AP **0.4077**、平均 AUROC **0.7070**。只需复算某一张时，单独运行其中一行：
 
 ```bash
-python run.py check --table 5-6a
-python run.py check --table 5-6b
+python run.py replay --table 5-6a
+python run.py replay --table 5-6b
 ```
 
 表 5-6a 用十四项或九项的平均 AP 减去表 5-4 的 A3 平均 AP。表 5-6b 用各方法平均耗时除以十四项平均耗时。以上命令重算的是 [原 CPU 计时记录](../records/timing.csv) 的均值和倍数，每种方法 120 条有效记录。到这里即可核对论文结果。
@@ -379,17 +379,17 @@ python tools/bench56.py rad
 
 ## 06　软外环与汇聚对照｜表 5-7
 
-[返回实验目录](#contents) · [结果与计算明细](../records/README.md)
+[返回实验目录](#contents) · [本实验原始记录](../records/过程记录/05_软外环与汇聚/)
 
 在 `run.py` 所在文件夹打开终端。下面的命令逐行执行，上一行成功再继续。
 
 ### 第一步　直接复算表 5-7（无需权重）
 
 ```bash
-python run.py check --table 5-7
+python run.py replay --table 5-7
 ```
 
-**成功标志**　终端显示 `5-7 10 / 10`。详见 [结果与计算明细](../records/README.md)。只核对论文结果，完成这一步即可。
+**成功标志**　终端显示 `5-7 10 / 10`。打开终端“逐图重算输出”后面的文件夹，看 `data.csv` 的逐次结果。只核对论文结果，完成这一步即可。
 
 [表 5-7 原表](../records/tables/5-7.csv) · [逐项计算过程](../records/计算明细/表5-7_计算明细.csv)
 
@@ -452,17 +452,17 @@ python src/compare1218/heads.py 10
 
 ## 07　跨主干迁移｜表 5-8
 
-[返回实验目录](#contents) · [结果与计算明细](../records/README.md)
+[返回实验目录](#contents) · [本实验原始记录](../records/过程记录/06_跨主干迁移/)
 
 在 `run.py` 所在文件夹打开终端。下面的命令逐行执行，上一行成功再继续。
 
 ### 第一步　直接复算表 5-8（无需权重）
 
 ```bash
-python run.py check --table 5-8
+python run.py replay --table 5-8
 ```
 
-**成功标志**　终端显示 `5-8 80 / 80`。详见 [结果与计算明细](../records/README.md)。只核对论文结果，完成这一步即可。
+**成功标志**　终端显示 `5-8 80 / 80`。打开终端“逐图重算输出”后面的文件夹，看 `data.csv` 的逐次结果。只核对论文结果，完成这一步即可。
 
 [表 5-8 原表](../records/tables/5-8.csv) · [逐项计算过程](../records/计算明细/表5-8_计算明细.csv)
 
@@ -536,13 +536,13 @@ python src/convneur/verify_results.py
 
 ## 08　病例可视化｜图 5-1、5-2
 
-[返回实验目录](#contents) · [结果与计算明细](../records/README.md)
+[返回实验目录](#contents) · [本实验原始记录](../records/过程记录/07_病例与征象复核/)
 
 在 `run.py` 所在文件夹打开终端。
 
 ### 第一步　准备绘图环境
 
-请先按指定位置放入 病例数组 (`records/过程记录/07_病例与征象复核/绘图/case224.npz`)。用它重画两张图不需要显卡和权重。在工程根目录执行：
+随附的 [病例数组](../records/过程记录/07_病例与征象复核/绘图/case224.npz) 已经保存绘图需要的特征。用它重画两张图不需要显卡和权重。在工程根目录执行：
 
 ```bash
 python -m pip install numpy matplotlib
@@ -567,7 +567,7 @@ cd ../..
 
 ### 第三步　打开结果
 
-在 `runs/case/` 下查看 `fig5a.png` 和 `fig5b.png`。
+在 `runs/case/` 下查看 `fig5a.png` 和 `fig5b.png`，分别与 [论文图 5-1](../records/过程记录/07_病例与征象复核/绘图/fig5a.png) 和 [论文图 5-2](../records/过程记录/07_病例与征象复核/绘图/fig5b.png) 对照。
 
 **如果要重新提取病例特征**，还需要原 A3、定位器、区域参数、对应的测试清单与 QC 缓存。核对病例顺序后，在根目录执行 `python src/case/case5.py`，再运行 `python src/case/figures5.py`。此路线读取刚提取的 `case224.npz`，不用再复制上面的存档数组。
 

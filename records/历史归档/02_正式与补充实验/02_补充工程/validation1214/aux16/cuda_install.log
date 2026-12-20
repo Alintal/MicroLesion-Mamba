@@ -1,0 +1,35 @@
+verified length blocks 1 Mon Dec 14 21:15:05 2026
+verified length blocks 9 Mon Dec 14 21:16:20 2026
+verified length blocks 17 Mon Dec 14 21:17:44 2026
+verified length blocks 25 Mon Dec 14 21:19:19 2026
+verified length blocks 33 Mon Dec 14 21:20:51 2026
+curl: (28) Operation timed out after 100005 milliseconds with 15568414 out of 16777216 bytes received
+curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed
+curl: (28) Operation timed out after 100007 milliseconds with 15355575 out of 16777216 bytes received
+curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed
+Traceback (most recent call last):
+  File "archive/validation1214\aux16\prepare_gpu.py", line 36, in <module>
+    a=run("torch-2.6.0+cu124-cp312-cp312-win_amd64.whl",2532302369,"3313061c1fec4c7310cf47944e84513dcd27b6173b72a349bb7ca68d0ee6e9c0")
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "archive/validation1214\aux16\prepare_gpu.py", line 21, in run
+    for j,part in enumerate(ex.map(chunk,range(0,size,step))):
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "archive/.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "archive/.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "archive/.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "archive/.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "archive/.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "archive/validation1214\aux16\prepare_gpu.py", line 16, in chunk
+    subprocess.run(['curl.exe','-sfSL','--connect-timeout','8','--max-time','100','--retry','4','-r',str(i)+'-'+str(end),url(name),'-o',str(tmp)],check=True)
+  File "archive/.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['curl.exe', '-sfSL', '--connect-timeout', '8', '--max-time', '100', '--retry', '4', '-r', '654311424-671088639', 'https://download-r2.pytorch.org/whl/cu124/torch-2.6.0%2Bcu124-cp312-cp312-win_amd64.whl', '-o', 'archive/validation1214\\cuda_runtime16\\part000654311424.tmp']' returned non-zero exit status 35.

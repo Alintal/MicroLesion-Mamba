@@ -1,0 +1,14 @@
+{
+  "重复实验": "重复二",
+  "variant": "A3",
+  "arm": "F",
+  "thresholds": {
+    "global_head": 0.5102577899305658,
+    "region_head": 0.41094386710764874,
+    "half": 0.42617157102992964
+  },
+  "base": "97e82d3405de0d777f6c879ee94a2567740f5cb68c6e898bd371a09e08ab13c7",
+  "weights": null,
+  "val": "a49b340ad689ace3a2b78a7189b8ba376f7b9917df05470669e4a59e5c7bbcd5",
+  "time": 1797255437.387722
+}

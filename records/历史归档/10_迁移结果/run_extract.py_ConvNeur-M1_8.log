@@ -1,0 +1,19 @@
+archive/validation1214\transfer_deps16\timm\models\layers\__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+2.6.0+cu124 NVIDIA GeForce GTX 1660 Ti ConvNeur-M1
+ConvNeur-M1 17 train 0 1303 2.7
+ConvNeur-M1 17 train 320 1303 6.7
+ConvNeur-M1 17 train 640 1303 11.0
+ConvNeur-M1 17 train 960 1303 14.9
+ConvNeur-M1 17 train 1280 1303 18.9
+comparison {'gated_global': 0.0, 'lesion': 0.0}
+ConvNeur-M1 17 val 0 191 19.9
+comparison {'gated_global': 0.0, 'lesion': 0.0}
+ConvNeur-M1 17 test 0 381 22.4
+ConvNeur-M1 17 test 320 381 26.2
+comparison {'gated_global': 0.0, 'lesion': 0.0}
+ConvNeur-M1 17 external 0 645 27.8
+ConvNeur-M1 17 external 320 645 31.7
+ConvNeur-M1 17 external 640 645 36.1
+comparison {'gated_global': 0.0, 'lesion': 0.0}
+DONE ConvNeur-M1 17

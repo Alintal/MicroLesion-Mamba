@@ -1,0 +1,6 @@
+{'source': 'test', 'reference': 'B4', 'comparison': 'low-mid', 'delta': np.float64(0.019779636267091463), 'lo': np.float64(-0.0379521553569143), 'hi': np.float64(0.07630615355898454), 'nboot': 2000}
+{'source': 'test', 'reference': 'B4', 'comparison': 'low-high', 'delta': np.float64(0.04540434459512166), 'lo': np.float64(-0.0070590089398258156), 'hi': np.float64(0.1012205345524155), 'nboot': 2000}
+{'source': 'external', 'reference': 'B4', 'comparison': 'low-mid', 'delta': np.float64(0.010643617439733938), 'lo': np.float64(-0.02900135888504801), 'hi': np.float64(0.051901481479038766), 'nboot': 2000}
+{'source': 'external', 'reference': 'B4', 'comparison': 'low-high', 'delta': np.float64(0.016279547483123033), 'lo': np.float64(-0.015619943878423631), 'hi': np.float64(0.04873221999106616), 'nboot': 2000}
+{'source': 'new', 'reference': 'B4', 'comparison': 'low-mid', 'delta': np.float64(-0.020999468367889414), 'lo': np.float64(-0.061331420634320864), 'hi': np.float64(0.014805944498640332), 'nboot': 2000}
+{'source': 'new', 'reference': 'B4', 'comparison': 'low-high', 'delta': np.float64(-0.010777954988481303), 'lo': np.float64(-0.042712983075175806), 'hi': np.float64(0.019054450161732798), 'nboot': 2000}

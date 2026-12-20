@@ -1,0 +1,1 @@
+在 Windows 上用安装 Pillow 的 Python 运行 draw_重复二.py 可从归档 CSV 与核验 JSON 重绘 重复二 四表；运行 draw_ch5_tables.py 可重绘 重复一 四表。两者使用 Windows 的 NotoSerifSC-VF.ttf 和 300 dpi 设置。输出放回各自的 01_核心四表。

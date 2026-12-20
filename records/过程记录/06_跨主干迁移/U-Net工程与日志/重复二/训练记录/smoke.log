@@ -1,0 +1,1 @@
+PASS real training images ['Images/bus_0001-l.png', 'Images/bus_0001-r.png'] E4/E5 dual-branch gradients, matching global logits, frozen carrier, four-kernel router, 64x64 mask and both readouts

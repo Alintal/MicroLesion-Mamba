@@ -1,0 +1,17 @@
+[{'重复实验': 17, '参数文件记录源码与归档一致': True, '最大均值偏差': 0.0, '最大标准差偏差': 1.2212453270876722e-15, '最大回归权重偏差': 0.00030819726292402594, '截距偏差': 3.836315671357227e-06}, {'重复实验': 7, '参数文件记录源码与归档一致': True, '最大均值偏差': 0.0, '最大标准差偏差': 6.661338147750939e-16, '最大回归权重偏差': 0.00027196335952420214, '截距偏差': 6.176348025710432e-05}, {'重复实验': 27, '参数文件记录源码与归档一致': True, '最大均值偏差': 0.0, '最大标准差偏差': 6.661338147750939e-16, '最大回归权重偏差': 0.00020862626847892307, '截距偏差': 4.6213587054477756e-05}]
+A3 17 ['baseline', 'baseline', 'baseline', 'baseline', 'baseline', 'baseline'] gated
+A1 17 ['baseline', 'baseline', 'baseline', 'baseline', 'baseline', 'baseline'] serial
+CBAM 17 ['src', 'src', 'src', 'adapt', 'adapt', 'src', 'adapt', 'adapt', 'adapt'] cbam
+CA 17 ['src', 'src', 'src', 'adapt', 'adapt', 'src', 'adapt', 'adapt', 'adapt'] coord
+AFF 17 ['src', 'src', 'src', 'adapt', 'adapt', 'src', 'adapt', 'adapt', 'adapt'] aff
+A3 7 ['baseline', 'baseline', 'baseline', 'baseline', 'baseline', 'baseline'] gated
+A1 7 ['baseline', 'baseline', 'baseline', 'baseline', 'baseline', 'baseline'] serial
+CBAM 7 ['src', 'src', 'src', 'adapt', 'adapt', 'src', 'adapt', 'adapt', 'adapt'] cbam
+CA 7 ['src', 'src', 'src', 'adapt', 'adapt', 'src', 'adapt', 'adapt', 'adapt'] coord
+AFF 7 ['src', 'src', 'src', 'adapt', 'adapt', 'src', 'adapt', 'adapt', 'adapt'] aff
+A3 27 ['baseline', 'baseline', 'baseline', 'baseline', 'baseline', 'baseline'] gated
+A1 27 ['src', 'src', 'src', 'src', 'src', 'src'] serial
+CBAM 27 ['src', 'src', 'src', 'adapt', 'adapt', 'src', 'adapt', 'adapt', 'adapt'] cbam
+CA 27 ['src', 'src', 'src', 'adapt', 'adapt', 'src', 'adapt', 'adapt', 'adapt'] coord
+AFF 27 ['src', 'src', 'src', 'adapt', 'adapt', 'src', 'adapt', 'adapt', 'adapt'] aff
+Counter({'adapt': 45, 'src': 42, 'baseline': 30})

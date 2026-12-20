@@ -1,0 +1,13 @@
+U-Net 重复一 val max z error vs archived logits 2.6226043701171875e-06
+U-Net 重复二 val max z error vs archived logits 4.291534423828125e-06
+U-Net 重复三 val max z error vs archived logits 2.4139881134033203e-06
+ConvNeur-M1 重复一 val max z error vs archived logits 4.76837158203125e-07
+U-Net 重复一 test max z error vs archived logits 2.384185791015625e-06
+U-Net 重复一 external max z error vs archived logits 2.384185791015625e-06
+U-Net 重复二 test max z error vs archived logits 4.708766937255859e-06
+U-Net 重复二 external max z error vs archived logits 5.319714546203613e-06
+U-Net 重复三 test max z error vs archived logits 2.384185791015625e-06
+U-Net 重复三 external max z error vs archived logits 4.589557647705078e-06
+ConvNeur-M1 重复一 test max z error vs archived logits 7.152557373046875e-07
+ConvNeur-M1 重复一 external max z error vs archived logits 9.5367431640625e-07
+reproduced 32 control rows

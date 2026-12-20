@@ -1,0 +1,58 @@
+RESTORED 17 2.6.0+cpu 3 Mon Dec 14 20:30:37 2026
+17 train 4 elapsed 0.7 delta 5.125999450683594e-06
+17 train 160 elapsed 18.9 delta 5.7220458984375e-06
+17 train 320 elapsed 35.4 delta 6.198883056640625e-06
+17 train 480 elapsed 48.7 delta 6.9141387939453125e-06
+17 train 640 elapsed 62.5 delta 7.62939453125e-06
+17 train 800 elapsed 76.8 delta 9.775161743164062e-06
+17 train 960 elapsed 90.9 delta 1.0251998901367188e-05
+17 train 1120 elapsed 105.6 delta 1.0251998901367188e-05
+17 train 1280 elapsed 120.0 delta 1.2159347534179688e-05
+DONE 17 train 1303 123 Mon Dec 14 20:32:40 2026
+17 val 4 elapsed 0.9 delta 4.172325134277344e-06
+17 val 160 elapsed 38.2 delta 1.1920928955078125e-05
+DONE 17 val 191 169 Mon Dec 14 20:33:25 2026
+17 test 4 elapsed 1.1 delta 5.245208740234375e-06
+17 test 160 elapsed 46.4 delta 7.62939453125e-06
+17 test 320 elapsed 89.0 delta 7.62939453125e-06
+DONE 17 test 381 273 Mon Dec 14 20:35:09 2026
+17 external 4 elapsed 1.0 delta 6.198883056640625e-06
+17 external 160 elapsed 41.6 delta 1.0967254638671875e-05
+17 external 320 elapsed 86.3 delta 1.3828277587890625e-05
+17 external 480 elapsed 130.0 delta 1.3828277587890625e-05
+17 external 640 elapsed 172.9 delta 1.3828277587890625e-05
+DONE 17 external 645 448 Mon Dec 14 20:38:04 2026
+FROZEN 17 Mon Dec 14 20:38:04 2026
+RESTORED 7 2.6.0+cpu 3 Mon Dec 14 20:38:05 2026
+7 train 4 elapsed 0.4 delta 3.337860107421875e-06
+7 train 160 elapsed 24.7 delta 6.4373016357421875e-06
+7 train 320 elapsed 48.5 delta 6.4373016357421875e-06
+7 train 480 elapsed 70.6 delta 7.62939453125e-06
+7 train 640 elapsed 94.4 delta 9.775161743164062e-06
+7 train 800 elapsed 118.0 delta 9.775161743164062e-06
+7 train 960 elapsed 140.7 delta 9.775161743164062e-06
+7 train 1120 elapsed 162.7 delta 9.775161743164062e-06
+7 train 1280 elapsed 187.4 delta 9.775161743164062e-06
+DONE 7 train 1303 192 Mon Dec 14 20:41:16 2026
+7 val 4 elapsed 1.6 delta 7.3462724685668945e-06
+7 val 160 elapsed 57.6 delta 3.1948089599609375e-05
+DONE 7 val 191 261 Mon Dec 14 20:42:25 2026
+7 test 4 elapsed 2.0 delta 6.9141387939453125e-06
+7 test 160 elapsed 67.9 delta 8.940696716308594e-06
+7 test 320 elapsed 132.5 delta 1.2993812561035156e-05
+DONE 7 test 381 426 Mon Dec 14 20:45:10 2026
+7 external 4 elapsed 2.3 delta 5.245208740234375e-06
+7 external 160 elapsed 78.9 delta 1.1444091796875e-05
+7 external 320 elapsed 152.9 delta 1.1444091796875e-05
+7 external 480 elapsed 216.2 delta 1.239776611328125e-05
+7 external 640 elapsed 273.8 delta 1.239776611328125e-05
+DONE 7 external 645 702 Mon Dec 14 20:49:47 2026
+FROZEN 7 Mon Dec 14 20:49:47 2026
+RESTORED 27 2.6.0+cpu 3 Mon Dec 14 20:49:48 2026
+27 external 4 elapsed 1.6 delta 6.794929504394531e-06
+27 external 160 elapsed 65.9 delta 1.33514404296875e-05
+27 external 320 elapsed 127.5 delta 3.2901763916015625e-05
+27 external 480 elapsed 177.8 delta 3.2901763916015625e-05
+27 external 640 elapsed 215.1 delta 3.2901763916015625e-05
+DONE 27 external 645 218 Mon Dec 14 20:53:25 2026
+FROZEN 27 Mon Dec 14 20:53:25 2026

@@ -1,0 +1,2 @@
+﻿重复实验,source,split,image_id,patient_id,label,mask_source,image,pred_mask,valid,mm_y,mm_x
+重复一,BUS-BRA,train,example_img,example_patient,0,prediction,images/example.png,pred/example.png,valid/example.png,,

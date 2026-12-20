@@ -102,3 +102,6 @@ __pycache__/
 /records/逐轮日志/
 /records/文件对照.csv
 /records/计算明细/
+
+# Exclude the thesis draft and personal details from future commits.
+wordcheck.txt

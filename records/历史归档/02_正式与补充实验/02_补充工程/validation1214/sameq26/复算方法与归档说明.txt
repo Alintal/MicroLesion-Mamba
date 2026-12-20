@@ -1,0 +1,9 @@
+方向三 • 同一病灶区域的特征验证（2026-12-15）
+本文件夹独立保存，既有主干、定位器、原论文与各次实验结果均未覆盖。图像均按原研究许可在本地研究，目录含衍生特征与逐图结果，不宜直接作为对外附件。
+先读同目录的单文件网页和 01 表。02 表为逐次五项指标、阈值和计数，03 表是三次指标的算术平均（计数为平均值），04 表汇总最低占比组的 AUROC 和 AP 配对差及区间。完整精度及每次差值见 evaluation/paired.csv。三次对应归档中原重复一、7、27，不增加样本数。所有比较均为已查看过五个队列后的事后诊断。
+O 表示使用原 B4 的 A3 空间中间量定位器。R、A3 在定位图一栏表示两种主干同接口独立拟合的定位器。三种固定定位图分别比较三个特征来源，每轮同一 Q 给三组共用，未引入测试标注。R 在特征一栏是独立训练的 ResNet-18。Pre 表示同一 A3 的当前残差阶段末、进入双分支块之前，Post 是整个双分支残差块之后。第三阶段 Pre 保留第二阶段处理。G 是全图均值。以 O.2.Post.ring 为例，即共用原定位图，读取第二阶段双分支模块后特征的病灶均值及内外差，单独看局部深度评分。fused 为保持同一 A3 整图和该定位器下的十四项评分，叠加 0.5 倍区域深度评分。O.2.Post.fused 对应上轮改进方案，O.2.R.fused 借用了 A3 的整图判断和 Q，只用于内部特征替换，不能当作独立 ResNet-18 的结果。
+三种固定的 Q 分别对应各自的十四项评分器。所有局部评分器独立按患者等权拟合，超参、样本、维度在同一层的三种来源之间完全一致。原设计已有的等价头在重拟合和验证集对齐后沿用已归档参数。同一 Q 下，改变的是输入表征以及与表征匹配的回归系数。主分析用预测取样，人工轮廓只作分组。
+主要统计在 BUS-BRA、BUSI、BrEaST、BUS-UCLM、OASBUD 最低组，BUS-BRA 另报患者总体。各模型沿用验证集患者概率均值下最大 Youden 指数的阈值，原方案使用归档原阈值。独立患者或病灶的不同视图成组重抽。BUSI、BrEaST 没有可用关联信息时仅按图像，OASBUD 按病灶，不能当成患者级独立性。边缘误差诊断见 edge25.json、evaluation/floating_point.csv，未调整判定阈值。疑似浮点翻转在 CPU 回放中得到确认。已保存的评分全部按同一旧来源重放，并单列 CUDA 得分差异。
+代码及复算
+默认工作目录 archive/Documents\Codex\2026-11-17\workspace。原机工作副本位于 work/validation1214/sameregion25，Python 环境为 work/ch4-pilot/venv/Scripts/python.exe，PYTHONPATH 前置 work/validation1214/cuda_runtime16/lib。设置 OMP_NUM_THREADS、OPENBLAS_NUM_THREADS、MKL_NUM_THREADS 为 1，PYTHONUTF8 为 1。F17IMAGES 指向 work/validation1214/aux16/cache。依赖同层 P0-P5、15、17、18、24 号原归档，具体输入和校验见每一份 frozen/*.json 以及原有归档。目录搬迁时可通过 T15ARC、T16PREV、ROOT17、STUDY18、DATA24 变量指定依赖。
+建议在副本中执行，保留原始封存文件。用已存特征可直接从 fit25.py 开始，不需要重新加载神经网络。完整顺序为 extract25.py、fit25.py、evaluate25.py、paired25.py、verify25.py、report25.py。extract25.py 按冻结输入校验并提取，独立重算请在副本里使用空的 frozen 目录。check_edge25.py 用于独立复现浮点边界。旧的 batch6 与 batch4 脚本和首轮日志仅供问题回溯，不作为最终入口。只读最终报告可直接打开 html。

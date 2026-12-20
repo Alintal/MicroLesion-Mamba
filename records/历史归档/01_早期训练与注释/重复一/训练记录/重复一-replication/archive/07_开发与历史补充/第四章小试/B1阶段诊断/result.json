@@ -1,0 +1,47 @@
+{
+  "mode": "diagnose",
+  "checkpoint_sha256": "642bf967cdcbb4d40069dbc5ba165c12e7705be88c3bf3bb02dc480e1ba05c6d",
+  "source_local_mode": "static",
+  "重复实验": "重复一",
+  "device": "cpu",
+  "torch": "2.6.0+cpu",
+  "data": {
+    "val": {
+      "images": 191,
+      "patients": 107,
+      "manifest_sha256": "9cb171b1dcb68089cc601bfff2d9ea1e5f176fb4a17bc2c04c8f3dd4fef4eb62",
+      "image_content_sha256": "f4ead46c8637e3c1451f7bd1357393f9cf69d8cd48da3d33b8503c9d0f42ddb5"
+    }
+  },
+  "scores": {
+    "intact": {
+      "n": 24,
+      "positives": 12,
+      "auroc": 0.888888888888889,
+      "ap": 0.926378693769998,
+      "cross_entropy": 0.463313506401281
+    },
+    "off_stage2": {
+      "n": 24,
+      "positives": 12,
+      "auroc": 0.9027777777777778,
+      "ap": 0.9397486571399614,
+      "cross_entropy": 0.4543973849598503
+    },
+    "off_stage3": {
+      "n": 24,
+      "positives": 12,
+      "auroc": 0.9097222222222222,
+      "ap": 0.9456247255160298,
+      "cross_entropy": 0.42072797246299604
+    },
+    "off_both": {
+      "n": 24,
+      "positives": 12,
+      "auroc": 0.9097222222222222,
+      "ap": 0.9456247255160298,
+      "cross_entropy": 0.41645796298712706
+    }
+  },
+  "elapsed_seconds": 26.97
+}

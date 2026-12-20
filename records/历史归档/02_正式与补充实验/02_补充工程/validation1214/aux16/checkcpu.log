@@ -1,0 +1,1 @@
+CHECK {'delta_logit': 0.0, 'delta_regional': 0.0, 'grad_relative_L2': 0.0, 'delta_source': 2.384185791015625e-06, 'delta_feature': 1.7881393432617188e-06}

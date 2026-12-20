@@ -1,0 +1,84 @@
+Looking in indexes: https://mirrors.huaweicloud.com/repository/pypi/simple/
+Ignoring setuptools: markers 'python_version >= "3.12"' don't match your environment
+Collecting numpy<3,>=1.26
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/b4/63/3de6a34ad7ad6646ac7d2f55ebc6ad439dbbf9c4370017c50cf403fb19b5/numpy-2.2.6-cp310-cp310-manylinux_2_重复一_x86_64.manylinux2014_x86_64.whl (16.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.8/16.8 MB 199.2 MB/s  0:00:00
+Collecting Pillow>=10
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/4e/89/36f4cd76cf4baf05c50ababb976249153f18c959171c7f6ba09a6f217260/pillow-12.3.0-cp310-cp310-manylinux_2_重复三_x86_64.manylinux_2_28_x86_64.whl (6.9 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.9/6.9 MB 165.0 MB/s  0:00:00
+Collecting scikit-learn<2,>=1.4
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/58/0e/8c2a03d518fb6bd0b6b0d4b114c63d5f1db01ff0f9925d8eb10960d01c01/scikit_learn-1.7.2-cp310-cp310-manylinux2014_x86_64.manylinux_2_重复一_x86_64.whl (9.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.7/9.7 MB 139.8 MB/s  0:00:00
+Collecting matplotlib<4,>=3.8
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/fc/b7/d8bcec2626c35f96972bff656299fef4578113ea6193c8fdad324710410c/matplotlib-3.10.9-cp310-cp310-manylinux2014_x86_64.manylinux_2_重复一_x86_64.whl (8.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.8/8.8 MB 174.2 MB/s  0:00:00
+Collecting pytest<9,>=8
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/a8/a4/20da314d277121d6534b3a980b29035dcd51e6744bd79075a6ce8fa4eb8d/pytest-8.4.2-py3-none-any.whl (365 kB)
+Collecting ruff>=0.9
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/f2/8a/1e29c0c3785ae7e5cd0d54ee8717a08867ef71545796340be4c653c57e24/ruff-0.17.5-py3-none-manylinux_2_重复一_x86_64.manylinux2014_x86_64.whl (10.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.6/10.6 MB 174.4 MB/s  0:00:00
+Collecting filelock (from -r small-deps.txt (line 1))
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/ee/86/032133892a5de43b5a98200b01aadcad68cc255e274a762f08b8a76d2912/filelock-4.1.0-py3-none-any.whl (133 kB)
+Collecting typing-extensions>=4.10.0 (from -r small-deps.txt (line 2))
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Collecting networkx (from -r small-deps.txt (line 3))
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/b9/54/dd730b32ea14ea797530a4479b2ed46a6fb250f682a9cfb997e968bf0261/networkx-3.4.2-py3-none-any.whl (1.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 82.2 MB/s  0:00:00
+Collecting jinja2 (from -r small-deps.txt (line 4))
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl (134 kB)
+Collecting fsspec (from -r small-deps.txt (line 5))
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/6c/c0/a98505f18594f1bce828bb159cec0fcf9860562f1a2c85913409fc8f3d9e/fsspec-2026.9.0-py3-none-any.whl (221 kB)
+Collecting sympy==1.13.1 (from -r small-deps.txt (line 7))
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/b2/fe/81695a1aa331a842b582453b605175f419fe8540355886031328089d840a/sympy-1.13.1-py3-none-any.whl (6.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.2/6.2 MB 168.3 MB/s  0:00:00
+Collecting mpmath<1.4,>=1.1.0 (from sympy==1.13.1->-r small-deps.txt (line 7))
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl (536 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 35.2 MB/s  0:00:00
+Collecting scipy>=1.8.0 (from scikit-learn<2,>=1.4)
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/8e/6d/41991e503e51fc1134502694c5fa7a1671501a17ffa12716a4a9151af3df/scipy-1.15.3-cp310-cp310-manylinux_2_重复一_x86_64.manylinux2014_x86_64.whl (37.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 37.7/37.7 MB 12.2 MB/s  0:00:03
+Collecting joblib>=1.2.0 (from scikit-learn<2,>=1.4)
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/18/53/84099323c2ec4be98d935f63c033ac4151ee83836ca1050ede3b3aadf155/joblib-1.6.0-py3-none-any.whl (306 kB)
+Collecting threadpoolctl>=3.1.0 (from scikit-learn<2,>=1.4)
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/54/1b/831f2de4840a25db1dd7b1afea433ccafe6bb10aca07e13264f2079462d0/threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+Collecting contourpy>=1.0.1 (from matplotlib<4,>=3.8)
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/32/5c/1ee32d1c7956923202f00cf8d2a14a62ed7517bdc0ee1e55301227fc273c/contourpy-1.3.2-cp310-cp310-manylinux_2_重复一_x86_64.manylinux2014_x86_64.whl (325 kB)
+Collecting cycler>=0.10 (from matplotlib<4,>=3.8)
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/e7/05/c19819d5e3d95294a6f5947fb9b9629efb316b96de511b418c53d245aae6/cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Collecting fonttools>=4.22.0 (from matplotlib<4,>=3.8)
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/ee/56/151b5e81d20c63834f48ad37a0cbbbe2f9b248e38f8d10387f0cf5219244/fonttools-4.65.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_重复一_x86_64.whl (5.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.3/5.3 MB 158.8 MB/s  0:00:00
+Collecting kiwisolver>=1.3.1 (from matplotlib<4,>=3.8)
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/f1/0e/9f394d693be549fa3fab62498c2778294595991047adc3dcf10aa99b91c0/kiwisolver-1.5.1-cp310-cp310-manylinux_2_12_x86_64.manylinux2010_x86_64.whl (1.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.6/1.6 MB 74.8 MB/s  0:00:00
+Collecting packaging>=20.0 (from matplotlib<4,>=3.8)
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/63/34/ba1c580383c9eada3711951fef0795c80b829a078d72188184bcab9dd527/packaging-26.3-py3-none-any.whl (129 kB)
+Collecting pyparsing>=3 (from matplotlib<4,>=3.8)
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/38/bb/d215ee7c73b61497b28a5503f9f53523f294fcc936762b7caf90e0c1c2b5/pyparsing-3.3.3-py3-none-any.whl (126 kB)
+Collecting python-dateutil>=2.7 (from matplotlib<4,>=3.8)
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/5a/重复一/cebee01d1c0c1441174cf0456ddc91b280d79acb65340c05e41d77866ee8/python_dateutil-3.0.0-py2.py3-none-any.whl (94 kB)
+Collecting exceptiongroup>=1 (from pytest<9,>=8)
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/8a/0e/97c33bf5009bdbac74fd2beace167cab3f978feb69cc36f1ef79360d6c4e/exceptiongroup-1.3.1-py3-none-any.whl (16 kB)
+Collecting iniconfig>=1 (from pytest<9,>=8)
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/56/43/4ca9e49d27a1fcf6bece6f6aec0ea46bb9112489b93d4b688fb415457bdb/iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Collecting pluggy<2,>=1.5 (from pytest<9,>=8)
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/40/9e/2b38731e0fc536806f16490e1a12d7f0dc2a1235aa8cc07bcc75416a7daa/pluggy-1.7.0-py3-none-any.whl (27 kB)
+Collecting pygments>=2.7.2 (from pytest<9,>=8)
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/71/46/17f022dd3e953bf20a04a028a21ec746d942f8d2af30fa0f124fa0e6a684/pygments-2.21.0-py3-none-any.whl (1.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 73.8 MB/s  0:00:00
+Collecting tomli>=1 (from pytest<9,>=8)
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/60/3f/3e3f8fd0919249b0200c80fbc4f9a1e70be19f9883da71dfb7f8b9ab8aca/tomli-2.5.0-py3-none-any.whl (14 kB)
+Collecting MarkupSafe>=2.0 (from jinja2->-r small-deps.txt (line 4))
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/00/26/c4708ed3b0f08e8e6d7cbce3314ac130cb5352d1f62951b6fef7878f2b1e/markupsafe-3.0.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_重复一_x86_64.manylinux_2_28_x86_64.whl (20 kB)
+Collecting cloudpickle>=3.0 (from joblib>=1.2.0->scikit-learn<2,>=1.4)
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/a4/42/3b121b42b114919ffc6195a81c1c7065a465f62f46477fbdb87a07699e51/cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Collecting six>=1.6 (from python-dateutil>=2.7->matplotlib<4,>=3.8)
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/b7/ce/149a00dd41f10bc29e5921b496af8b574d8413afcd5e30dfa0ed46c2cc5e/six-1.17.0-py2.py3-none-any.whl (11 kB)
+Collecting tzdata (from python-dateutil>=2.7->matplotlib<4,>=3.8)
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/0a/66/9a06c2227fedfd4919f0eaaa8b94377d9730882a7e4f95823c9a331ab5e1/tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: mpmath, tzdata, typing-extensions, tomli, threadpoolctl, sympy, six, ruff, pyparsing, pygments, pluggy, Pillow, packaging, numpy, networkx, MarkupSafe, kiwisolver, iniconfig, fsspec, fonttools, filelock, cycler, cloudpickle, scipy, python-dateutil, joblib, jinja2, exceptiongroup, contourpy, scikit-learn, pytest, matplotlib
+
+Successfully installed MarkupSafe-3.0.4 Pillow-12.3.0 cloudpickle-3.1.3 contourpy-1.3.2 cycler-0.12.1 exceptiongroup-1.3.1 filelock-4.1.0 fonttools-4.65.0 fsspec-2026.9.0 iniconfig-2.3.1 jinja2-3.1.6 joblib-1.6.0 kiwisolver-1.5.1 matplotlib-3.10.9 mpmath-1.3.0 networkx-3.4.2 numpy-2.2.6 packaging-26.3 pluggy-1.7.0 pygments-2.21.0 pyparsing-3.3.3 pytest-8.4.2 python-dateutil-3.0.0 ruff-0.17.5 scikit-learn-1.7.2 scipy-1.15.3 six-1.17.0 sympy-1.13.1 threadpoolctl-3.8.0 tomli-2.5.0 typing-extensions-4.16.0 tzdata-2026.6
+
+[notice] A new release of pip is available: 25.3 -> 26.3
+[notice] To update, run: archive/.venv/bin/python -m pip install --upgrade pip

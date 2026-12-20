@@ -1,0 +1,7 @@
+﻿范围,模型,对照,对照次数,auroc提高次数,ap提高次数,sensitivity提高次数,specificity提高次数,f1提高次数
+all,O_ring,B4,15,15,15,10,11,13
+all,O_ring,R,15,14,14,10,8,11
+all,A3_ring,R_ring,15,4,5,5,7,6
+low,O_ring,B4,15,14,13,3,10,12
+low,O_ring,R,15,11,11,7,9,10
+low,A3_ring,R_ring,15,7,8,7,7,10

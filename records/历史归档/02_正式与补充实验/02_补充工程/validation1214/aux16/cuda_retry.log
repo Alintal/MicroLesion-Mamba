@@ -1,0 +1,27 @@
+verified length blocks 1 Mon Dec 14 21:23:51 2026
+verified length blocks 9 Mon Dec 14 21:23:51 2026
+verified length blocks 17 Mon Dec 14 21:23:51 2026
+verified length blocks 25 Mon Dec 14 21:23:51 2026
+verified length blocks 33 Mon Dec 14 21:23:51 2026
+verified length blocks 41 Mon Dec 14 21:25:32 2026
+verified length blocks 49 Mon Dec 14 21:25:59 2026
+curl: (56) schannel: server closed abruptly (missing close_notify)
+verified length blocks 57 Mon Dec 14 21:31:57 2026
+verified length blocks 65 Mon Dec 14 21:33:41 2026
+verified length blocks 73 Mon Dec 14 21:33:51 2026
+verified length blocks 81 Mon Dec 14 21:33:51 2026
+verified length blocks 89 Mon Dec 14 21:33:51 2026
+verified length blocks 97 Mon Dec 14 21:33:51 2026
+verified length blocks 105 Mon Dec 14 21:33:51 2026
+verified length blocks 113 Mon Dec 14 21:33:51 2026
+verified length blocks 121 Mon Dec 14 21:33:51 2026
+verified length blocks 129 Mon Dec 14 21:33:51 2026
+verified length blocks 137 Mon Dec 14 21:33:51 2026
+verified length blocks 145 Mon Dec 14 21:33:51 2026
+official hash matched torch-2.6.0+cu124-cp312-cp312-win_amd64.whl
+official hash matched torchvision-0.21.0+cu124-cp312-cp312-win_amd64.whl
+Processing archive/documents\codex\2026-11-17\workspace\work\validation1214\cuda_runtime16\torch-2.6.0+cu124-cp312-cp312-win_amd64.whl
+Processing archive/documents\codex\2026-11-17\workspace\work\validation1214\cuda_runtime16\torchvision-0.21.0+cu124-cp312-cp312-win_amd64.whl
+Installing collected packages: torchvision, torch
+Successfully installed torch-2.6.0+cu124 torchvision-0.21.0+cu124
+done Mon Dec 14 21:35:51 2026

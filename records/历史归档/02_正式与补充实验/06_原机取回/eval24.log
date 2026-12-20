@@ -1,0 +1,97 @@
+Traceback (most recent call last):
+  File "archive/validation1214/regional/classification24.py", line 61, in <module>
+    for tag in sys.argv[1:]:execute(tag,dest)
+  File "archive/validation1214/regional/classification24.py", line 28, in execute
+    hist=[json.loads(line) for line in (folder/'history.jsonl').read_text().splitlines()]
+  File "archive/validation1214/regional/classification24.py", line 28, in <listcomp>
+    hist=[json.loads(line) for line in (folder/'history.jsonl').read_text().splitlines()]
+NameError: name 'json' is not defined
+CHECK_REQUIRED R_17 1
+Traceback (most recent call last):
+  File "archive/validation1214/regional/classification24.py", line 61, in <module>
+    for tag in sys.argv[1:]:execute(tag,dest)
+  File "archive/validation1214/regional/classification24.py", line 28, in execute
+    hist=[json.loads(line) for line in (folder/'history.jsonl').read_text().splitlines()]
+  File "archive/validation1214/regional/classification24.py", line 28, in <listcomp>
+    hist=[json.loads(line) for line in (folder/'history.jsonl').read_text().splitlines()]
+NameError: name 'json' is not defined
+CHECK_REQUIRED A0_17 1
+Traceback (most recent call last):
+  File "archive/validation1214/regional/classification24.py", line 61, in <module>
+    for tag in sys.argv[1:]:execute(tag,dest)
+  File "archive/validation1214/regional/classification24.py", line 28, in execute
+    hist=[json.loads(line) for line in (folder/'history.jsonl').read_text().splitlines()]
+  File "archive/validation1214/regional/classification24.py", line 28, in <listcomp>
+    hist=[json.loads(line) for line in (folder/'history.jsonl').read_text().splitlines()]
+NameError: name 'json' is not defined
+CHECK_REQUIRED A2_17 1
+Traceback (most recent call last):
+  File "archive/validation1214/regional/classification24.py", line 61, in <module>
+    for tag in sys.argv[1:]:execute(tag,dest)
+  File "archive/validation1214/regional/classification24.py", line 28, in execute
+    hist=[json.loads(line) for line in (folder/'history.jsonl').read_text().splitlines()]
+  File "archive/validation1214/regional/classification24.py", line 28, in <listcomp>
+    hist=[json.loads(line) for line in (folder/'history.jsonl').read_text().splitlines()]
+NameError: name 'json' is not defined
+CHECK_REQUIRED A3_17 1
+Traceback (most recent call last):
+  File "archive/validation1214/regional/classification24.py", line 61, in <module>
+    for tag in sys.argv[1:]:execute(tag,dest)
+  File "archive/validation1214/regional/classification24.py", line 28, in execute
+    hist=[json.loads(line) for line in (folder/'history.jsonl').read_text().splitlines()]
+  File "archive/validation1214/regional/classification24.py", line 28, in <listcomp>
+    hist=[json.loads(line) for line in (folder/'history.jsonl').read_text().splitlines()]
+NameError: name 'json' is not defined
+CHECK_REQUIRED R_7 1
+Traceback (most recent call last):
+  File "archive/validation1214/regional/classification24.py", line 61, in <module>
+    for tag in sys.argv[1:]:execute(tag,dest)
+  File "archive/validation1214/regional/classification24.py", line 28, in execute
+    hist=[json.loads(line) for line in (folder/'history.jsonl').read_text().splitlines()]
+  File "archive/validation1214/regional/classification24.py", line 28, in <listcomp>
+    hist=[json.loads(line) for line in (folder/'history.jsonl').read_text().splitlines()]
+NameError: name 'json' is not defined
+CHECK_REQUIRED A0_7 1
+Traceback (most recent call last):
+  File "archive/validation1214/regional/classification24.py", line 61, in <module>
+    for tag in sys.argv[1:]:execute(tag,dest)
+  File "archive/validation1214/regional/classification24.py", line 28, in execute
+    hist=[json.loads(line) for line in (folder/'history.jsonl').read_text().splitlines()]
+  File "archive/validation1214/regional/classification24.py", line 28, in <listcomp>
+    hist=[json.loads(line) for line in (folder/'history.jsonl').read_text().splitlines()]
+NameError: name 'json' is not defined
+CHECK_REQUIRED A2_7 1
+EVALUATED A3_7 Mon Dec 14 13:32:29 2026
+EVALUATED A3_27 Mon Dec 14 13:33:00 2026
+EVALUATED R_27 Mon Dec 14 13:49:18 2026
+MATCHED 27 R Mon Dec 14 13:50:22 2026
+MATCHED_PARITY R R 27 0.0
+MATCHED_PARITY R R_L 27 8.940696716308594e-08
+MATCHED 27 A3 Mon Dec 14 13:50:46 2026
+MATCHED_PARITY A3 A3 27 0.0
+MATCHED_PARITY A3 A3_L 27 1.341104507446289e-07
+FINISHED matched compare1
+EVALUATED S34_17 Mon Dec 14 15:57:42 2026
+EVALUATED Gshare_17 Mon Dec 14 16:24:12 2026
+EVALUATED Gshare_7 Mon Dec 14 16:24:41 2026
+EVALUATED Gshare_27 Mon Dec 14 16:29:10 2026
+EVALUATED S24_7 Mon Dec 14 16:32:39 2026
+EVALUATED S34_7 Mon Dec 14 18:30:11 2026
+EVALUATED S34_27 Mon Dec 14 18:37:37 2026
+EVALUATED S24_17 Mon Dec 14 18:55:07 2026
+EVALUATED A2_27 Mon Dec 14 19:09:39 2026
+EVALUATED S24_27 Mon Dec 14 19:30:10 2026
+EVALUATED S4_17 Mon Dec 14 20:24:36 2026
+EVALUATED S2_17 Mon Dec 14 20:29:01 2026
+EVALUATED S2_7 Mon Dec 14 20:39:26 2026
+EVALUATED S2_27 Mon Dec 14 20:59:52 2026
+EVALUATED A0_27 Mon Dec 14 21:39:20 2026
+EVALUATED S4_7 Mon Dec 14 21:39:43 2026
+EVALUATED S3_17 Mon Dec 14 21:40:06 2026
+EVALUATED S3_7 Mon Dec 14 21:51:29 2026
+EVALUATED S4_27 Mon Dec 14 22:17:52 2026
+EVALUATED C1_17 Mon Dec 14 22:20:13 2026
+EVALUATED C1_27 Mon Dec 14 22:20:34 2026
+EVALUATED C1_7 Mon Dec 14 22:33:56 2026
+EVALUATED S3_27 Mon Dec 14 22:51:18 2026
+WATCH_END {'R_17': 1, 'A0_17': 1, 'A2_17': 1, 'A3_17': 1, 'R_7': 1, 'A0_7': 1, 'A2_7': 1}

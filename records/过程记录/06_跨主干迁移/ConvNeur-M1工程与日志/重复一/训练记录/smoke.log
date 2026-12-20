@@ -1,0 +1,5 @@
+archive/convneur-m1-重复一/env/lib/python3.10/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+plain forward/backward passed 0.21 seconds
+gated forward/backward passed 0.37 seconds
+PASS batch=2 重复一: upstream parity, shared initialization, gradients, frozen taps, shared mask and 14 features

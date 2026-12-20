@@ -1,0 +1,52 @@
+{
+  "重复实验": "重复二",
+  "epoch": 17,
+  "metrics": {
+    "n": 213,
+    "positives": 68,
+    "negatives": 145,
+    "threshold": 0.40133100748062134,
+    "auroc": 0.8219066937119675,
+    "ap": 0.7393835493889538,
+    "accuracy": 0.7934272300469484,
+    "sensitivity": 0.6176470588235294,
+    "specificity": 0.8758620689655172,
+    "ppv": 0.7,
+    "f1": 0.65625,
+    "balanced_accuracy": 0.7467545638945233,
+    "cross_entropy": 0.5497903395626313,
+    "tp": 42,
+    "tn": 127,
+    "fp": 18,
+    "fn": 26
+  },
+  "local": {
+    "n": 213,
+    "positives": 68,
+    "negatives": 145,
+    "threshold": 0.5,
+    "auroc": 0.7271805273833672,
+    "ap": 0.5693454621695261,
+    "accuracy": 0.6807511737089202,
+    "sensitivity": 0.0,
+    "specificity": 1.0,
+    "ppv": null,
+    "f1": 0.0,
+    "balanced_accuracy": 0.5,
+    "cross_entropy": 0.6546278340579246,
+    "tp": 0,
+    "tn": 145,
+    "fp": 0,
+    "fn": 68
+  },
+  "joint_minus_b4": {
+    "difference": -0.009432048681541683,
+    "ci95": [
+      -0.02424442190669376,
+      0.006085192697768638
+    ],
+    "repeats": 2000,
+    "重复实验": 2027
+  },
+  "checkpoint_sha": "1af421a5cfd06d534c155f870eca54b6dc6a779baf0800410c79512ce0345d72"
+}

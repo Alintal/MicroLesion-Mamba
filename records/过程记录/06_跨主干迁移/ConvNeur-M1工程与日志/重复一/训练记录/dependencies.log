@@ -1,0 +1,95 @@
+Collecting einops==0.8.1
+  Downloading einops-0.8.1-py3-none-any.whl (64 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 64.4/64.4 KB 426.7 kB/s eta 0:00:00
+Collecting einx==0.3.0
+  Downloading einx-0.3.0-py3-none-any.whl (102 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 103.0/103.0 KB 846.5 kB/s eta 0:00:00
+Collecting tensordict==0.10.0
+  Downloading tensordict-0.10.0-cp310-cp310-manylinux_2_28_x86_64.whl (446 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 446.1/446.1 KB 2.6 MB/s eta 0:00:00
+Collecting timm==1.0.22
+  Downloading timm-1.0.22-py3-none-any.whl (2.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.5/2.5 MB 9.3 MB/s eta 0:00:00
+Requirement already satisfied: numpy in archive/.venv/lib/python3.10/site-packages (from einx==0.3.0) (2.2.6)
+Requirement already satisfied: sympy in archive/.venv/lib/python3.10/site-packages (from einx==0.3.0) (1.13.1)
+Collecting frozendict
+  Downloading frozendict-2.5.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_重复一_x86_64.manylinux_2_28_x86_64.whl (123 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 123.4/123.4 KB 25.8 MB/s eta 0:00:00
+Requirement already satisfied: packaging in archive/.venv/lib/python3.10/site-packages (from tensordict==0.10.0) (26.3)
+Collecting orjson
+  Downloading orjson-3.13.0-cp310-cp310-manylinux_2_重复一_x86_64.manylinux2014_x86_64.whl (130 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 130.7/130.7 KB 26.0 MB/s eta 0:00:00
+Requirement already satisfied: torch in archive/.venv/lib/python3.10/site-packages (from tensordict==0.10.0) (2.6.0+cu118)
+Collecting importlib_metadata
+  Downloading importlib_metadata-9.0.1-py3-none-any.whl (27 kB)
+Requirement already satisfied: cloudpickle in archive/.venv/lib/python3.10/site-packages (from tensordict==0.10.0) (3.1.3)
+Collecting pyvers<0.2.0,>=0.1.0
+  Downloading pyvers-0.1.0-py3-none-any.whl (10 kB)
+Collecting safetensors
+  Downloading safetensors-0.8.0-cp310-abi3-manylinux_2_重复一_x86_64.manylinux2014_x86_64.whl (516 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 516.0/516.0 KB 39.2 MB/s eta 0:00:00
+Requirement already satisfied: torchvision in archive/.venv/lib/python3.10/site-packages (from timm==1.0.22) (0.21.0+cu118)
+Collecting huggingface_hub
+  Downloading huggingface_hub-2.5.0-py3-none-any.whl (863 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 863.6/863.6 KB 32.4 MB/s eta 0:00:00
+Collecting pyyaml
+  Downloading pyyaml-6.0.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_重复一_x86_64.manylinux_2_28_x86_64.whl (798 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 798.9/798.9 KB 41.5 MB/s eta 0:00:00
+Collecting packaging
+  Downloading packaging-25.0-py3-none-any.whl (66 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 66.5/66.5 KB 16.1 MB/s eta 0:00:00
+Collecting click<9.0.0,>=8.4.2
+  Downloading click-8.5.1-py3-none-any.whl (126 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 126.2/126.2 KB 27.4 MB/s eta 0:00:00
+Collecting tqdm>=4.42.1
+  Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 80.2/80.2 KB 17.8 MB/s eta 0:00:00
+Requirement already satisfied: tomli>=1.1.0 in archive/.venv/lib/python3.10/site-packages (from huggingface_hub->timm==1.0.22) (2.5.0)
+Requirement already satisfied: filelock>=3.10.0 in archive/.venv/lib/python3.10/site-packages (from huggingface_hub->timm==1.0.22) (4.1.0)
+Collecting httpx2<3,>=2.0.0
+  Downloading httpx2-2.14.0-py3-none-any.whl (96 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 96.9/96.9 KB 23.3 MB/s eta 0:00:00
+Requirement already satisfied: typing-extensions>=4.1.0 in archive/.venv/lib/python3.10/site-packages (from huggingface_hub->timm==1.0.22) (4.16.0)
+Requirement already satisfied: fsspec>=2023.5.0 in archive/.venv/lib/python3.10/site-packages (from huggingface_hub->timm==1.0.22) (2026.9.0)
+Collecting hf-xet<2.0.0,>=1.6.0
+  Downloading hf_xet-1.8.0-cp38-abi3-manylinux2014_x86_64.manylinux_2_重复一_x86_64.whl (4.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.3/4.3 MB 27.0 MB/s eta 0:00:00
+Collecting zipp>=3.20
+  Downloading zipp-4.1.2-py3-none-any.whl (10 kB)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in archive/.venv/lib/python3.10/site-packages (from sympy->einx==0.3.0) (1.3.0)
+Requirement already satisfied: nvidia-cuda-runtime-cu11==11.8.89 in archive/.venv/lib/python3.10/site-packages (from torch->tensordict==0.10.0) (11.8.89)
+Requirement already satisfied: nvidia-nccl-cu11==2.21.5 in archive/.venv/lib/python3.10/site-packages (from torch->tensordict==0.10.0) (2.21.5)
+Requirement already satisfied: nvidia-cusolver-cu11==host in archive/.venv/lib/python3.10/site-packages (from torch->tensordict==0.10.0) (11.4.1.48)
+Requirement already satisfied: jinja2 in archive/.venv/lib/python3.10/site-packages (from torch->tensordict==0.10.0) (3.1.6)
+Requirement already satisfied: nvidia-cuda-cupti-cu11==11.8.87 in archive/.venv/lib/python3.10/site-packages (from torch->tensordict==0.10.0) (11.8.87)
+Requirement already satisfied: nvidia-cublas-cu11==host in archive/.venv/lib/python3.10/site-packages (from torch->tensordict==0.10.0) (11.11.3.6)
+Requirement already satisfied: nvidia-cufft-cu11==host in archive/.venv/lib/python3.10/site-packages (from torch->tensordict==0.10.0) (10.9.0.58)
+Requirement already satisfied: triton==3.2.0 in archive/.venv/lib/python3.10/site-packages (from torch->tensordict==0.10.0) (3.2.0)
+Requirement already satisfied: nvidia-cusparse-cu11==host in archive/.venv/lib/python3.10/site-packages (from torch->tensordict==0.10.0) (11.7.5.86)
+Requirement already satisfied: nvidia-cudnn-cu11==host in archive/.venv/lib/python3.10/site-packages (from torch->tensordict==0.10.0) (9.1.0.70)
+Requirement already satisfied: nvidia-curand-cu11==host in archive/.venv/lib/python3.10/site-packages (from torch->tensordict==0.10.0) (10.3.0.86)
+Requirement already satisfied: nvidia-cuda-nvrtc-cu11==11.8.89 in archive/.venv/lib/python3.10/site-packages (from torch->tensordict==0.10.0) (11.8.89)
+Requirement already satisfied: nvidia-nvtx-cu11==11.8.86 in archive/.venv/lib/python3.10/site-packages (from torch->tensordict==0.10.0) (11.8.86)
+Requirement already satisfied: networkx in archive/.venv/lib/python3.10/site-packages (from torch->tensordict==0.10.0) (3.4.2)
+Requirement already satisfied: pillow!=8.3.*,>=5.3.0 in archive/.venv/lib/python3.10/site-packages (from torchvision->timm==1.0.22) (12.3.0)
+Collecting anyio>=4.10
+  Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.5/134.5 KB 25.2 MB/s eta 0:00:00
+Collecting httpcore2==2.14.0
+  Downloading httpcore2-2.14.0-py3-none-any.whl (84 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 84.3/84.3 KB 13.9 MB/s eta 0:00:00
+Collecting idna>=3.18
+  Downloading idna-3.20-py3-none-any.whl (69 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 69.6/69.6 KB 14.9 MB/s eta 0:00:00
+Collecting truststore>=0.10
+  Downloading truststore-0.10.5-py3-none-any.whl (19 kB)
+Collecting h11>=0.16
+  Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+Requirement already satisfied: MarkupSafe>=2.0 in archive/.venv/lib/python3.10/site-packages (from jinja2->torch->tensordict==0.10.0) (3.0.4)
+Requirement already satisfied: exceptiongroup>=1.0.2 in archive/.venv/lib/python3.10/site-packages (from anyio>=4.10->httpx2<3,>=2.0.0->huggingface_hub->timm==1.0.22) (1.3.1)
+Installing collected packages: zipp, truststore, tqdm, safetensors, pyyaml, packaging, orjson, idna, hf-xet, h11, frozendict, einops, click, pyvers, importlib_metadata, httpcore2, einx, anyio, tensordict, httpx2, huggingface_hub, timm
+  Attempting uninstall: packaging
+    Found existing installation: packaging 26.3
+    Not uninstalling packaging at archive/.venv/lib/python3.10/site-packages, outside environment archive/convneur-m1-重复一/env
+    Can't uninstall 'packaging'. No files were found to uninstall.
+Successfully installed anyio-4.16.0 click-8.5.1 einops-0.8.1 einx-0.3.0 frozendict-2.5.1 h11-0.16.0 hf-xet-1.8.0 httpcore2-2.14.0 httpx2-2.14.0 huggingface_hub-2.5.0 idna-3.20 importlib_metadata-9.0.1 orjson-3.13.0 packaging-25.0 pyvers-0.1.0 pyyaml-6.0.4 safetensors-0.8.0 tensordict-0.10.0 timm-1.0.22 tqdm-4.70.1 truststore-0.10.5 zipp-4.1.2

@@ -1,0 +1,35 @@
+{
+  "sha": "fe9b3fcd84355a12102f0a59ada75340f6a85d366bf9aea7487c982e0b410f1d",
+  "input": "43e3d88ca73257e699b3be928f0b9a6e9f99c1cd1d1343b88aaeb5a3b35a829e",
+  "source": "ce8e99c373bbab92442b0c7a9a26a5878c5167d32fc23af8ab3e6336dbe491ed",
+  "protocol": "976f707c83306d88496d24a5a231a710c47e3b08acfff0218f3af8de0cfeb193",
+  "重复实验": "重复三",
+  "n": 1303,
+  "Q": {
+    "O": "c3179d8ee897a2dc71cdf55025c2498b37d85a82f157377c2d41b465fae83374",
+    "R": "a21ec9186500838aa296140063b9765ebf0ed25d22887f5419cf2a4f2d1365cd",
+    "A3": "f114510450f984377ec6957a31589d1a54c99827d0acda2296fb5d11d2170e52"
+  },
+  "old": {
+    "A3": 0.0,
+    "R": 0.0,
+    "O_z14": 0.0,
+    "O2_PostL": 6.67572021484375e-06,
+    "R2_RL": 9.417533874511719e-06,
+    "pre": 8.225440979003906e-06,
+    "preS": 0.0,
+    "postS": 0.0
+  },
+  "empty": {
+    "O": 0,
+    "R": 0,
+    "A3": 0
+  },
+  "models": {
+    "A3": "db6076902984a013ab9a4de757b39a2fe83379b8fc380533f92520c1470e1525",
+    "R": "d27bd2839fcd5b8608e5daf4b428080bb5b5320dd79cd6eca59ccad039d2cb7d",
+    "B4": "0fab8da6db822d14d44316d0c6f12668e69e5c05e5aca6ae47090bc3453e11d2",
+    "dec_A3": "f237156ead49d8b21fd176052635ace045cd153a91da1ca1bc3a396620b17d90",
+    "dec_R": "7643f5fe465ef91322df383b260fd0b44fb47dec4ea1b52d3335790b2c8e1635"
+  }
+}

@@ -1,0 +1,8 @@
+Running timer as unit: ch4-evidence-finished-poweroff.timer
+Will run service as unit: ch4-evidence-finished-poweroff.service
+NEXT                        LEFT    LAST PASSED UNIT                                 ACTIVATES
+Fri 2026-11-20 22:41:40 CST 4s left n/a  n/a    ch4-evidence-finished-poweroff.timer ch4-evidence-finished-poweroff.service
+
+1 timers listed.
+Pass --all to see loaded but inactive timers, too.
+2026-11-20T22:41:35+08:00

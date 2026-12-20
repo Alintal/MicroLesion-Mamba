@@ -1,0 +1,10 @@
+{
+ "ring_fallback": 0,
+ "archived_logit_error": 9.5367431640625e-07,
+ "sha256": {
+  "external_plain_images.csv": "d8545d68759bbd6a1c07dea41c0d58bec16c85ccbbbf046c3fb8ea5ff27f7f2b",
+  "external_A3_images.csv": "528a9a55ed1f2e40e1b5c2a66ad9faa1f439d6ee078e07c436e60650072ac1e4",
+  "external_B4_images.csv": "b19c753df9492d96e2631bf37b01757808ae8a2dbbae03180a66a504a390753b",
+  "external_CNN_images.csv": "2b4859346561d553f56f72271baa8474af12c701cc2dd57f7c07046ccac8c315"
+ }
+}

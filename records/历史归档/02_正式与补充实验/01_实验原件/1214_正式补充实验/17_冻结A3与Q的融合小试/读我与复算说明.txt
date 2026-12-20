@@ -1,0 +1,35 @@
+先看 17_冻结A3与Q的融合小试.html，主要结果在 汇总表/01_各队列五项指标.csv。
+三次配对重复按原文件记录 17、7、27 排列。数字用作可复现重复实验，不代表样本量和效果等级。
+归档具有逐图数据，供本人核查，外发前请遵守数据集授权和去标识化要求。
+
+代码入口
+1. fusion17.py 中的 fit_read、fit_gate、predict_all 实现门和融合。第二阶段新增读出为标准化后 L2 正则逻辑回归，C=0.3，训练图像按患者总权重 1。五折均按患者划分。
+2. region17.py 从原 B4 定位器重放 Q，读取双分支之前及之后的第二阶段特征。matched17.py 只用于同接口扩展对照。原定位图及周围向量存放于 cache，q64 是有效视野内的原预测概率图，非人工占比。区域均值复用旧缓存。各 JSON 记录重放的数值偏差及校验值。三个阶段的真实掩膜只用于离线评价。
+3. calibrate17.py 中 readouts 为第二阶段的凸组合融合，reference17.py 中 design 和 scores 为第三阶段同维度参照对照。训练和评价文件分开，protocol、protocolB、protocolC 分别记录对照方案。B/C 为已知第一阶段结果的追加探索。
+4. results/每个重复号/lock.json 为第一阶段的真实模型参数、门参数及阈值。cv.json、train_oof.csv 是新头的折外模型及预测。每个重复号下 O、R、A3 目录的 calibration.json 为第二阶段校准，val_oof.csv 为折外验证预测，reference.json 为第三阶段头和阈值。各阶段的 test、external 逐图结果见 predictions、calibrated、reference 后缀。使用 p_ 开头的列为概率。第一阶段两份原分数可经 z=log(p/(1-p)) 复原，z14 列为未乘 0.5 的局部分数。
+5. 汇总表目录中 metrics、means、paired、leave_one_positive_patient、gates 依次为逐次指标、均值、配对差和区间、每次去除一名恶性患者、门统计。无后缀为 A；B、C 后缀为两项追加探索。patient_val 为验证患者阈值；half 是按 0.5 判定的辅助对照，与融合系数无关。单独三次阈值，外部沿用。复算独立检查见 verify17.py 和 verify.log。
+
+模型索引（各阶段同名缩写可能表示不同读出，以阶段及完整名称联合识别）
+A  本地全精度训练与门
+R、A3、B4：原三条路线，B4=A3+0.5×十四项。R_roi 单独用独立 R 定位图的第二阶段 L 评分；R_plus 是 R+0.5×该项。
+A3_roi、B4_roi 分别在 A3、B4 上加 0.5×仅用病灶 L 的读出。Ring_half 是 B4+0.5×[L,L−S] 的读出；Ring_constant 改为学习常数。
+F 是训练集逐图门，F_no14 只在评分时移除原十四项，F_pre 用相同 A3 双分支前的特征，F_mix 改用凸组合。
+B  使用验证集校准
+O_ 是原 A3 与原定位器。R_ 和 A3_ 采用各自同接口定位器。base 为主干原分，orig 为叠加其对应的十四项，roi 为仅用 [L,L−S]，half 是整图与该区域均分再加 0.5×十四项，const 和 image 将均分换为可学习常数或逐图权重，no14 固定逐图权重移除十四项。
+C  同维度对照，各模型始终采用整图 + 0.5×十四项 + 0.5×区域读出。
+O、R、A3 与 B 一致。inside 只读 L，globalref 使用 [L,L−G]，ring 使用 [L,L−S]。C 的 O_ring 与 A 的 Ring_half 逐图核对一致。R 和 A3 匹配定位器不借用其他主干的概率图。
+正式实验独立保存在同级目录 2254_正式补充实验最终汇总 下，正式 C1（局部一维卷积替换）数据源 studies/report/all_metrics.csv。
+
+复算方式
+已用 Windows、Python 3.12、NumPy 2.2.6、SciPy 1.18.1、scikit-learn 1.7.2。建议复制本目录到同级另一目录中执行，避免覆盖本次结果。
+保留同级 P0-P5_冻结主干与病灶感知汇聚、15_病灶特征保真与卷积特征保留实验。也可用 T15ARC、T16PREV 环境变量指定这两个目录。
+仅核验即可运行 python verify17.py。基于本次缓存重新训练按以下顺序逐个执行，只需 CPU。
+python fusion17.py
+python evaluate17.py
+python calibrate17.py
+python evaluateB17.py
+python reference17.py
+python verify17.py
+报告按此次结果撰写，若改变数据或参数，必须重新分析，不能机械沿用结论。
+如重新提取缓存需保留两份既有归档，并将 F17IMAGES 指向本地 work/validation1214/aux16/cache（含四个经指纹校验的 image.npy 及元数据）；提取程序通过缓存指纹跳过已有输出。重提取请在独立副本中使用空 cache，分别运行 region17.py、matched17.py。CUDA 版本为本项目 cuda_runtime16/lib 下的 torch 2.6.0+cu124，scan16.py 为已核对的选择性扫描加速代码，亦可在 CPU 上运行。原始超声图像未重复拷贝。
+

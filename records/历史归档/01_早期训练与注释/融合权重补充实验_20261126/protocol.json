@@ -1,0 +1,38 @@
+{
+  "coefficients": [
+    0.0,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0,
+    1.5,
+    2.0,
+    3.0
+  ],
+  "重复实验": [
+    7,
+    17,
+    27
+  ],
+  "primary_dataset": "BUS-BRA",
+  "unit": "patient",
+  "fusion": "sigmoid(z_A + lambda*z_L), then mean probabilities within patient",
+  "selection": "Max validation patient AUROC; ties min cross-entropy, nearest 0.5, smallest lambda",
+  "operating_threshold": "Validation Youden J, ties smallest threshold, malignant if p>=threshold",
+  "primary_endpoint": "AUROC",
+  "secondary_endpoints": [
+    "AP",
+    "sensitivity",
+    "specificity",
+    "F1",
+    "accuracy",
+    "PPV",
+    "balanced_accuracy"
+  ],
+  "comparison": "Apply identical grid and rules to frozen 14-feature and matched-mask CNN heads",
+  "checkpoints": "Existing checkpoints selected under original lambda=0.5 training protocol; no retraining",
+  "interpretation": "Exploratory supplemental sensitivity analysis on existing validation/test split",
+  "created_utc": "2026-11-26T11:50:05Z",
+  "script_sha256": "82c2fc3b76ffc7bdbcb500c1abb84c5308075909fed730590104ae3de7c8ebac"
+}

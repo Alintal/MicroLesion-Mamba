@@ -1,0 +1,14 @@
+archive/.venv/bin/python train.py --config runs/generated_configs/carrier_重复一.json
+2026-11-19T22:44:10+08:00 Training carrier using runs/generated_configs/carrier_重复一.json
+Written verified patient-level rows: ['ResNet-18 载体']
+2026-11-19T23:05:31+08:00 Verified and exported carrier
+2026-11-19T23:05:31+08:00 Training A0_spatial using runs/generated_configs/A0_spatial_重复一.json
+Written verified patient-level rows: ['ResNet-18 载体', '单空间 Mamba（A0）']
+2026-11-20T01:14:36+08:00 Verified and exported A0_spatial
+2026-11-20T01:14:36+08:00 Training B4_full using runs/generated_configs/B4_full_重复一.json
+Written verified patient-level rows: ['ResNet-18 载体', '单空间 Mamba（A0）', '完整模型（B4）', 'B4 − A0']
+2026-11-20T04:13:00+08:00 Verified and exported B4_full
+2026-11-20T04:13:00+08:00 Training A3_parallel_gated using runs/generated_configs/A3_parallel_gated_重复一.json
+Written verified patient-level rows: ['ResNet-18 载体', '单空间 Mamba（A0）', '空间通道协同（A3）', '完整模型（B4）', 'B4 − A0', 'B4 − A3']
+2026-11-20T07:03:31+08:00 Verified and exported A3_parallel_gated
+2026-11-20T07:03:31+08:00 Finished four 重复一 models

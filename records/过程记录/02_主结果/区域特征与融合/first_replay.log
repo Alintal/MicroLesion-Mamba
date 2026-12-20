@@ -1,0 +1,27 @@
+inference cuda 2.6.0+cu124 Tue Dec 15 09:43:49 2026
+inputs [('train', 1303), ('val', 191), ('test', 381), ('external', 645), ('Br', 252), ('new', 459)] Tue Dec 15 09:44:15 2026
+重复一 train 1303 1.33514404296875e-05 Tue Dec 15 09:44:40 2026
+重复一 val 191 8.58306884765625e-06 Tue Dec 15 09:44:44 2026
+重复一 test 381 1.0251998901367188e-05 Tue Dec 15 09:44:51 2026
+重复一 external 645 1.1920928955078125e-05 Tue Dec 15 09:45:03 2026
+重复一 Br 252 0.0 Tue Dec 15 09:45:07 2026
+重复一 new 459 0.0 Tue Dec 15 09:45:16 2026
+重复二 train 1303 1.239776611328125e-05 Tue Dec 15 09:45:34 2026
+重复二 val 191 1.4606863260269165e-05 Tue Dec 15 09:45:37 2026
+重复二 test 381 0.00029511385138258905 Tue Dec 15 09:45:43 2026
+重复二 external 645 1.4781951904296875e-05 Tue Dec 15 09:45:52 2026
+重复二 Br 252 0.0 Tue Dec 15 09:45:55 2026
+重复二 new 459 0.0 Tue Dec 15 09:46:01 2026
+重复三 train 1303 1.1444091796875e-05 Tue Dec 15 09:46:19 2026
+重复三 val 191 1.2159347534179688e-05 Tue Dec 15 09:46:22 2026
+重复三 test 381 1.1444091796875e-05 Tue Dec 15 09:46:28 2026
+Traceback (most recent call last):
+  File "archive/validation1214\sameregion25\extract25.py", line 119, in <module>
+    err=validate(data,s,k,ids)
+        ^^^^^^^^^^^^^^^^^^^^^^
+  File "archive/validation1214\sameregion25\extract25.py", line 83, in validate
+    check(n,d[n],f[key])
+  File "archive/validation1214\sameregion25\extract25.py", line 78, in check
+    assert e<.001,(k,s,key,e)
+           ^^^^^^
+AssertionError: ('external', '重复三', 'O_z14', 0.01854848861694336)

@@ -1,0 +1,22 @@
+{
+  "format_version": 1,
+  "checkpoint": "classifier.pth",
+  "checkpoint_sha256": "8d911ee509d26709b1e0b4d948e66b428a3aa3da9ed401f3b2a9ef7adce3c762",
+  "threshold": 0.13849151134490967,
+  "preprocessing": {
+    "size": 256,
+    "mean": 0.3293594096021418,
+    "std": 0.19728347542724606,
+    "horizontal_flip": 0.5,
+    "brightness": 0.1,
+    "contrast": 0.1
+  },
+  "label_map": {
+    "benign": 0,
+    "malignant": 1
+  },
+  "重复实验": "重复一",
+  "amp": false,
+  "aggregation": "patient_arithmetic_mean_probability",
+  "threshold_rule": "validation_patient_Youden_smallest_tie_p_ge_t"
+}

@@ -1,0 +1,28 @@
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following packages were automatically installed and are no longer required:
+  eatmydata libeatmydata1 libflashrom1 libftdi1-2 python-babel-localedata
+  python3-babel python3-certifi python3-jinja2 python3-json-pointer
+  python3-jsonpatch python3-jsonschema python3-markupsafe python3-pyrsistent
+  python3-requests python3-tz python3-urllib3
+Use 'apt autoremove' to remove them.
+Suggested packages:
+  fonts-noto-cjk-extra
+The following NEW packages will be installed:
+  fonts-noto-cjk
+0 upgraded, 1 newly installed, 0 to remove and 349 not upgraded.
+Need to get 61.2 MB of archives.
+After this operation, 93.2 MB of additional disk space will be used.
+Get:1 http://repo.huaweicloud.com/ubuntu jammy/main amd64 fonts-noto-cjk all 1:20220127+repack1-1 [61.2 MB]
+Fetched 61.2 MB in 18s (3,336 kB/s)
+Selecting previously unselected package fonts-noto-cjk.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 81076 files and directories currently installed.)
+Preparing to unpack .../fonts-noto-cjk_1%3a20220127+repack1-1_all.deb ...
+Unpacking fonts-noto-cjk (1:20220127+repack1-1) ...
+Setting up fonts-noto-cjk (1:20220127+repack1-1) ...
+NEEDRESTART-VER: 3.5
+NEEDRESTART-KCUR: 5.15.0-76-generic
+NEEDRESTART-KEXP: 5.15.0-76-generic
+NEEDRESTART-KSTA: 1
+NEEDRESTART-SVC: unattended-upgrades.service

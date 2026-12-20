@@ -1,0 +1,67 @@
+{
+  "mode": "paired-write",
+  "checkpoint_sha256": "21bb6b12708526249a82441c60775b66e3c74a8d208c201f97efbf9167988467",
+  "source_local_mode": "none",
+  "重复实验": "重复一",
+  "device": "cpu",
+  "torch": "2.6.0+cpu",
+  "data": {
+    "train": {
+      "images": 1303,
+      "patients": 744,
+      "manifest_sha256": "45832ff22bd91a8a8a14a03a282ad1fd8432673a9b1e1c266542052636a3e4dc",
+      "image_content_sha256": "8d560bfc7929c1e96fef7b5bf00f03baf19bda43f4011405ea5f7f4b40f74fab",
+      "mask_content_sha256": "844bd5fb8a939deccf376ac71b4692ea66fcab180e798eee5b456d7dbf953cba"
+    },
+    "val": {
+      "images": 191,
+      "patients": 107,
+      "manifest_sha256": "9cb171b1dcb68089cc601bfff2d9ea1e5f176fb4a17bc2c04c8f3dd4fef4eb62",
+      "image_content_sha256": "f4ead46c8637e3c1451f7bd1357393f9cf69d8cd48da3d33b8503c9d0f42ddb5"
+    }
+  },
+  "scores": {
+    "shared_start": {
+      "n": 107,
+      "positives": 34,
+      "auroc": 0.8517324738114423,
+      "ap": 0.7615374613343268,
+      "cross_entropy": 0.5353434257768223
+    },
+    "continued_control": {
+      "n": 107,
+      "positives": 34,
+      "auroc": 0.8509266720386786,
+      "ap": 0.7605070950799306,
+      "cross_entropy": 0.48970547853880964
+    },
+    "scaled_local": {
+      "n": 107,
+      "positives": 34,
+      "auroc": 0.8509266720386786,
+      "ap": 0.7605070950799306,
+      "cross_entropy": 0.48967474801378547
+    }
+  },
+  "initial_max_logit_difference": 0.0,
+  "training_patients": 64,
+  "updates_per_arm": 32,
+  "control_router": "lesion_shuffle",
+  "position_loss_weight": 0.25,
+  "position_learning_rate": 0.01,
+  "paired_auroc": {
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "repeats": 2000,
+    "重复实验": 2027
+  },
+  "router_statistic": "lesion_write",
+  "final_gamma": {
+    "2": -0.05393476039171219,
+    "3": -0.08596086502075195
+  },
+  "elapsed_seconds": 144.95
+}

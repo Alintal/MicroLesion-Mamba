@@ -1,0 +1,47 @@
+CPU vs GPU: #over 0.001 1 613 is low? False
+sensitivity [{'model': 'B4', 'group': 'all', 'AUROC': 0.0, 'AP': 0.0}, {'model': 'B4', 'group': 'low', 'AUROC': 0.0, 'AP': 0.0}, {'model': 'Oring', 'group': 'all', 'AUROC': 0.0, 'AP': 0.0}, {'model': 'Oring', 'group': 'low', 'AUROC': 0.0, 'AP': 0.0}, {'model': '06', 'group': 'all', 'AUROC': 0.0, 'AP': 0.0}, {'model': '06', 'group': 'low', 'AUROC': 0.0, 'AP': 0.0}, {'model': '07', 'group': 'all', 'AUROC': 0.0, 'AP': 0.0}, {'model': '07', 'group': 'low', 'AUROC': 0.0, 'AP': 0.0}, {'model': '10', 'group': 'all', 'AUROC': 0.0, 'AP': 0.0}, {'model': '10', 'group': 'low', 'AUROC': 0.0, 'AP': 0.0}]
+encoder 84 max err [0. 0. 0. 0. 0. 0.] missing 0
+heads 192 max err [0. 0. 0. 0. 0. 0.] missing 0
+sensitivity 300 max err [0. 0. 0. 0. 0. 0.] missing 0
+04 120 max err [0. 0. 0. 0. 0. 0.] missing 0
+05 144 max err [0. 0. 0. 0. 0. 0.] missing 0
+09 168 max err [0. 0. 0. 0. 0. 0.] missing 0
+mismatches []
+01 A3 CBAM all [0.0586 0.1131] [3 3]
+01 A3 CBAM low [-0.0668  0.0765] [1 3]
+02 A3 CA all [0.0601 0.0603] [3 3]
+02 A3 CA low [-0.0313  0.065 ] [1 3]
+03 A3 A1 all [0.0733 0.0769] [3 3]
+03 A3 A1 low [0.0746 0.0897] [3 3]
+08 A3 AFF all [0.0423 0.0704] [3 3]
+08 A3 AFF low [ 0.0319 -0.0254] [2 1]
+04 add_H14 add_Nine all [0.0029 0.0031] [2 2]
+04 add_H14 add_Nine low [-0.0176 -0.0081] [1 1]
+05 add_H14 add_In10 all [0.008  0.0151] [3 3]
+05 add_H14 add_In10 low [0.002  0.0354] [2 3]
+05 add_H14 add_InPeri19 all [0.0013 0.0092] [2 3]
+05 add_H14 add_InPeri19 low [-0.0189  0.0233] [0 3]
+09 add_H14 add_Contour all [-0.0039  0.0113] [1 3]
+09 add_H14 add_Contour low [-0.029   0.0584] [0 3]
+09 add_H14 add_Box all [0.0078 0.0497] [3 3]
+09 add_H14 add_Box low [-0.0033  0.0755] [1 3]
+06 Oring B4_06 all [ 0.0074 -0.0002] [3 1]
+06 Oring B4_06 low [0.0342 0.0351] [3 3]
+07 Oring B4_07 all [0.0184 0.0093] [3 2]
+07 Oring B4_07 low [0.0469 0.0671] [3 3]
+10 Oring B4_10 all [0.0186 0.0117] [3 3]
+10 Oring B4_10 low [0.0469 0.1165] [3 3]
+06 std_ring std_06 all [ 0.0008 -0.0016] [2 1]
+06 std_ring std_06 low [0.0049 0.0151] [2 2]
+06 single_ring single_06 all [-0.0069 -0.0445] [2 0]
+06 single_ring single_06 low [0.0499 0.014 ] [2 2]
+07 std_ring std_07 all [0.0079 0.0053] [3 2]
+07 std_ring std_07 low [0.0108 0.0322] [2 2]
+07 single_ring single_07 all [ 0.0441 -0.0033] [3 1]
+07 single_ring single_07 low [0.0958 0.0185] [3 2]
+10 std_ring std_10 all [0.008  0.0066] [3 3]
+10 std_ring std_10 low [0.014  0.0645] [3 3]
+10 single_ring single_10 all [0.0526 0.0188] [3 2]
+10 single_ring single_10 low [0.1408 0.1159] [3 3]
+paired 76 max 0.0 resamples 2000 LOO 7
+04 across sources 540 6.661338147750939e-16

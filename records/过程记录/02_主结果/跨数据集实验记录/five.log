@@ -1,0 +1,25 @@
+BRA 381 {np.str_('low'), np.str_('high'), np.str_('mid')}
+BUSI 645 {np.str_('low'), np.str_('high'), np.str_('mid')}
+Br 252 {np.str_('low'), np.str_('high'), np.str_('mid')}
+UCLM 263 {np.str_('missing'), np.str_('low'), np.str_('high'), np.str_('mid')}
+OASBUD 196 {np.str_('low'), np.str_('high'), np.str_('mid')}
+all BRA R 0.7803 A3 0.7922 B4 0.8112 O_ring 0.8396 R_ring 0.8560 A3_ring 0.8473
+all BUSI R 0.7149 A3 0.7356 B4 0.7667 O_ring 0.8092 R_ring 0.8038 A3_ring 0.8074
+all Br R 0.7368 A3 0.7375 B4 0.7561 O_ring 0.7852 R_ring 0.7950 A3_ring 0.7840
+all UCLM R 0.6924 A3 0.6426 B4 0.6487 O_ring 0.6886 R_ring 0.7246 A3_ring 0.6962
+all OASBUD R 0.7046 A3 0.6835 B4 0.7133 O_ring 0.7408 R_ring 0.7625 A3_ring 0.7378
+all O_ring B4 [(3, 3), (3, 3), (3, 3), (3, 3), (3, 3)]
+all O_ring R [(3, 3), (3, 3), (3, 3), (2, 2), (3, 3)]
+all O_ring R_ring [(0, 0), (1, 2), (1, 3), (1, 1), (0, 0)]
+all A3_ring R_ring [(1, 1), (1, 1), (1, 2), (1, 1), (0, 0)]
+all O_ring O_inside [(1, 1), (3, 2), (2, 2), (2, 2), (1, 1)]
+low BRA R 0.7752 A3 0.6787 B4 0.6588 O_ring 0.7198 R_ring 0.8126 A3_ring 0.7032
+low BUSI R 0.5518 A3 0.5977 B4 0.6225 O_ring 0.6782 R_ring 0.6360 A3_ring 0.6920
+low Br R 0.7357 A3 0.7648 B4 0.7838 O_ring 0.8043 R_ring 0.8182 A3_ring 0.7968
+low UCLM R 0.4676 A3 0.4897 B4 0.4631 O_ring 0.4635 R_ring 0.4456 A3_ring 0.4678
+low OASBUD R 0.6561 A3 0.6558 B4 0.6896 O_ring 0.7318 R_ring 0.7560 A3_ring 0.7219
+low O_ring B4 [(3, 3), (3, 2), (3, 3), (2, 2), (3, 3)]
+low O_ring R [(1, 2), (3, 3), (3, 2), (1, 1), (3, 3)]
+low O_ring R_ring [(1, 2), (3, 2), (1, 1), (2, 2), (1, 2)]
+low A3_ring R_ring [(0, 1), (3, 3), (1, 1), (2, 2), (1, 1)]
+low O_ring O_inside [(3, 3), (3, 1), (2, 1), (2, 2), (1, 2)]

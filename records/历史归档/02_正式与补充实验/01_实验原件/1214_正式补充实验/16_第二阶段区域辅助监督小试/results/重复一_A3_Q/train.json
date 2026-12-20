@@ -1,0 +1,20 @@
+{
+  "重复实验": "重复一",
+  "variant": "A3",
+  "arm": "Q",
+  "base": "21bb6b12708526249a82441c60775b66e3c74a8d208c201f97efbf9167988467",
+  "partial": "6f3d19e3637b142d104d4de76cde2807cd4ef37336c6e4b97ed8b6725aad75e0",
+  "head": "38ef0a5d2d7376822744f859ec704aa2bd8a4e44fdebf529b87bb371649fa67c",
+  "map": "c90da577c414ad00e3be67c5a617748e0068edd541681a1d920498ba1ed7121b",
+  "delta_norm": {
+    "backbone.layer2.1.conv2.weight": 0.03607247769832611
+  },
+  "n_param": 147456,
+  "n": 744,
+  "batches": 62,
+  "micro": 12,
+  "seconds": 4.202481700005592,
+  "source": "6ffd3d5be56071ab54f472d24617a44368266652755c467a7fd92fe2e7fe0dee",
+  "scan": "f2a92a17e2699e5cab5a26d457551ed0e156b2296ccef028e4b29842de579679",
+  "time": 1797255405.8680494
+}

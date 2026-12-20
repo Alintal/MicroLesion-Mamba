@@ -1,0 +1,65 @@
+Collecting torch==2.6.0
+  Downloading torch-2.6.0-cp312-cp312-win_amd64.whl.metadata (28 kB)
+Collecting torchvision==0.21.0
+  Downloading torchvision-0.21.0-cp312-cp312-win_amd64.whl.metadata (6.3 kB)
+Collecting scikit-learn<1.8,>=1.4
+  Downloading scikit_learn-1.7.2-cp312-cp312-win_amd64.whl.metadata (11 kB)
+Collecting numpy<2.3
+  Downloading numpy-2.2.6-cp312-cp312-win_amd64.whl.metadata (60 kB)
+Collecting pillow
+  Using cached pillow-13.0.0-cp312-cp312-win_amd64.whl.metadata (9.3 kB)
+Collecting filelock (from torch==2.6.0)
+  Downloading filelock-4.2.12-py3-none-any.whl.metadata (2.3 kB)
+Collecting typing-extensions>=4.10.0 (from torch==2.6.0)
+  Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting networkx (from torch==2.6.0)
+  Using cached networkx-3.7-py3-none-any.whl.metadata (6.7 kB)
+Collecting jinja2 (from torch==2.6.0)
+  Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting fsspec (from torch==2.6.0)
+  Using cached fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+Collecting setuptools (from torch==2.6.0)
+  Downloading setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)
+Collecting sympy==1.13.1 (from torch==2.6.0)
+  Using cached sympy-1.13.1-py3-none-any.whl.metadata (12 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy==1.13.1->torch==2.6.0)
+  Using cached mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Collecting scipy>=1.8.0 (from scikit-learn<1.8,>=1.4)
+  Downloading scipy-1.18.1-cp312-cp312-win_amd64.whl.metadata (61 kB)
+Collecting joblib>=1.2.0 (from scikit-learn<1.8,>=1.4)
+  Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting threadpoolctl>=3.1.0 (from scikit-learn<1.8,>=1.4)
+  Downloading threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+Collecting cloudpickle>=3.0 (from joblib>=1.2.0->scikit-learn<1.8,>=1.4)
+  Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+Collecting MarkupSafe>=2.0 (from jinja2->torch==2.6.0)
+  Downloading markupsafe-3.0.4-cp312-cp312-win_amd64.whl.metadata (2.8 kB)
+Downloading torch-2.6.0-cp312-cp312-win_amd64.whl (204.1 MB)
+   ---------------------------------------- 204.1/204.1 MB 2.6 MB/s eta 0:00:00
+Downloading torchvision-0.21.0-cp312-cp312-win_amd64.whl (1.6 MB)
+   ---------------------------------------- 1.6/1.6 MB 2.4 MB/s eta 0:00:00
+Downloading sympy-1.13.1-py3-none-any.whl (6.2 MB)
+   ---------------------------------------- 6.2/6.2 MB 2.4 MB/s eta 0:00:00
+Downloading scikit_learn-1.7.2-cp312-cp312-win_amd64.whl (8.7 MB)
+   ---------------------------------------- 8.7/8.7 MB 3.7 MB/s eta 0:00:00
+Downloading numpy-2.2.6-cp312-cp312-win_amd64.whl (12.6 MB)
+   ---------------------------------------- 12.6/12.6 MB 3.1 MB/s eta 0:00:00
+Using cached pillow-13.0.0-cp312-cp312-win_amd64.whl (7.3 MB)
+Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+Downloading scipy-1.18.1-cp312-cp312-win_amd64.whl (36.7 MB)
+   ---------------------------------------- 36.7/36.7 MB 3.3 MB/s eta 0:00:00
+Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading filelock-4.2.12-py3-none-any.whl (222 kB)
+Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading networkx-3.7-py3-none-any.whl (2.1 MB)
+   ---------------------------------------- 2.1/2.1 MB 3.5 MB/s eta 0:00:00
+Downloading setuptools-84.2.1-py3-none-any.whl (876 kB)
+   ---------------------------------------- 876.3/876.3 kB 2.5 MB/s eta 0:00:00
+Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Downloading markupsafe-3.0.4-cp312-cp312-win_amd64.whl (14 kB)
+Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+   ---------------------------------------- 536.2/536.2 kB 2.2 MB/s eta 0:00:00
+Installing collected packages: mpmath, typing-extensions, threadpoolctl, sympy, setuptools, pillow, numpy, networkx, MarkupSafe, fsspec, filelock, cloudpickle, scipy, joblib, jinja2, torch, scikit-learn, torchvision
+Successfully installed MarkupSafe-3.0.4 cloudpickle-3.1.3 filelock-4.2.12 fsspec-2026.9.0 jinja2-3.1.6 joblib-1.6.0 mpmath-1.3.0 networkx-3.7 numpy-2.2.6 pillow-13.0.0 scikit-learn-1.7.2 scipy-1.18.1 setuptools-84.2.1 sympy-1.13.1 threadpoolctl-3.8.0 torch-2.6.0 torchvision-0.21.0 typing-extensions-4.16.0

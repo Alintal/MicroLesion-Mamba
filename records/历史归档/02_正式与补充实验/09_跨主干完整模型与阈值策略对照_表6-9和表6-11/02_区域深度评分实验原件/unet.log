@@ -1,0 +1,37 @@
+2.6.0+cu124 NVIDIA GeForce GTX 1660 Ti U-Net
+U-Net 17 train 0 1303 2.6
+U-Net 17 train 480 1303 6.4
+U-Net 17 train 960 1303 10.1
+comparison {'gated_global': 0.0, 'lesion': 0.0}
+U-Net 17 val 0 191 13.3
+comparison {'gated_global': 0.0, 'lesion': 0.0}
+U-Net 17 test 0 381 15.0
+comparison {'gated_global': 0.0, 'lesion': 0.0}
+U-Net 17 external 0 645 18.3
+U-Net 17 external 480 645 21.6
+comparison {'gated_global': 0.0, 'lesion': 0.0}
+DONE U-Net 17
+U-Net 7 train 0 1303 1.2
+U-Net 7 train 480 1303 4.5
+U-Net 7 train 960 1303 8.0
+comparison {'gated_global': 0.0, 'lesion': 0.0}
+U-Net 7 val 0 191 11.2
+comparison {'gated_global': 0.0, 'lesion': 0.0}
+U-Net 7 test 0 381 13.0
+comparison {'gated_global': 0.0, 'lesion': 0.0}
+U-Net 7 external 0 645 16.2
+U-Net 7 external 480 645 19.5
+comparison {'gated_global': 0.0, 'lesion': 0.0}
+DONE U-Net 7
+U-Net 27 train 0 1303 1.1
+U-Net 27 train 480 1303 4.4
+U-Net 27 train 960 1303 7.7
+comparison {'gated_global': 0.0, 'lesion': 0.0}
+U-Net 27 val 0 191 10.8
+comparison {'gated_global': 0.0, 'lesion': 0.0}
+U-Net 27 test 0 381 12.6
+comparison {'gated_global': 0.0, 'lesion': 0.0}
+U-Net 27 external 0 645 16.9
+U-Net 27 external 480 645 20.2
+comparison {'gated_global': 0.0, 'lesion': 0.0}
+DONE U-Net 27

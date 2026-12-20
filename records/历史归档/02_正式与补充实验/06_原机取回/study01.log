@@ -1,0 +1,21 @@
+ORIGINAL 17 Mon Dec 14 13:30:08 2026
+CHECK_14 17 val 9.5367431640625e-07
+CHECK_ARCHIVE 17 val 3.129243850708008e-07
+SPLIT_OK 17 val 191
+CHECK_14 17 test 9.5367431640625e-07
+CHECK_ARCHIVE 17 test 4.76837158203125e-07
+SPLIT_OK 17 test 381
+CHECK_14 17 external 1.9073486328125e-06
+SPLIT_OK 17 external 645
+ORIGINAL 7 Mon Dec 14 13:30:57 2026
+CHECK_14 7 val 9.5367431640625e-07
+CHECK_ARCHIVE 7 val 4.172325134277344e-07
+SPLIT_OK 7 val 191
+CHECK_14 7 test 2.6226043701171875e-06
+CHECK_ARCHIVE 7 test 0.0013468414545059204
+Traceback (most recent call last):
+  File "archive/validation1214/regional/run_study.py", line 85, in <module>
+    (original_study if op=='original' else matched)(重复实验,ROOT/'studies'/tag)
+  File "archive/validation1214/regional/run_study.py", line 40, in original_study
+    assert replay<2e-5
+AssertionError

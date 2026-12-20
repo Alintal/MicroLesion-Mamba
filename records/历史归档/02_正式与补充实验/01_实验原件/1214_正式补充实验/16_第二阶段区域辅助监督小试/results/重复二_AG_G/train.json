@@ -1,0 +1,24 @@
+{
+  "重复实验": "重复二",
+  "variant": "AG",
+  "arm": "G",
+  "base": "97e82d3405de0d777f6c879ee94a2567740f5cb68c6e898bd371a09e08ab13c7",
+  "partial": "64091e8b1ad568a9befe7e63bf1d529862721e96fdcafe3014806b1991f6733c",
+  "head": "bbc2e4fe3ea0a0d716fdce4e5acfd4786791cde20cf6a3d49b061b3737097480",
+  "map": "ed6a8b199c333a2dc968ca2e9ab52f99889b0cafdc19529d8726100e52adb1ef",
+  "delta_norm": {
+    "backbone.layer2.1.conv2.weight": 0.051497217267751694,
+    "modules_by_stage.2.branch_gate.0.weight": 0.011699538677930832,
+    "modules_by_stage.2.branch_gate.0.bias": 0.0009313658229075372,
+    "modules_by_stage.2.branch_gate.2.weight": 0.0007336544222198427,
+    "modules_by_stage.2.branch_gate.2.bias": 0.00018653273582458496
+  },
+  "n_param": 155713,
+  "n": 744,
+  "batches": 62,
+  "micro": 12,
+  "seconds": 4.377092199996696,
+  "source": "6ffd3d5be56071ab54f472d24617a44368266652755c467a7fd92fe2e7fe0dee",
+  "scan": "f2a92a17e2699e5cab5a26d457551ed0e156b2296ccef028e4b29842de579679",
+  "time": 1797255457.8092341
+}

@@ -1,0 +1,7 @@
+3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]
+torch=2.6.0
+torchvision=0.21.0
+Pillow=13.0.0
+numpy=2.2.6
+scikit-learn=1.7.2
+scipy=1.18.1

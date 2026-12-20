@@ -1,0 +1,14 @@
+restored 17 {'重复实验': 17, 'epochs': 24, 'patients': 744, 'batch_size': 16, 'scope': 'stage3.local_evidence', 'initial_lr': 0.001, 'readout_C': 0.3, 'local_logit_weight': 0.5}
+17 test 80 20.5
+complete 17 test 104 26.8
+restored 17 {'重复实验': 17, 'epochs': 24, 'patients': 744, 'batch_size': 16, 'scope': 'stage3.local_evidence', 'initial_lr': 0.001, 'readout_C': 0.3, 'local_logit_weight': 0.5}
+17 external 80 21.7
+17 external 160 40.9
+complete 17 external 220 55.2
+restored 7 {'重复实验': 7, 'epochs': 24, 'patients': 744, 'batch_size': 16, 'scope': 'stage3.local_evidence', 'initial_lr': 0.001, 'readout_C': 0.3, 'local_logit_weight': 0.5}
+7 test 80 20.0
+complete 7 test 104 26.0
+restored 7 {'重复实验': 7, 'epochs': 24, 'patients': 744, 'batch_size': 16, 'scope': 'stage3.local_evidence', 'initial_lr': 0.001, 'readout_C': 0.3, 'local_logit_weight': 0.5}
+7 external 80 20.5
+7 external 160 40.4
+complete 7 external 220 55.9

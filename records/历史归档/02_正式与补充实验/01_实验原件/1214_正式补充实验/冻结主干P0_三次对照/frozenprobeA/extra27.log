@@ -1,0 +1,19 @@
+restored 27 Mon Dec 14 18:58:53 2026
+27 train 20 5.49
+27 train 200 47.12
+27 train 400 90.04
+27 train 600 146.98
+27 train 800 206.12
+27 train 1000 266.11
+27 train 1200 323.47
+DONE 27 train 1303 350.27 Mon Dec 14 19:04:44 2026
+27 val 20 5.91
+DONE 27 val 191 55.59 Mon Dec 14 19:05:39 2026
+27 test 20 5.2
+27 test 200 59.85
+DONE 27 test 381 113.72 Mon Dec 14 19:07:33 2026
+27 external 20 6.85
+27 external 200 59.6
+27 external 400 123.19
+27 external 600 184.48
+DONE 27 external 645 197.29 Mon Dec 14 19:10:52 2026

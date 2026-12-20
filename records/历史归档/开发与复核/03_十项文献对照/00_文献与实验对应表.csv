@@ -1,0 +1,11 @@
+﻿编号,分组,方法,核心比较,指标字段,实验路径,关键源码,原始文献,代码或实现依据,重放比较项,方向改变
+01,创新点一 · 中层编码与融合,CBAM,A3 与 CBAM,CBAM,01_CBAM,01_CBAM/01_代码/adapt/models/cbam.py,https://doi.org/10.1007/978-3-030-01234-2_1,https://github.com/Jongchan/attention-module,8,0
+02,创新点一 · 中层编码与融合,Coordinate Attention,A3 与 Coordinate Attention,CA,02_Coordinate_Attention,02_Coordinate_Attention/01_代码/adapt/models/coord.py,https://arxiv.org/abs/2103.02907,https://github.com/houqb/CoordAttention,8,0
+03,创新点一 · 中层编码与融合,Mamba-SAM 串行适配,A3 与串行 A1,A1,03_Mamba-SAM_A1,03_Mamba-SAM_A1/01_代码/baseline/models/mamba_block.py,https://doi.org/10.1109/BIBM62325.2024.10821723,https://github.com/SIAT-CV-wuyifeng/Mamba-SAM,8,0
+04,创新点二 · 形态与回声征象,Bianconi 九项形态特征,同头十四项与九项形态,add_Nine,04_Bianconi_九项形态,04_Bianconi_九项形态/01_代码/traditional.py,https://journals.sagepub.com/doi/10.1177/01617346251362168,https://github.com/bianconif/bus_ensemble_classification,8,0
+05,创新点二 · 形态与回声征象,Guo 瘤内与瘤周组学,同头十四项与瘤内十项、瘤内外十九项,add_In10、add_InPeri19,05_Guo_瘤内与瘤周组学,05_Guo_瘤内与瘤周组学/01_代码/guo05.py,https://qims.amegroups.org/article/view/111789/html,按原文与补充表 S3 独立适配,16,0
+06,创新点二 · 区域深度评分,BAA-LEL 分区编码,Oring 与 B4 加分区评分,B4_06,06_BAA-LEL,06_BAA-LEL/01_代码/heads.py,https://pubmed.ncbi.nlm.nih.gov/43002549/,https://github.com/JinlinYY/BAA-LEL,8,0
+07,创新点二 · 区域深度评分,门控注意力池化,Oring 与 B4 加门控注意力评分,B4_07,07_ABMIL,07_ABMIL/01_代码/heads.py,https://proceedings.mlr.press/v80/ilse18a.html,https://github.com/AMLab-Amsterdam/AttentionDeepMIL,8,0
+08,创新点一 · 中层编码与融合,AFF 注意力融合,A3 逐位置门控与 AFF,AFF,08_AFF,08_AFF/01_代码/adapt/models/aff.py,https://openaccess.thecvf.com/content/WACV2021/papers/Dai_Attentional_Feature_Fusion_WACV_2021_paper.pdf,https://github.com/YimianDai/open-aff,8,0
+09,创新点二 · 形态与回声征象,Magnuska 轮廓与外接框,同头十四项与轮廓、外接框组学,add_Contour、add_Box,09_Magnuska_轮廓与外接框,09_Magnuska_轮廓与外接框/01_代码/traditional.py,https://pubs.rsna.org/doi/10.1148/radiol.232554,https://github.com/ExMILab/USBreastLocalizationClassification,16,0
+10,创新点二 · 区域深度评分,SUA-Net 多统计量池化,Oring 与 B4 加多统计量评分,B4_10,10_SUA-Net,10_SUA-Net/01_代码/pool10.py,https://link.springer.com/article/10.1007/s44163-026-02073-7,https://github.com/zaiedhussein/SUA-Net,8,0

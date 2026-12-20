@@ -1,0 +1,5 @@
+Training paired control
+continued_control AUROC=0.85093 AP=0.76051
+Training paired candidate
+scaled_local AUROC=0.85093 AP=0.76051
+Saved outputs\�����¿�����֤\λ��д�����������\result.json

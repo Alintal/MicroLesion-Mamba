@@ -1,0 +1,22 @@
+冻结方案的跨数据集验证　2026-12-15　独立归档 24
+打开 21_跨数据集验证与两项创新的证据.html 即可阅读全文。报告离线可读，不展示可识别影像。原论文、17/18 号实验、原训练计划及各模型参数保持不变。文件含受许可约束的原始数据及衍生图，限本地研究使用，不将整个目录直接作为送审附件。
+
+一、数据与结果
+protocol24.txt 为两个新来源正式推理前的方案，末段为推理前的尺寸异常补记。frozen/source.json、lock.json、sealed.json 分别核对输入、模型与预测。所有分组使用已固定的 BUS-BRA 训练患者等权分位点。三次重复实验依原记录顺序 17、7、27。
+comparison/01_五队列均值.csv、02_五队列逐次指标.csv、03_五队列配对方向.csv 为主要结果。高精度数据见 means.csv、重复实验.csv、diff.csv。paired_ci.csv 给出全部 260 组 AUROC 配对差值和整群重抽范围。总体是图像级，不替换论文患者级主表。
+evaluation/ 仅含新来源，metrics.csv 逐次五指标及混淆计数，paired.csv 为置信区间，loo.csv 为留一簇排除，views.csv 为分组，verification.json 为独立复算核验。rule=val 沿用原验证阈值，fixed 为0.5，均不在新数据上调参。frozen/pred_*.csv 为每图无真值预测，raw_*.npz 为中间结果。
+diagnostic/ 独立存放事后定位诊断。manual_region_effect.csv 和 previous_region_effect.csv 含人工取样干预，不能作正式自动分类成绩。pred 表示原改进方案，only14 只换十四项取样区域，onlyregion 只换新增深度特征取样区域，both 同时换。原始掩膜先二值化去掉标签颜色，再按平均覆盖投影。人工输入不参与训练、选择或原表打分。
+R 原始 ResNet-18。A3 双分支。B4 原 A3 与十四项融合。O_ring 在原 B4 上另加病灶深度特征与邻域差。R_ring 与 A3_ring 分别使用同规格独立拟合的定位器和各自的评分器。O 路线与 R 的定位器输入接口不同。各路径中的 inside 表示病灶内部，globalref 另拼病灶相对全图差，ring 另拼病灶相对邻域差。两次“0.5”为局部分数系数，与固定判定阈值 0.5 含义不同。
+
+二、来源与许可
+BUS-UCLM v3，Noelia Vallez、Gloria Bueno、Oscar Deniz、Miguel Angel Rienda、Carlos Pastor。
+https://data.mendeley.com/datasets/7fvgj4jsp7/3  许可 https://creativecommons.org/licenses/by/4.0/
+OASBUD，Hanna Piotrzkowska-Wróblewska、Katarzyna Dobruch-Sobczak、Michał Byra、Andrzej Nowicki。
+https://zenodo.org/records/545928  许可 https://creativecommons.org/licenses/by-nc/4.0/
+source/uclm.zip 和 OASBUD.mat 为原始下载，mdepend 与 zenodo 为元数据。修改项目包括筛选、重命名、OASBUD 射频信号重建与重采样、灰度化、统计计算。作者未对本研究提供背书。筛选详见协议、exclusions.json 和 source24.py。BUS-BRA、BUSI 和 BrEaST 来源及其许可信息沿用各自原存档。
+
+三、复算
+可直接进入本目录以 Python 3.12 运行 python report24.py，仅读取本目录表格并核对原始输入及预测指纹后重新生成报告。建议在工作副本中执行，原归档保留作核验。
+完整复算依赖同一父目录下的 17_冻结A3与Q的融合小试、18_冻结融合外部独立复核、P0-P5_冻结主干与病灶感知汇聚，保留它们的名称和现有冻结权重。若移位可用 ROOT17、STUDY18、T15ARC 环境变量指定。执行 run24.py 前把 F17IMAGES 指到本归档的 parity 子目录。previous24.py 另需 T16DATA 指向原机工作目录 work/ch5-verifiable，其中包含 busbra 和 busi-source。旧三队列只需诊断阶段重放图像。
+原工作位置 archive/Documents\Codex\2026-11-17\workspace，使用 work/ch4-pilot/venv/Scripts/python.exe，PYTHONPATH 前置 work/validation1214/cuda_runtime16/lib，PYTHONUTF8=1，OMP_NUM_THREADS=1，OPENBLAS_NUM_THREADS=1，MKL_NUM_THREADS=1。实测 Python 3.12.16，NumPy 2.2.6，SciPy 1.18.1，sklearn 1.7.2，PyTorch 2.6.0+cu124，Pillow 13.0.0，GTX 1660 Ti。训练权重只读，未调用远程主机。
+只核验既有推理可执行 verify24.py。全流程使用同级新工作副本，先复制 source、parity、脚本及 protocol24.txt，保留诊断计划 diagnostic/plan.txt、previous_plan.txt，不复制旧锁文件。依次执行 source24.py、run24.py、evaluate24.py、verify24.py、five24.py、paired24.py。事后分析依次执行 diagnostic24.py、oracle24.py、previous24.py，最后执行 report24.py。原封存目录文件的 SHA256 见 文件校验SHA256.csv（清单自身除外）。时间戳及浮点误差可能使重算副本哈希不同，独立校验同一批次内的结果。

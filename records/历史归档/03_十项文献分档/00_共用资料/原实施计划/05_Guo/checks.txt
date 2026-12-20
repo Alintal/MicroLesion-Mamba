@@ -1,0 +1,8 @@
+test_empty_regions_fail_loudly (test_guo05.TestGuo) ... ok
+test_feature_count_and_repeatability (test_guo05.TestGuo) ... ok
+test_metric_annulus (test_guo05.TestGuo) ... ok
+test_no_patient_leakage (test_guo05.TestGuo) ... ok
+----------------------------------------------------------------------
+Ran 4 tests in 0.689s
+OK
+Synthetic run: 24 images. Reloaded classifiers, scalers and exported CSV. Prediction agreement < 1e-9 for In and InPeri.

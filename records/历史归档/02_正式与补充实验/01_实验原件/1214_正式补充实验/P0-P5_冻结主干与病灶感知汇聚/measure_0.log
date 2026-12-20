@@ -1,0 +1,19 @@
+LOCK 7 22 47 Mon Dec 14 20:04:30 2026
+LOCK 17 22 47 Mon Dec 14 20:08:07 2026
+LOCK 27 22 47 Mon Dec 14 20:08:20 2026
+Traceback (most recent call last):
+  File "archive/validation1214/pool6/measure.py", line 233, in <module>
+    if (dst/'lock.json').exists() and (CACHE/f'{重复实验}_external.json').exists():measure(重复实验)
+  File "archive/validation1214/pool6/measure.py", line 222, in measure
+    if split!='val':coverage.extend(audit(重复实验,split,d,gs))
+  File "archive/validation1214/pool6/measure.py", line 142, in audit
+    masks=mask_for_eval(split,SimpleNamespace(rows=read_csv(SPLITS[split])))
+  File "archive/validation1214/regional/frozen_eval.py", line 53, in mask_for_eval
+    _,cover=t(row['image_path'],paths)
+  File "archive/validation1214/regional/mask_data.py", line 83, in __call__
+    image = read_grayscale(path)
+  File "archive/validation1214/regional/mask_data.py", line 44, in read_grayscale
+    with Image.open(path) as image:
+  File "archive/.venv/lib/python3.10/site-packages/PIL/Image.py", line 3639, in open
+    fp = builtins.open(filename, "rb")
+FileNotFoundError: [Errno 2] No such file or directory: 'Images/bus_0006-s.png'

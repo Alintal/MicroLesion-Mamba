@@ -1,0 +1,10 @@
+﻿重复实验,split,model,max_error
+重复三,val,P0,0.0
+重复三,val,R0,0.0
+重复三,val,P0L,0.0
+重复三,test,P0,0.0
+重复三,test,R0,0.0
+重复三,test,P0L,0.0
+重复三,external,P0,0.0
+重复三,external,R0,0.0
+重复三,external,P0L,0.0

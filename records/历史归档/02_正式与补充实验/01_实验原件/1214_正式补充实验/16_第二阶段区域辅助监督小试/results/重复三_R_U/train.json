@@ -1,0 +1,20 @@
+{
+  "重复实验": "重复三",
+  "variant": "R",
+  "arm": "U",
+  "base": "d27bd2839fcd5b8608e5daf4b428080bb5b5320dd79cd6eca59ccad039d2cb7d",
+  "partial": "cf1fd63a0807b8b84618bfd7256c3e9f58aac33323d409dfa59c5807272a0ca2",
+  "head": "04ed1d887f4f846300b2b985af49ae41b866b053243dc0d4467584d439601077",
+  "map": "40894f6a3ebab0090749b1ab5d1c18173dc7df700a3dde63c7ee2061707c4b4c",
+  "delta_norm": {
+    "backbone.layer2.1.conv2.weight": 0.03178774565458298
+  },
+  "n_param": 147456,
+  "n": 744,
+  "batches": 62,
+  "micro": 12,
+  "seconds": 3.2666509999980917,
+  "source": "6ffd3d5be56071ab54f472d24617a44368266652755c467a7fd92fe2e7fe0dee",
+  "scan": "f2a92a17e2699e5cab5a26d457551ed0e156b2296ccef028e4b29842de579679",
+  "time": 1797255479.0415192
+}

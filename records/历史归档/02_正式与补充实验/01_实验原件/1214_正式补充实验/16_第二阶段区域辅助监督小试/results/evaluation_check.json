@@ -1,0 +1,21 @@
+{
+  "frozen_same_as_preceding": [
+    "R0_17",
+    "R0_7",
+    "R0_27",
+    "P0_17",
+    "P0_7",
+    "P0_27",
+    "Y2D_17",
+    "Y2D_7",
+    "Y2D_27",
+    "R2D_17",
+    "R2D_7",
+    "R2D_27"
+  ],
+  "num_predictions": 40161,
+  "num_thresholds": 99,
+  "nrows": 2772,
+  "paired": 756,
+  "bootstrap_reps": 2000
+}

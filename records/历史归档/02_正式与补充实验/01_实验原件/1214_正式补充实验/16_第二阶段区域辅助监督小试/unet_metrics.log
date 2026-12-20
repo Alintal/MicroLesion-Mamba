@@ -1,0 +1,24 @@
+U-Net 17 train 0 1303 1.87 Mon Dec 14 21:40:36 2026
+U-Net 17 train 480 1303 7.6 Mon Dec 14 21:40:41 2026
+U-Net 17 train 960 1303 13.5 Mon Dec 14 21:40:47 2026
+U-Net 17 val 0 191 0.36 Mon Dec 14 21:40:55 2026
+U-Net 17 test 0 381 0.14 Mon Dec 14 21:40:58 2026
+U-Net 17 external 0 645 0.14 Mon Dec 14 21:41:03 2026
+U-Net 17 external 480 645 5.97 Mon Dec 14 21:41:09 2026
+COMPLETED U-Net 17
+U-Net 7 train 0 1303 0.27 Mon Dec 14 21:41:14 2026
+U-Net 7 train 480 1303 6.01 Mon Dec 14 21:41:20 2026
+U-Net 7 train 960 1303 11.69 Mon Dec 14 21:41:25 2026
+U-Net 7 val 0 191 0.28 Mon Dec 14 21:41:33 2026
+U-Net 7 test 0 381 0.14 Mon Dec 14 21:41:36 2026
+U-Net 7 external 0 645 0.15 Mon Dec 14 21:41:41 2026
+U-Net 7 external 480 645 5.94 Mon Dec 14 21:41:47 2026
+COMPLETED U-Net 7
+U-Net 27 train 0 1303 0.29 Mon Dec 14 21:41:51 2026
+U-Net 27 train 480 1303 6.2 Mon Dec 14 21:41:57 2026
+U-Net 27 train 960 1303 12.02 Mon Dec 14 21:42:03 2026
+U-Net 27 val 0 191 0.3 Mon Dec 14 21:42:10 2026
+U-Net 27 test 0 381 0.14 Mon Dec 14 21:42:13 2026
+U-Net 27 external 0 645 0.14 Mon Dec 14 21:42:18 2026
+U-Net 27 external 480 645 6.0 Mon Dec 14 21:42:24 2026
+COMPLETED U-Net 27

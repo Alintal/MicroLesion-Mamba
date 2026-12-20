@@ -1,0 +1,16 @@
+2026-11-25T01:09:46+08:00
+fitted strip_pool 7 (0.8279613215149072, -0.541366703699911)
+fitted strip_pool 17 (0.864222401289283, -0.5360493688442055)
+fitted strip_scan 7 (0.8291700241740532, -0.5279746291324496)
+fitted strip_scan 17 (0.8638195004029009, -0.5353370442854644)
+LOCK multiscale cnn_plus14
+elapsed_seconds train 29.4
+features 7 test 381 63
+features 17 test 381 63
+EVALUATED test
+elapsed_seconds test 59.8
+features 7 external 645 63
+features 17 external 645 63
+EVALUATED external
+elapsed_seconds external 64.0
+2026-11-25T01:12:53+08:00

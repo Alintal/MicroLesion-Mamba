@@ -1,0 +1,62 @@
+{
+  "at": "2026-12-14T17:16:38.547392",
+  "training_done": [
+    "Gshare_17",
+    "Gshare_27",
+    "Gshare_7",
+    "R_27",
+    "S24_7",
+    "S34_17"
+  ],
+  "remaining_training_or_transfer": [
+    "A0_27",
+    "A2_27",
+    "C1_17",
+    "C1_27",
+    "C1_7",
+    "S24_17",
+    "S24_27",
+    "S2_17",
+    "S2_27",
+    "S2_7",
+    "S34_27",
+    "S34_7",
+    "S3_17",
+    "S3_27",
+    "S3_7",
+    "S4_17",
+    "S4_27",
+    "S4_7"
+  ],
+  "backbone_evaluation_done": [
+    "A0_17",
+    "A0_7",
+    "A2_17",
+    "A2_7",
+    "A3_17",
+    "A3_27",
+    "A3_7",
+    "Gshare_17",
+    "Gshare_27",
+    "Gshare_7",
+    "R_17",
+    "R_27",
+    "R_7",
+    "S24_7",
+    "S34_17"
+  ],
+  "paired": [
+    "matched_A3_17",
+    "matched_A3_27",
+    "matched_A3_7",
+    "matched_R_17",
+    "matched_R_27",
+    "matched_R_7"
+  ],
+  "original": [
+    "original_17",
+    "original_27",
+    "original_7"
+  ],
+  "complete": false
+}
