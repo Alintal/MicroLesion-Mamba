@@ -1,0 +1,17 @@
+﻿行名,指标,论文值,复算值,计算过程（依次为重复一、重复二、重复三，按实际次数）,输入记录,表内代码/模型,核对
+BUS-BRA,良性,165,165,203 − 38,samples.csv,samples.csv / q50,一致
+BUS-BRA,恶性,38,38,恶性图像数 38,samples.csv,samples.csv / q50,一致
+BUS-BRA,总计,203,203,图像数 203,samples.csv,samples.csv / q50,一致
+BUS-BRA,恶性比例（%）,18.72,18.72,38 ÷ 203 × 100,samples.csv,samples.csv / q50,一致
+BUSI,良性,284,284,342 − 58,samples.csv,samples.csv / q50,一致
+BUSI,恶性,58,58,恶性图像数 58,samples.csv,samples.csv / q50,一致
+BUSI,总计,342,342,图像数 342,samples.csv,samples.csv / q50,一致
+BUSI,恶性比例（%）,16.96,16.96,58 ÷ 342 × 100,samples.csv,samples.csv / q50,一致
+BrEaST,良性,109,109,152 − 43,samples.csv,samples.csv / q50,一致
+BrEaST,恶性,43,43,恶性图像数 43,samples.csv,samples.csv / q50,一致
+BrEaST,总计,152,152,图像数 152,samples.csv,samples.csv / q50,一致
+BrEaST,恶性比例（%）,28.29,28.29,43 ÷ 152 × 100,samples.csv,samples.csv / q50,一致
+OASBUD,良性,72,72,142 − 70,samples.csv,samples.csv / q50,一致
+OASBUD,恶性,70,70,恶性图像数 70,samples.csv,samples.csv / q50,一致
+OASBUD,总计,142,142,图像数 142,samples.csv,samples.csv / q50,一致
+OASBUD,恶性比例（%）,49.30,49.30,70 ÷ 142 × 100,samples.csv,samples.csv / q50,一致

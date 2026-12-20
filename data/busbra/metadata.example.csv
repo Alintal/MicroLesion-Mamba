@@ -1,0 +1,3 @@
+image_path,patient_id,label
+images/exampleA.png,P001,0
+images/exampleB.png,P002,1

@@ -1,0 +1,9 @@
+# Install torch / torchvision using the platform-specific official PyTorch index first.
+torch==2.6.0
+torchvision==0.21.0
+numpy>=1.26,<3
+Pillow>=10
+scikit-learn>=1.4,<2
+matplotlib>=3.8,<4
+pytest>=8,<9
+ruff>=0.9

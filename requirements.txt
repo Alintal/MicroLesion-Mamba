@@ -1,0 +1,4 @@
+# Python 3.11 / 3.12. Install a CUDA-compatible torch pair first for GPU training.
+torch==2.6.0
+torchvision==0.21.0
+-r configs/analysis-requirements.txt
